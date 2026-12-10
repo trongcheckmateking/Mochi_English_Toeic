@@ -1,0 +1,1602 @@
+[
+  {
+    "word": "direct debit",
+    "vi": "hình thức trích nợ tự động",
+    "topic": "Ngân hàng",
+    "example": "The customer pays her monthly phone bill by direct debit.",
+    "translation": "Khách hàng thanh toán hóa đơn điện thoại hằng tháng bằng hình thức trích nợ tự động.",
+    "pos": "cụm danh từ"
+  },
+  {
+    "word": "withdrawal",
+    "vi": "việc rút tiền",
+    "topic": "Ngân hàng",
+    "example": "A large cash withdrawal requires two forms of identification.",
+    "translation": "Muốn rút một khoản tiền mặt lớn, bạn cần xuất trình hai loại giấy tờ tùy thân.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "account holder",
+    "vi": "chủ tài khoản",
+    "topic": "Ngân hàng",
+    "example": "Only the account holder can raise the daily transfer limit.",
+    "translation": "Chỉ chủ tài khoản mới có thể nâng hạn mức chuyển tiền hằng ngày.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "branch",
+    "vi": "chi nhánh",
+    "topic": "Ngân hàng",
+    "example": "Our downtown branch opens at eight on weekdays.",
+    "translation": "Chi nhánh ở trung tâm thành phố của chúng tôi mở cửa lúc tám giờ vào các ngày trong tuần.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "interest rate",
+    "vi": "lãi suất",
+    "topic": "Ngân hàng",
+    "example": "The bank offers a lower interest rate on loans secured by property.",
+    "translation": "Ngân hàng áp dụng lãi suất thấp hơn cho các khoản vay có tài sản bảo đảm.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "loan",
+    "vi": "khoản vay",
+    "topic": "Ngân hàng",
+    "example": "Linh took out a loan to buy equipment for her bakery.",
+    "translation": "Linh vay tiền để mua thiết bị cho tiệm bánh của mình.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "borrower",
+    "vi": "người đi vay",
+    "topic": "Ngân hàng",
+    "example": "The borrower must report any change of address in writing.",
+    "translation": "Người đi vay phải thông báo bằng văn bản khi thay đổi địa chỉ.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "lender",
+    "vi": "bên cho vay",
+    "topic": "Ngân hàng",
+    "example": "The lender reviewed the company's sales records before approving the loan.",
+    "translation": "Bên cho vay đã xem xét hồ sơ bán hàng của công ty trước khi duyệt khoản vay.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "checkbook",
+    "vi": "sổ séc",
+    "topic": "Ngân hàng",
+    "example": "The bank will mail a new checkbook to your home address.",
+    "translation": "Ngân hàng sẽ gửi sổ séc mới qua đường bưu điện đến địa chỉ nhà của bạn.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "mortgage",
+    "vi": "khoản vay thế chấp nhà đất",
+    "topic": "Ngân hàng",
+    "example": "The couple applied for a mortgage to buy their first apartment.",
+    "translation": "Hai vợ chồng đã xin vay thế chấp để mua căn hộ đầu tiên.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "overdraft",
+    "vi": "khoản thấu chi",
+    "topic": "Ngân hàng",
+    "example": "An unexpected payment left the business with an overdraft.",
+    "translation": "Một khoản thanh toán ngoài dự kiến khiến doanh nghiệp phải sử dụng tiền thấu chi.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "savings account",
+    "vi": "tài khoản tiết kiệm",
+    "topic": "Ngân hàng",
+    "example": "Mai transfers part of her salary into a savings account each month.",
+    "translation": "Mỗi tháng Mai chuyển một phần lương vào tài khoản tiết kiệm.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "balance",
+    "vi": "số dư",
+    "topic": "Ngân hàng",
+    "example": "Check your balance before paying the supplier.",
+    "translation": "Hãy kiểm tra số dư trước khi thanh toán cho nhà cung cấp.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "bank statement",
+    "vi": "sao kê ngân hàng",
+    "topic": "Ngân hàng",
+    "example": "Please attach your latest bank statement to the application.",
+    "translation": "Vui lòng đính kèm bản sao kê ngân hàng mới nhất vào hồ sơ đăng ký.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "wire transfer",
+    "vi": "chuyển khoản điện tử qua ngân hàng",
+    "topic": "Ngân hàng",
+    "example": "The supplier asked for a wire transfer before shipping the machine.",
+    "translation": "Nhà cung cấp yêu cầu chuyển khoản qua ngân hàng trước khi gửi máy.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "exchange rate",
+    "vi": "tỷ giá",
+    "topic": "Ngân hàng",
+    "example": "The exchange rate on the receipt includes the bank's service fee.",
+    "translation": "Tỷ giá trên biên lai đã bao gồm phí dịch vụ của ngân hàng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "currency",
+    "vi": "tiền tệ",
+    "topic": "Ngân hàng",
+    "example": "Choose the local currency when you pay at the terminal.",
+    "translation": "Hãy chọn đồng nội tệ khi thanh toán tại máy.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "collateral",
+    "vi": "tài sản bảo đảm",
+    "topic": "Ngân hàng",
+    "example": "The owner offered the delivery van as collateral for the loan.",
+    "translation": "Chủ doanh nghiệp dùng xe giao hàng làm tài sản bảo đảm cho khoản vay.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "credit limit",
+    "vi": "hạn mức tín dụng",
+    "topic": "Ngân hàng",
+    "example": "Travel expenses pushed the company card close to its credit limit.",
+    "translation": "Chi phí đi công tác khiến số tiền đã chi trên thẻ công ty gần chạm hạn mức tín dụng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "teller",
+    "vi": "giao dịch viên ngân hàng",
+    "topic": "Ngân hàng",
+    "example": "The teller counted the notes before handing them to the customer.",
+    "translation": "Giao dịch viên đếm tiền giấy trước khi đưa cho khách hàng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "standing order",
+    "vi": "lệnh chuyển tiền định kỳ",
+    "topic": "Ngân hàng",
+    "example": "A standing order pays the office rent on the first of each month.",
+    "translation": "Tiền thuê văn phòng được trả bằng lệnh chuyển tiền định kỳ vào ngày đầu mỗi tháng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "payee",
+    "vi": "người thụ hưởng",
+    "topic": "Ngân hàng",
+    "example": "Check the payee's name before confirming the transfer.",
+    "translation": "Hãy kiểm tra tên người thụ hưởng trước khi xác nhận chuyển khoản.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "repay",
+    "vi": "hoàn trả",
+    "topic": "Ngân hàng",
+    "example": "The restaurant plans to repay the loan within three years.",
+    "translation": "Nhà hàng dự định trả hết khoản vay trong vòng ba năm.",
+    "pos": "động từ"
+  },
+  {
+    "word": "maturity date",
+    "vi": "ngày đáo hạn",
+    "topic": "Ngân hàng",
+    "example": "Your deposit will earn the full interest amount on its maturity date.",
+    "translation": "Khoản tiền gửi của bạn sẽ nhận đủ tiền lãi vào ngày đáo hạn.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "transaction",
+    "vi": "giao dịch",
+    "topic": "Ngân hàng",
+    "example": "The app sends a message after each card transaction.",
+    "translation": "Ứng dụng gửi thông báo sau mỗi giao dịch bằng thẻ.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "invoice",
+    "vi": "hóa đơn thanh toán",
+    "topic": "Kế toán",
+    "example": "The designer sent an invoice after the client approved the artwork.",
+    "translation": "Nhà thiết kế gửi hóa đơn sau khi khách hàng duyệt mẫu thiết kế.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "receipt",
+    "vi": "biên lai",
+    "topic": "Kế toán",
+    "example": "Keep the receipt if you plan to claim the taxi fare.",
+    "translation": "Hãy giữ biên lai nếu bạn định đề nghị hoàn tiền taxi.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "expense",
+    "vi": "khoản chi phí",
+    "topic": "Kế toán",
+    "example": "Record each business expense on a separate line.",
+    "translation": "Hãy ghi từng khoản chi cho công việc trên một dòng riêng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "reimbursement",
+    "vi": "khoản hoàn chi phí",
+    "topic": "Kế toán",
+    "example": "Minh received reimbursement for the train tickets he bought for the team.",
+    "translation": "Minh đã được hoàn tiền vé tàu mà anh mua cho cả nhóm.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "ledger",
+    "vi": "sổ cái kế toán",
+    "topic": "Kế toán",
+    "example": "The accountant entered the payment in the ledger that afternoon.",
+    "translation": "Kế toán ghi khoản thanh toán vào sổ cái chiều hôm đó.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "audit",
+    "vi": "cuộc kiểm toán",
+    "topic": "Kế toán",
+    "example": "An external audit begins after the annual accounts are ready.",
+    "translation": "Một cuộc kiểm toán độc lập sẽ bắt đầu khi sổ sách cả năm đã được lập xong.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "tax return",
+    "vi": "tờ khai thuế",
+    "topic": "Kế toán",
+    "example": "The accountant filed the company's tax return before the deadline.",
+    "translation": "Kế toán đã nộp tờ khai thuế của công ty trước hạn.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "deduct",
+    "vi": "khấu trừ",
+    "topic": "Kế toán",
+    "example": "We deduct the advance payment from the final bill.",
+    "translation": "Chúng tôi khấu trừ khoản tạm ứng khỏi hóa đơn cuối cùng.",
+    "pos": "động từ"
+  },
+  {
+    "word": "depreciation",
+    "vi": "khấu hao",
+    "topic": "Kế toán",
+    "example": "The annual report shows the depreciation of the delivery vehicles.",
+    "translation": "Báo cáo thường niên ghi nhận khoản khấu hao của các xe giao hàng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "asset",
+    "vi": "tài sản",
+    "topic": "Kế toán",
+    "example": "The finance team recorded the new printer as a company asset.",
+    "translation": "Bộ phận tài chính ghi nhận máy in mới là tài sản của công ty.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "credit note",
+    "vi": "chứng từ ghi giảm số tiền phải trả",
+    "topic": "Kế toán",
+    "example": "The supplier issued a credit note for the damaged goods.",
+    "translation": "Nhà cung cấp đã phát hành chứng từ ghi giảm số tiền phải trả cho lô hàng bị hỏng.",
+    "pos": "cụm danh từ"
+  },
+  {
+    "word": "balance sheet",
+    "vi": "bảng cân đối kế toán",
+    "topic": "Kế toán",
+    "example": "The balance sheet lists assets and liabilities at the end of June.",
+    "translation": "Bảng cân đối kế toán liệt kê tài sản và nợ phải trả tại thời điểm cuối tháng sáu.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "fiscal year",
+    "vi": "năm tài chính",
+    "topic": "Kế toán",
+    "example": "Our fiscal year starts in April and ends the following March.",
+    "translation": "Năm tài chính của chúng tôi bắt đầu vào tháng tư và kết thúc vào tháng ba năm sau.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "accounts payable",
+    "vi": "các khoản phải trả",
+    "topic": "Kế toán",
+    "example": "The accounts payable team checks supplier invoices every Friday.",
+    "translation": "Bộ phận phụ trách các khoản phải trả kiểm tra hóa đơn nhà cung cấp vào mỗi thứ sáu.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "accounts receivable",
+    "vi": "các khoản phải thu",
+    "topic": "Kế toán",
+    "example": "The accounts receivable report shows which clients still owe us money.",
+    "translation": "Báo cáo các khoản phải thu cho thấy những khách hàng nào vẫn còn nợ công ty.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "overhead",
+    "vi": "chi phí chung",
+    "topic": "Kế toán",
+    "example": "Sharing an office helped the two agencies reduce overhead.",
+    "translation": "Việc dùng chung văn phòng giúp hai đơn vị giảm chi phí chung.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "petty cash",
+    "vi": "quỹ tiền mặt chi lặt vặt",
+    "topic": "Kế toán",
+    "example": "Use petty cash to buy stamps for the office.",
+    "translation": "Hãy dùng quỹ tiền mặt chi lặt vặt để mua tem cho văn phòng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "taxable",
+    "vi": "chịu thuế",
+    "topic": "Kế toán",
+    "example": "The accountant checked whether the travel allowance was taxable.",
+    "translation": "Kế toán viên đã kiểm tra xem khoản phụ cấp đi lại có chịu thuế hay không.",
+    "pos": "tính từ"
+  },
+  {
+    "word": "arrears",
+    "vi": "khoản nợ quá hạn",
+    "topic": "Kế toán",
+    "example": "The tenant paid the rent arrears before the end of the month.",
+    "translation": "Người thuê đã thanh toán khoản tiền thuê quá hạn trước cuối tháng.",
+    "pos": "danh từ số nhiều"
+  },
+  {
+    "word": "reconcile",
+    "vi": "đối chiếu",
+    "topic": "Kế toán",
+    "example": "We reconcile our cash records with the bank statement each month.",
+    "translation": "Mỗi tháng chúng tôi đối chiếu sổ quỹ với sao kê ngân hàng.",
+    "pos": "động từ"
+  },
+  {
+    "word": "outstanding",
+    "vi": "chưa thanh toán",
+    "topic": "Kế toán",
+    "example": "Please pay the outstanding amount before the next billing date.",
+    "translation": "Vui lòng thanh toán khoản còn nợ trước ngày lập hóa đơn tiếp theo.",
+    "pos": "tính từ"
+  },
+  {
+    "word": "bookkeeping",
+    "vi": "việc ghi sổ kế toán",
+    "topic": "Kế toán",
+    "example": "The owner handles bookkeeping on Monday mornings.",
+    "translation": "Chủ cửa hàng phụ trách việc ghi sổ kế toán vào các sáng thứ hai.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "itemized",
+    "vi": "được liệt kê theo từng mục",
+    "topic": "Kế toán",
+    "example": "The hotel provided an itemized bill for the conference expenses.",
+    "translation": "Khách sạn cung cấp hóa đơn liệt kê từng khoản chi phí của hội nghị.",
+    "pos": "tính từ"
+  },
+  {
+    "word": "expenditure",
+    "vi": "khoản chi tiêu",
+    "topic": "Kế toán",
+    "example": "The board approved the expenditure on new accounting software.",
+    "translation": "Hội đồng quản trị phê duyệt khoản chi cho phần mềm kế toán mới.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "write off",
+    "vi": "xóa sổ khoản nợ",
+    "topic": "Kế toán",
+    "example": "The finance director agreed to write off the small debt.",
+    "translation": "Giám đốc tài chính đồng ý xóa sổ khoản nợ nhỏ đó.",
+    "pos": "cụm động từ"
+  },
+  {
+    "word": "merchandise",
+    "vi": "hàng hóa bày bán",
+    "topic": "Bán lẻ",
+    "example": "The store moved its summer merchandise to the front window.",
+    "translation": "Cửa hàng chuyển hàng mùa hè ra tủ kính phía trước.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "aisle",
+    "vi": "lối đi giữa các kệ",
+    "topic": "Bán lẻ",
+    "example": "Cleaning products are in the aisle next to the checkout.",
+    "translation": "Các sản phẩm tẩy rửa nằm ở lối đi cạnh quầy thanh toán.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "checkout",
+    "vi": "quầy thanh toán",
+    "topic": "Bán lẻ",
+    "example": "The supervisor opened a second checkout when the line grew longer.",
+    "translation": "Quản lý mở thêm một quầy thanh toán khi hàng người chờ dài hơn.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "cashier",
+    "vi": "thu ngân",
+    "topic": "Bán lẻ",
+    "example": "The cashier asked whether I needed a printed receipt.",
+    "translation": "Thu ngân hỏi tôi có cần biên lai giấy hay không.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "discount",
+    "vi": "mức giảm giá",
+    "topic": "Bán lẻ",
+    "example": "Members receive a ten percent discount on weekday purchases.",
+    "translation": "Thành viên được giảm mười phần trăm khi mua hàng vào các ngày trong tuần.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "bargain",
+    "vi": "món hàng giá hời",
+    "topic": "Bán lẻ",
+    "example": "At half its usual price, the printer was a real bargain.",
+    "translation": "Với giá chỉ bằng một nửa mức thông thường, chiếc máy in quả là món hời.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "clearance sale",
+    "vi": "đợt bán hàng thanh lý",
+    "topic": "Bán lẻ",
+    "example": "Winter coats are half price during our clearance sale.",
+    "translation": "Áo khoác mùa đông được giảm một nửa giá trong đợt bán hàng thanh lý của chúng tôi.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "price tag",
+    "vi": "nhãn giá",
+    "topic": "Bán lẻ",
+    "example": "The price tag includes tax but excludes delivery.",
+    "translation": "Giá trên nhãn đã bao gồm thuế nhưng chưa gồm phí giao hàng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "coupon",
+    "vi": "phiếu giảm giá",
+    "topic": "Bán lẻ",
+    "example": "Show the digital coupon before the cashier scans your items.",
+    "translation": "Hãy xuất trình phiếu giảm giá điện tử trước khi thu ngân quét mã các món hàng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "voucher",
+    "vi": "phiếu mua hàng",
+    "topic": "Bán lẻ",
+    "example": "The prize includes a voucher worth fifty dollars at the bookstore.",
+    "translation": "Giải thưởng gồm một phiếu mua hàng trị giá năm mươi đô la tại hiệu sách.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "display",
+    "vi": "khu trưng bày",
+    "topic": "Bán lẻ",
+    "example": "Our new display features kitchen tools made from bamboo.",
+    "translation": "Khu trưng bày mới của chúng tôi giới thiệu dụng cụ nhà bếp làm từ tre.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "shelf",
+    "vi": "kệ hàng",
+    "topic": "Bán lẻ",
+    "example": "Place the smaller boxes on the top shelf.",
+    "translation": "Hãy đặt các hộp nhỏ hơn lên kệ trên cùng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "wholesale",
+    "vi": "bán buôn",
+    "topic": "Bán lẻ",
+    "example": "The family business specializes in the wholesale of coffee beans.",
+    "translation": "Doanh nghiệp gia đình chuyên bán buôn hạt cà phê.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "retailer",
+    "vi": "nhà bán lẻ",
+    "topic": "Bán lẻ",
+    "example": "The retailer offers free pickup at any of its stores.",
+    "translation": "Nhà bán lẻ cho phép khách đến nhận hàng miễn phí tại bất kỳ cửa hàng nào trong hệ thống.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "purchase",
+    "vi": "món hàng đã mua",
+    "topic": "Bán lẻ",
+    "example": "Bring your purchase and the receipt to the service desk.",
+    "translation": "Hãy mang món hàng đã mua cùng biên lai đến quầy dịch vụ.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "in stock",
+    "vi": "còn hàng",
+    "topic": "Bán lẻ",
+    "example": "The blue chairs are still in stock at our eastern branch.",
+    "translation": "Chi nhánh phía đông của chúng tôi vẫn còn ghế màu xanh.",
+    "pos": "cụm tính từ"
+  },
+  {
+    "word": "sold out",
+    "vi": "đã bán hết",
+    "topic": "Bán lẻ",
+    "example": "The limited edition was sold out by noon.",
+    "translation": "Phiên bản giới hạn đã bán hết vào buổi trưa.",
+    "pos": "cụm tính từ"
+  },
+  {
+    "word": "barcode",
+    "vi": "mã vạch",
+    "topic": "Bán lẻ",
+    "example": "Scan the barcode to see the current price.",
+    "translation": "Hãy quét mã vạch để xem giá hiện tại.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "fitting room",
+    "vi": "phòng thử đồ",
+    "topic": "Bán lẻ",
+    "example": "A sales assistant brought a larger jacket to the fitting room.",
+    "translation": "Nhân viên bán hàng mang một chiếc áo khoác cỡ lớn hơn đến phòng thử đồ.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "storefront",
+    "vi": "mặt tiền cửa hàng",
+    "topic": "Bán lẻ",
+    "example": "The florist painted the storefront green before the grand opening.",
+    "translation": "Chủ tiệm hoa sơn mặt tiền cửa hàng màu xanh lá trước ngày khai trương.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "assortment",
+    "vi": "tập hợp nhiều loại sản phẩm",
+    "topic": "Bán lẻ",
+    "example": "The gift shop carries a wide assortment of handmade notebooks.",
+    "translation": "Cửa hàng quà tặng bán nhiều loại sổ tay làm thủ công.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "brand",
+    "vi": "thương hiệu",
+    "topic": "Bán lẻ",
+    "example": "Customers often ask for this brand of running shoes.",
+    "translation": "Khách hàng thường hỏi mua giày chạy bộ của thương hiệu này.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "restock",
+    "vi": "bổ sung hàng",
+    "topic": "Bán lẻ",
+    "example": "We restock the bread section before the morning rush.",
+    "translation": "Chúng tôi bổ sung bánh mì lên kệ trước giờ đông khách buổi sáng.",
+    "pos": "động từ"
+  },
+  {
+    "word": "markdown",
+    "vi": "mức giảm giá",
+    "topic": "Bán lẻ",
+    "example": "The store announced a twenty percent markdown on winter coats.",
+    "translation": "Cửa hàng thông báo giảm giá hai mươi phần trăm cho các mẫu áo khoác mùa đông.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "bulk purchase",
+    "vi": "việc mua số lượng lớn",
+    "topic": "Bán lẻ",
+    "example": "The manager arranged a bulk purchase of notebooks for the new term.",
+    "translation": "Quản lý thu xếp mua sổ tay số lượng lớn cho học kỳ mới.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "complaint",
+    "vi": "lời khiếu nại",
+    "topic": "Chăm sóc khách hàng",
+    "example": "The supervisor called to discuss the customer's complaint about the damaged lamp.",
+    "translation": "Quản lý gọi điện để trao đổi về khiếu nại của khách đối với chiếc đèn bị hỏng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "acknowledge",
+    "vi": "xác nhận đã nhận được",
+    "topic": "Chăm sóc khách hàng",
+    "example": "Please acknowledge the complaint and tell the customer when to expect a reply.",
+    "translation": "Vui lòng xác nhận đã nhận được khiếu nại và cho khách hàng biết khi nào sẽ có phản hồi.",
+    "pos": "động từ"
+  },
+  {
+    "word": "refund",
+    "vi": "khoản hoàn tiền",
+    "topic": "Chăm sóc khách hàng",
+    "example": "The refund will appear on your card statement within five working days.",
+    "translation": "Khoản hoàn tiền sẽ hiển thị trên sao kê thẻ của bạn trong vòng năm ngày làm việc.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "exchange",
+    "vi": "đổi hàng",
+    "topic": "Chăm sóc khách hàng",
+    "example": "You can exchange the shirt for another size within two weeks.",
+    "translation": "Bạn có thể đổi áo sang cỡ khác trong vòng hai tuần.",
+    "pos": "động từ"
+  },
+  {
+    "word": "warranty",
+    "vi": "chế độ bảo hành",
+    "topic": "Chăm sóc khách hàng",
+    "example": "The warranty covers repairs for the first two years.",
+    "translation": "Chế độ bảo hành bao gồm chi phí sửa chữa trong hai năm đầu.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "defective",
+    "vi": "bị lỗi",
+    "topic": "Chăm sóc khách hàng",
+    "example": "Please return the defective kettle to the nearest service center.",
+    "translation": "Vui lòng mang ấm đun nước bị lỗi đến trung tâm dịch vụ gần nhất.",
+    "pos": "tính từ"
+  },
+  {
+    "word": "replacement",
+    "vi": "sản phẩm thay thế",
+    "topic": "Chăm sóc khách hàng",
+    "example": "We can send a replacement as soon as the damaged unit arrives.",
+    "translation": "Chúng tôi có thể gửi sản phẩm thay thế ngay khi nhận lại thiết bị hỏng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "resolve",
+    "vi": "giải quyết",
+    "topic": "Chăm sóc khách hàng",
+    "example": "A technician will call today to help resolve the sound problem.",
+    "translation": "Kỹ thuật viên sẽ gọi hôm nay để giúp giải quyết sự cố âm thanh.",
+    "pos": "động từ"
+  },
+  {
+    "word": "apologize",
+    "vi": "xin lỗi",
+    "topic": "Chăm sóc khách hàng",
+    "example": "We apologize for the error on your shipping label.",
+    "translation": "Chúng tôi xin lỗi vì sai sót trên nhãn giao hàng của bạn.",
+    "pos": "động từ"
+  },
+  {
+    "word": "courteous",
+    "vi": "lịch sự",
+    "topic": "Chăm sóc khách hàng",
+    "example": "Even during busy periods, Lan stays courteous with every caller.",
+    "translation": "Ngay cả lúc bận rộn, Lan vẫn lịch sự với mọi người gọi đến.",
+    "pos": "tính từ"
+  },
+  {
+    "word": "representative",
+    "vi": "nhân viên đại diện",
+    "topic": "Chăm sóc khách hàng",
+    "example": "A service representative will explain the repair options.",
+    "translation": "Nhân viên đại diện bộ phận dịch vụ sẽ giải thích các phương án sửa chữa.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "assist",
+    "vi": "hỗ trợ",
+    "topic": "Chăm sóc khách hàng",
+    "example": "Our staff can assist you with the online return form.",
+    "translation": "Nhân viên có thể hỗ trợ bạn điền mẫu trả hàng trực tuyến.",
+    "pos": "động từ"
+  },
+  {
+    "word": "satisfaction",
+    "vi": "sự hài lòng",
+    "topic": "Chăm sóc khách hàng",
+    "example": "The survey measures customer satisfaction after each repair.",
+    "translation": "Khảo sát đo mức độ hài lòng của khách hàng sau mỗi lần sửa chữa.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "return policy",
+    "vi": "chính sách trả hàng",
+    "topic": "Chăm sóc khách hàng",
+    "example": "Our return policy allows customers to send back unused items within thirty days.",
+    "translation": "Chính sách trả hàng cho phép khách gửi lại sản phẩm chưa dùng trong vòng ba mươi ngày.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "hotline",
+    "vi": "đường dây nóng",
+    "topic": "Chăm sóc khách hàng",
+    "example": "The repair hotline stays open until nine every evening.",
+    "translation": "Đường dây nóng hỗ trợ sửa chữa hoạt động đến chín giờ mỗi tối.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "on hold",
+    "vi": "trong trạng thái chờ máy",
+    "topic": "Chăm sóc khách hàng",
+    "example": "The caller stayed on hold while I checked the order history.",
+    "translation": "Khách chờ máy trong lúc tôi kiểm tra lịch sử đơn hàng.",
+    "pos": "cụm từ"
+  },
+  {
+    "word": "callback",
+    "vi": "cuộc gọi lại",
+    "topic": "Chăm sóc khách hàng",
+    "example": "Request a callback if you prefer to leave the phone queue.",
+    "translation": "Hãy yêu cầu một cuộc gọi lại nếu bạn muốn rời hàng chờ điện thoại.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "escalate",
+    "vi": "chuyển lên cấp xử lý cao hơn",
+    "topic": "Chăm sóc khách hàng",
+    "example": "We escalate unresolved billing issues to the accounts manager.",
+    "translation": "Chúng tôi chuyển các vấn đề thanh toán chưa giải quyết được lên trưởng bộ phận kế toán.",
+    "pos": "động từ"
+  },
+  {
+    "word": "compensation",
+    "vi": "khoản bồi thường",
+    "topic": "Chăm sóc khách hàng",
+    "example": "The firm offered compensation for the furniture damaged during delivery.",
+    "translation": "Công ty đề nghị bồi thường cho số đồ nội thất bị hư hại khi giao.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "goodwill gesture",
+    "vi": "hành động thể hiện thiện chí",
+    "topic": "Chăm sóc khách hàng",
+    "example": "The café offered a free drink as a goodwill gesture after the long wait.",
+    "translation": "Quán cà phê tặng một đồ uống để thể hiện thiện chí sau khi để khách chờ lâu.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "response time",
+    "vi": "thời gian phản hồi",
+    "topic": "Chăm sóc khách hàng",
+    "example": "Adding a second agent cut our average response time in half.",
+    "translation": "Việc bổ sung một nhân viên hỗ trợ đã giảm một nửa thời gian phản hồi trung bình.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "proof of purchase",
+    "vi": "chứng từ mua hàng",
+    "topic": "Chăm sóc khách hàng",
+    "example": "An email receipt is acceptable as proof of purchase.",
+    "translation": "Biên lai gửi qua email được chấp nhận làm chứng từ mua hàng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "toll-free",
+    "vi": "miễn phí cuộc gọi",
+    "topic": "Chăm sóc khách hàng",
+    "example": "The toll-free number appears on the back of the card.",
+    "translation": "Số điện thoại miễn phí cuộc gọi được in ở mặt sau thẻ.",
+    "pos": "tính từ"
+  },
+  {
+    "word": "case number",
+    "vi": "mã yêu cầu hỗ trợ",
+    "topic": "Chăm sóc khách hàng",
+    "example": "The agent asked for my case number before checking the repair status.",
+    "translation": "Nhân viên hỗ trợ đã hỏi mã yêu cầu của tôi trước khi kiểm tra tình trạng sửa chữa.",
+    "pos": "cụm danh từ"
+  },
+  {
+    "word": "get in touch",
+    "vi": "liên hệ",
+    "topic": "Chăm sóc khách hàng",
+    "example": "Please get in touch with our support team if the error appears again.",
+    "translation": "Hãy liên hệ với nhóm hỗ trợ của chúng tôi nếu lỗi xuất hiện trở lại.",
+    "pos": "cụm động từ"
+  },
+  {
+    "word": "campaign",
+    "vi": "chiến dịch",
+    "topic": "Tiếp thị",
+    "example": "The spring campaign highlights our new range of reusable bottles.",
+    "translation": "Chiến dịch mùa xuân tập trung giới thiệu dòng chai tái sử dụng mới của chúng tôi.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "target audience",
+    "vi": "đối tượng mục tiêu",
+    "topic": "Tiếp thị",
+    "example": "Our target audience includes commuters who buy coffee on the way to work.",
+    "translation": "Đối tượng mục tiêu của chúng tôi gồm những người mua cà phê trên đường đi làm.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "advertisement",
+    "vi": "mẫu quảng cáo",
+    "topic": "Tiếp thị",
+    "example": "The advertisement for the cooking class appears in Sunday's paper.",
+    "translation": "Mẫu quảng cáo lớp học nấu ăn xuất hiện trên báo chủ nhật.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "slogan",
+    "vi": "khẩu hiệu",
+    "topic": "Tiếp thị",
+    "example": "The team chose a short slogan that customers could remember easily.",
+    "translation": "Nhóm chọn một khẩu hiệu ngắn để khách hàng dễ nhớ.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "brochure",
+    "vi": "tập quảng cáo",
+    "topic": "Tiếp thị",
+    "example": "The brochure compares the three membership plans side by side.",
+    "translation": "Tập quảng cáo trình bày ba gói thành viên cạnh nhau để tiện so sánh.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "flyer",
+    "vi": "tờ rơi",
+    "topic": "Tiếp thị",
+    "example": "Each guest received a flyer announcing the next workshop.",
+    "translation": "Mỗi khách mời nhận được một tờ rơi thông báo về buổi hội thảo thực hành tiếp theo.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "launch",
+    "vi": "ra mắt",
+    "topic": "Tiếp thị",
+    "example": "We plan to launch the new app at the technology fair.",
+    "translation": "Chúng tôi dự định ra mắt ứng dụng mới tại hội chợ công nghệ.",
+    "pos": "động từ"
+  },
+  {
+    "word": "promote",
+    "vi": "quảng bá",
+    "topic": "Tiếp thị",
+    "example": "Local cafés agreed to promote the weekend book festival.",
+    "translation": "Các quán cà phê địa phương đồng ý quảng bá lễ hội sách cuối tuần.",
+    "pos": "động từ"
+  },
+  {
+    "word": "sponsor",
+    "vi": "tài trợ",
+    "topic": "Tiếp thị",
+    "example": "The sports shop will sponsor the city's annual cycling race.",
+    "translation": "Cửa hàng thể thao sẽ tài trợ cho giải đua xe đạp thường niên của thành phố.",
+    "pos": "động từ"
+  },
+  {
+    "word": "publicity",
+    "vi": "sự chú ý từ công chúng và truyền thông",
+    "topic": "Tiếp thị",
+    "example": "The design award brought the small company valuable publicity.",
+    "translation": "Giải thưởng thiết kế giúp công ty nhỏ thu hút được sự chú ý có giá trị từ công chúng và truyền thông.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "press release",
+    "vi": "thông cáo báo chí",
+    "topic": "Tiếp thị",
+    "example": "The press release announced the opening of a new research center.",
+    "translation": "Thông cáo báo chí công bố việc khai trương trung tâm nghiên cứu mới.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "market research",
+    "vi": "nghiên cứu thị trường",
+    "topic": "Tiếp thị",
+    "example": "Our market research showed strong demand for smaller lunch boxes.",
+    "translation": "Nghiên cứu thị trường của chúng tôi cho thấy nhu cầu cao đối với hộp cơm nhỏ hơn.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "questionnaire",
+    "vi": "bảng câu hỏi",
+    "topic": "Tiếp thị",
+    "example": "Visitors completed a short questionnaire after testing the new speaker.",
+    "translation": "Khách tham quan điền bảng câu hỏi ngắn sau khi dùng thử chiếc loa mới.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "consumer",
+    "vi": "người tiêu dùng",
+    "topic": "Tiếp thị",
+    "example": "A typical consumer in this study shops online twice a month.",
+    "translation": "Một người tiêu dùng điển hình trong nghiên cứu này mua sắm trực tuyến hai lần mỗi tháng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "brand awareness",
+    "vi": "mức độ nhận biết thương hiệu",
+    "topic": "Tiếp thị",
+    "example": "Free samples helped increase brand awareness among office workers.",
+    "translation": "Các mẫu dùng thử miễn phí giúp tăng mức độ nhận biết thương hiệu trong giới nhân viên văn phòng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "testimonial",
+    "vi": "lời chứng thực của khách hàng",
+    "topic": "Tiếp thị",
+    "example": "The website features a testimonial from a longtime client.",
+    "translation": "Trang web đăng lời chứng thực từ một khách hàng lâu năm.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "endorsement",
+    "vi": "sự chứng thực hoặc giới thiệu",
+    "topic": "Tiếp thị",
+    "example": "An endorsement from a local chef helped the new sauce sell quickly.",
+    "translation": "Lời giới thiệu của một đầu bếp địa phương giúp loại nước xốt mới bán chạy.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "market segment",
+    "vi": "phân khúc thị trường",
+    "topic": "Tiếp thị",
+    "example": "College students form the fastest-growing market segment for this service.",
+    "translation": "Sinh viên đại học là phân khúc thị trường tăng trưởng nhanh nhất của dịch vụ này.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "loyalty program",
+    "vi": "chương trình khách hàng thân thiết",
+    "topic": "Tiếp thị",
+    "example": "Our loyalty program gives shoppers one point for every dollar spent.",
+    "translation": "Chương trình khách hàng thân thiết tặng người mua một điểm cho mỗi đô la chi tiêu.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "trade fair",
+    "vi": "hội chợ thương mại",
+    "topic": "Tiếp thị",
+    "example": "At the trade fair, buyers could compare samples from twenty suppliers.",
+    "translation": "Tại hội chợ thương mại, người mua có thể so sánh sản phẩm mẫu của hai mươi nhà cung cấp.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "sample",
+    "vi": "mẫu dùng thử",
+    "topic": "Tiếp thị",
+    "example": "The sales team sent a sample of the new tea to each café.",
+    "translation": "Đội ngũ bán hàng gửi một mẫu trà mới cho mỗi quán cà phê.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "newsletter",
+    "vi": "bản tin định kỳ",
+    "topic": "Tiếp thị",
+    "example": "Our monthly newsletter introduces a different local maker in each issue.",
+    "translation": "Mỗi số bản tin hằng tháng của chúng tôi giới thiệu một nhà sản xuất địa phương khác nhau.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "subscription",
+    "vi": "gói đăng ký định kỳ",
+    "topic": "Tiếp thị",
+    "example": "The magazine offers a discounted subscription for new readers.",
+    "translation": "Tạp chí cung cấp gói đăng ký với giá ưu đãi cho độc giả mới.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "word of mouth",
+    "vi": "sự truyền miệng",
+    "topic": "Tiếp thị",
+    "example": "Most early customers discovered the bakery through word of mouth.",
+    "translation": "Phần lớn khách hàng ban đầu biết đến tiệm bánh qua truyền miệng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "reach",
+    "vi": "mức độ tiếp cận",
+    "topic": "Tiếp thị",
+    "example": "Advertising on buses increased the campaign's reach outside the city center.",
+    "translation": "Quảng cáo trên xe buýt giúp chiến dịch tiếp cận nhiều người hơn ở ngoài trung tâm thành phố.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "shipment",
+    "vi": "lô hàng được vận chuyển",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The first shipment of chairs will arrive on Tuesday.",
+    "translation": "Lô ghế đầu tiên sẽ đến vào thứ ba.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "freight",
+    "vi": "hàng vận chuyển số lượng lớn",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "Most of our freight travels by rail to the northern warehouse.",
+    "translation": "Phần lớn hàng hóa của chúng tôi được chuyển bằng đường sắt đến kho phía bắc.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "warehouse",
+    "vi": "nhà kho",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The warehouse has a separate entrance for delivery trucks.",
+    "translation": "Nhà kho có lối vào riêng cho xe tải giao hàng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "inventory",
+    "vi": "hàng tồn kho",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The store reduced its inventory before moving to a smaller building.",
+    "translation": "Cửa hàng giảm lượng hàng tồn kho trước khi chuyển đến tòa nhà nhỏ hơn.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "dispatch",
+    "vi": "gửi hàng đi",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "We dispatch orders placed before noon on the same day.",
+    "translation": "Chúng tôi gửi đi trong ngày các đơn hàng được đặt trước buổi trưa.",
+    "pos": "động từ"
+  },
+  {
+    "word": "courier",
+    "vi": "nhân viên chuyển phát",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The courier collected the signed papers at the reception desk.",
+    "translation": "Nhân viên chuyển phát nhận các giấy tờ đã ký tại quầy lễ tân.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "delivery note",
+    "vi": "phiếu giao hàng",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "Please sign the delivery note after checking the number of boxes.",
+    "translation": "Vui lòng ký phiếu giao hàng sau khi kiểm tra số lượng thùng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "packing list",
+    "vi": "phiếu kê hàng đóng gói",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The packing list shows the contents of each numbered carton.",
+    "translation": "Phiếu kê hàng đóng gói cho biết từng thùng được đánh số chứa những gì.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "customs",
+    "vi": "hải quan",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The spare parts cleared customs on Thursday morning.",
+    "translation": "Các phụ tùng đã thông quan vào sáng thứ năm.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "import duty",
+    "vi": "thuế nhập khẩu",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The importer paid the import duty before collecting the goods.",
+    "translation": "Đơn vị nhập khẩu đã nộp thuế nhập khẩu trước khi nhận hàng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "cargo",
+    "vi": "hàng hóa chuyên chở",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The captain checked the weight of the cargo before departure.",
+    "translation": "Thuyền trưởng kiểm tra trọng lượng hàng hóa trước khi khởi hành.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "container",
+    "vi": "công-ten-nơ",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The workers loaded the furniture into a container bound for Singapore.",
+    "translation": "Công nhân xếp đồ nội thất vào một công-ten-nơ đi Singapore.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "pallet",
+    "vi": "pa-lét kê hàng",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "Place the cartons on a pallet to keep them off the damp floor.",
+    "translation": "Hãy đặt các thùng lên pa-lét để tránh tiếp xúc với sàn ẩm.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "loading dock",
+    "vi": "khu vực bốc dỡ hàng",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The driver should report to the loading dock behind the store.",
+    "translation": "Tài xế cần đến khu vực bốc dỡ hàng phía sau cửa hàng để làm thủ tục.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "tracking number",
+    "vi": "mã vận đơn",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "Your tracking number appears in the shipping confirmation email.",
+    "translation": "Mã vận đơn của bạn nằm trong email xác nhận gửi hàng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "destination",
+    "vi": "điểm đến",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The final destination of this shipment is our new showroom.",
+    "translation": "Điểm đến cuối cùng của lô hàng này là phòng trưng bày mới của chúng tôi.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "route",
+    "vi": "tuyến đường",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "Road repairs forced the driver to take a longer route.",
+    "translation": "Việc sửa đường khiến tài xế phải đi theo tuyến đường dài hơn.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "in transit",
+    "vi": "đang trên đường vận chuyển",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The parts are still in transit and should reach the factory tomorrow.",
+    "translation": "Các phụ tùng vẫn đang trên đường vận chuyển và dự kiến sẽ đến nhà máy vào ngày mai.",
+    "pos": "cụm từ"
+  },
+  {
+    "word": "fragile",
+    "vi": "dễ vỡ",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "Mark the package as fragile because it contains glass samples.",
+    "translation": "Hãy ghi hàng dễ vỡ lên kiện vì bên trong có các mẫu bằng thủy tinh.",
+    "pos": "tính từ"
+  },
+  {
+    "word": "perishable",
+    "vi": "dễ hư hỏng",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The warehouse uses cold rooms for perishable goods.",
+    "translation": "Nhà kho dùng phòng lạnh để bảo quản hàng dễ hư hỏng.",
+    "pos": "tính từ"
+  },
+  {
+    "word": "consignment",
+    "vi": "lô hàng ký gửi",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "A consignment of handmade cups arrived from the pottery studio.",
+    "translation": "Một lô cốc thủ công ký gửi từ xưởng gốm đã đến.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "distributor",
+    "vi": "nhà phân phối",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The distributor delivers fresh produce to shops across the region.",
+    "translation": "Nhà phân phối giao nông sản tươi cho các cửa hàng khắp khu vực.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "back order",
+    "vi": "đơn đặt hàng chờ có hàng",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "The supplier placed the missing part on back order.",
+    "translation": "Nhà cung cấp đưa phụ tùng còn thiếu vào danh sách đặt chờ có hàng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "lead time",
+    "vi": "thời gian từ khi đặt đến khi nhận hàng",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "Allow a lead time of three weeks for custom office furniture.",
+    "translation": "Hãy dự trù ba tuần từ lúc đặt đến khi nhận đồ nội thất văn phòng làm theo yêu cầu.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "handling fee",
+    "vi": "phí xử lý hàng",
+    "topic": "Vận chuyển hàng hóa",
+    "example": "A small handling fee covers protective packing materials.",
+    "translation": "Một khoản phí xử lý hàng nhỏ dùng để chi trả vật liệu đóng gói bảo vệ.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "assembly line",
+    "vi": "dây chuyền lắp ráp",
+    "topic": "Sản xuất",
+    "example": "The assembly line stops automatically if a part is missing.",
+    "translation": "Dây chuyền lắp ráp tự động dừng nếu thiếu một bộ phận.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "raw material",
+    "vi": "nguyên liệu thô",
+    "topic": "Sản xuất",
+    "example": "Bamboo is the main raw material in these storage baskets.",
+    "translation": "Tre là nguyên liệu thô chính để làm các giỏ đựng đồ này.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "component",
+    "vi": "linh kiện",
+    "topic": "Sản xuất",
+    "example": "Each component is tested before it reaches the assembly line.",
+    "translation": "Mỗi linh kiện đều được kiểm tra trước khi chuyển đến dây chuyền lắp ráp.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "prototype",
+    "vi": "nguyên mẫu",
+    "topic": "Sản xuất",
+    "example": "The engineers built a prototype to test the new handle design.",
+    "translation": "Các kỹ sư chế tạo một nguyên mẫu để thử thiết kế tay cầm mới.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "machinery",
+    "vi": "máy móc",
+    "topic": "Sản xuất",
+    "example": "The factory bought quieter machinery for its night shift.",
+    "translation": "Nhà máy mua máy móc ít gây tiếng ồn hơn cho ca đêm.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "equipment",
+    "vi": "thiết bị",
+    "topic": "Sản xuất",
+    "example": "Store the measuring equipment in a dry cabinet after use.",
+    "translation": "Hãy cất thiết bị đo trong tủ khô ráo sau khi sử dụng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "production run",
+    "vi": "đợt sản xuất",
+    "topic": "Sản xuất",
+    "example": "The first production run will produce five hundred lamps.",
+    "translation": "Đợt sản xuất đầu tiên sẽ cho ra năm trăm chiếc đèn.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "batch",
+    "vi": "mẻ sản xuất",
+    "topic": "Sản xuất",
+    "example": "Each batch of paint carries a code showing when it was mixed.",
+    "translation": "Mỗi mẻ sơn có mã cho biết thời điểm pha.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "quality control",
+    "vi": "kiểm soát chất lượng",
+    "topic": "Sản xuất",
+    "example": "The factory added an extra quality control step before packaging.",
+    "translation": "Nhà máy bổ sung một bước kiểm soát chất lượng trước khi đóng gói.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "inspect",
+    "vi": "kiểm tra",
+    "topic": "Sản xuất",
+    "example": "Technicians inspect the seals before filling the bottles.",
+    "translation": "Kỹ thuật viên kiểm tra gioăng kín trước khi rót chất lỏng vào chai.",
+    "pos": "động từ"
+  },
+  {
+    "word": "specification",
+    "vi": "thông số kỹ thuật",
+    "topic": "Sản xuất",
+    "example": "The supplier checked the diameter against the specification on the drawing.",
+    "translation": "Nhà cung cấp đối chiếu đường kính với thông số kỹ thuật trên bản vẽ.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "precision",
+    "vi": "độ chính xác",
+    "topic": "Sản xuất",
+    "example": "The new cutter improves precision when shaping small metal parts.",
+    "translation": "Máy cắt mới tăng độ chính xác khi tạo hình các chi tiết kim loại nhỏ.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "durable",
+    "vi": "bền",
+    "topic": "Sản xuất",
+    "example": "The team chose a durable fabric for the workers' uniforms.",
+    "translation": "Nhóm chọn loại vải bền để may đồng phục công nhân.",
+    "pos": "tính từ"
+  },
+  {
+    "word": "maintain",
+    "vi": "bảo dưỡng",
+    "topic": "Sản xuất",
+    "example": "Two technicians maintain the machines on the packing line.",
+    "translation": "Hai kỹ thuật viên phụ trách bảo dưỡng máy móc trên dây chuyền đóng gói.",
+    "pos": "động từ"
+  },
+  {
+    "word": "downtime",
+    "vi": "thời gian máy ngừng hoạt động",
+    "topic": "Sản xuất",
+    "example": "Keeping spare belts nearby reduces downtime during repairs.",
+    "translation": "Để sẵn dây curoa dự phòng ở gần giúp giảm thời gian máy ngừng hoạt động khi sửa chữa.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "capacity",
+    "vi": "công suất",
+    "topic": "Sản xuất",
+    "example": "The second oven doubled the bakery's production capacity.",
+    "translation": "Lò nướng thứ hai giúp tăng gấp đôi công suất sản xuất của tiệm bánh.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "output",
+    "vi": "sản lượng",
+    "topic": "Sản xuất",
+    "example": "Daily output rose after the factory installed a second press.",
+    "translation": "Sản lượng mỗi ngày tăng sau khi nhà máy lắp thêm máy ép thứ hai.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "assemble",
+    "vi": "lắp ráp",
+    "topic": "Sản xuất",
+    "example": "Operators assemble the frames before attaching the wheels.",
+    "translation": "Công nhân lắp ráp khung trước khi gắn bánh xe.",
+    "pos": "động từ"
+  },
+  {
+    "word": "automate",
+    "vi": "tự động hóa",
+    "topic": "Sản xuất",
+    "example": "The factory plans to automate the bottle-labeling process.",
+    "translation": "Nhà máy dự định tự động hóa quy trình dán nhãn chai.",
+    "pos": "động từ"
+  },
+  {
+    "word": "safety goggles",
+    "vi": "kính bảo hộ",
+    "topic": "Sản xuất",
+    "example": "Visitors must wear safety goggles near the cutting machines.",
+    "translation": "Khách tham quan phải đeo kính bảo hộ gần khu vực máy cắt.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "operator",
+    "vi": "người vận hành",
+    "topic": "Sản xuất",
+    "example": "The operator checks the pressure gauge at the start of each shift.",
+    "translation": "Người vận hành kiểm tra đồng hồ áp suất vào đầu mỗi ca.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "workstation",
+    "vi": "vị trí làm việc",
+    "topic": "Sản xuất",
+    "example": "Every workstation has a clearly marked emergency stop button.",
+    "translation": "Mỗi vị trí làm việc đều có nút dừng khẩn cấp được đánh dấu rõ ràng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "spare part",
+    "vi": "phụ tùng dự phòng",
+    "topic": "Sản xuất",
+    "example": "We keep a spare part for every pump in the building.",
+    "translation": "Chúng tôi dự trữ phụ tùng cho từng máy bơm trong tòa nhà.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "packaging",
+    "vi": "bao bì",
+    "topic": "Sản xuất",
+    "example": "The company redesigned the packaging to use less plastic.",
+    "translation": "Công ty thiết kế lại bao bì để sử dụng ít nhựa hơn.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "recall",
+    "vi": "thu hồi sản phẩm",
+    "topic": "Sản xuất",
+    "example": "The manufacturer decided to recall the heaters with faulty switches.",
+    "translation": "Nhà sản xuất quyết định thu hồi các máy sưởi có công tắc bị lỗi.",
+    "pos": "động từ"
+  },
+  {
+    "word": "revenue",
+    "vi": "doanh thu",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "Ticket sales account for most of the theater's revenue.",
+    "translation": "Doanh thu của nhà hát phần lớn đến từ việc bán vé.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "profit",
+    "vi": "lợi nhuận",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "The café made a small profit in its first month.",
+    "translation": "Quán cà phê thu được một khoản lợi nhuận nhỏ trong tháng đầu.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "loss",
+    "vi": "khoản lỗ",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "The factory reported a loss after raw material prices rose.",
+    "translation": "Nhà máy báo lỗ sau khi giá nguyên liệu thô tăng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "profit margin",
+    "vi": "biên lợi nhuận",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "Higher delivery costs reduced the profit margin on small orders.",
+    "translation": "Chi phí giao hàng cao hơn làm giảm biên lợi nhuận của các đơn nhỏ.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "forecast",
+    "vi": "dự báo",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "The latest sales forecast assumes steady demand through June.",
+    "translation": "Bản dự báo doanh số mới nhất giả định nhu cầu sẽ ổn định đến hết tháng sáu.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "quarter",
+    "vi": "quý",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "Online sales rose sharply in the final quarter of the year.",
+    "translation": "Doanh số trực tuyến tăng mạnh trong quý cuối năm.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "annual",
+    "vi": "hằng năm",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "The annual review compares sales across all twelve branches.",
+    "translation": "Bản đánh giá hằng năm so sánh doanh số giữa mười hai chi nhánh.",
+    "pos": "tính từ"
+  },
+  {
+    "word": "growth",
+    "vi": "sự tăng trưởng",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "Orders from cafés drove growth in the company's tea business.",
+    "translation": "Đơn hàng từ các quán cà phê thúc đẩy tăng trưởng mảng kinh doanh trà của công ty.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "decline",
+    "vi": "sự sụt giảm",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "The report links the decline in foot traffic to the road closure.",
+    "translation": "Báo cáo cho rằng việc đóng đường có liên quan đến sự sụt giảm lượng khách ghé qua.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "fluctuate",
+    "vi": "dao động",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "Sales of raincoats fluctuate with the weather.",
+    "translation": "Doanh số áo mưa dao động theo thời tiết.",
+    "pos": "động từ"
+  },
+  {
+    "word": "exceed",
+    "vi": "vượt quá",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "We expect membership renewals to exceed last year's total.",
+    "translation": "Chúng tôi dự kiến số lượt gia hạn thành viên sẽ vượt tổng số của năm ngoái.",
+    "pos": "động từ"
+  },
+  {
+    "word": "benchmark",
+    "vi": "mốc so sánh",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "The team uses last year's delivery time as a benchmark.",
+    "translation": "Nhóm sử dụng thời gian giao hàng năm ngoái làm mốc so sánh.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "market share",
+    "vi": "thị phần",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "The brand gained market share by selling smaller, cheaper packages.",
+    "translation": "Thương hiệu tăng thị phần bằng cách bán sản phẩm đóng gói nhỏ hơn với giá rẻ hơn.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "break even",
+    "vi": "hòa vốn",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "The new store needs to sell eighty meals a day to break even.",
+    "translation": "Cửa hàng mới cần bán tám mươi suất ăn mỗi ngày để hòa vốn.",
+    "pos": "cụm động từ"
+  },
+  {
+    "word": "cash flow",
+    "vi": "dòng tiền",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "Shorter payment terms improved the company's cash flow.",
+    "translation": "Thời hạn thanh toán ngắn hơn giúp cải thiện dòng tiền của công ty.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "investment",
+    "vi": "khoản đầu tư",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "The investment in a second oven paid for itself within a year.",
+    "translation": "Khoản đầu tư vào lò nướng thứ hai đã hoàn vốn trong vòng một năm.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "return on investment",
+    "vi": "tỷ suất hoàn vốn đầu tư",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "The director compared the return on investment for two advertising campaigns.",
+    "translation": "Giám đốc so sánh tỷ suất hoàn vốn đầu tư của hai chiến dịch quảng cáo.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "cost-effective",
+    "vi": "hiệu quả về chi phí",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "For small orders, local delivery proved more cost-effective than express shipping.",
+    "translation": "Với các đơn nhỏ, giao hàng nội vùng tỏ ra hiệu quả về chi phí hơn chuyển phát nhanh.",
+    "pos": "tính từ"
+  },
+  {
+    "word": "competitive",
+    "vi": "có tính cạnh tranh",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "Lower storage costs helped the shop keep its prices competitive.",
+    "translation": "Chi phí lưu kho thấp hơn giúp cửa hàng duy trì mức giá cạnh tranh.",
+    "pos": "tính từ"
+  },
+  {
+    "word": "expansion",
+    "vi": "sự mở rộng",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "The retailer delayed its overseas expansion until the following year.",
+    "translation": "Nhà bán lẻ hoãn việc mở rộng ra nước ngoài sang năm sau.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "productivity",
+    "vi": "năng suất",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "Better lighting increased productivity on the evening shift.",
+    "translation": "Hệ thống chiếu sáng tốt hơn giúp tăng năng suất ca tối.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "indicator",
+    "vi": "chỉ số",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "Repeat purchases are a useful indicator of customer loyalty.",
+    "translation": "Việc khách mua lại là chỉ số hữu ích để đánh giá lòng trung thành của khách hàng.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "turnover",
+    "vi": "doanh số",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "The shop's annual turnover rose after it began selling online.",
+    "translation": "Doanh số hằng năm của cửa hàng tăng sau khi bắt đầu bán trực tuyến.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "surplus",
+    "vi": "lượng dư thừa",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "The café used a surplus of lemons to make a seasonal drink.",
+    "translation": "Quán cà phê dùng số chanh dư để làm món nước theo mùa.",
+    "pos": "danh từ"
+  },
+  {
+    "word": "shortfall",
+    "vi": "phần thiếu hụt",
+    "topic": "Hiệu quả kinh doanh",
+    "example": "Extra weekend sales helped cover the shortfall in monthly revenue.",
+    "translation": "Doanh số tăng thêm cuối tuần giúp bù đắp phần thiếu hụt doanh thu tháng.",
+    "pos": "danh từ"
+  }
+]

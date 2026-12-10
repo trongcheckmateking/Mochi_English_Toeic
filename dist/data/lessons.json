@@ -1,0 +1,634 @@
+{
+  "listening": [
+    {
+      "title": "Lịch họp mới",
+      "type": "Nghe thông báo",
+      "stimulus": "Good morning, everyone. Our design meeting will still start at ten thirty, but the small conference room is being painted. Please bring your laptops to Room Four on the second floor instead.",
+      "prompt": "What has changed about the design meeting?",
+      "choices": [
+        "Its starting time",
+        "Its location",
+        "Its topic",
+        "Its date"
+      ],
+      "answer": 1,
+      "explanation": "Giờ họp vẫn là 10 giờ 30. Phòng họp nhỏ đang được sơn nên cả nhóm chuyển đến phòng số 4."
+    },
+    {
+      "title": "Ở quầy tiếp tân",
+      "type": "Chọn lời đáp",
+      "stimulus": "Would you like me to print another copy of the visitor form?",
+      "prompt": "Which response best fits the question?",
+      "choices": [
+        "The visitor arrived on Monday.",
+        "The copy room is upstairs.",
+        "The printer is a new model.",
+        "Yes, please. I filled in the wrong date."
+      ],
+      "answer": 3,
+      "explanation": "Người nói đề nghị in thêm một bản. Lời đáp đồng ý và giải thích đã điền sai ngày phù hợp với lời đề nghị."
+    },
+    {
+      "title": "Bữa trưa của nhóm",
+      "type": "Nghe yêu cầu",
+      "stimulus": "Hi, Maya. Thanks for ordering lunch for the team. Twelve people will be there. Two of them have already ordered their own meals, so could you get sandwiches for the others? I'll take care of the drinks.",
+      "prompt": "How many sandwiches should Maya order?",
+      "choices": [
+        "Ten",
+        "Two",
+        "Twelve",
+        "Fourteen"
+      ],
+      "answer": 0,
+      "explanation": "Có 12 người, trong đó hai người đã tự đặt đồ ăn. Maya cần mua bánh mì cho 10 người còn lại."
+    },
+    {
+      "title": "Nhận bưu kiện",
+      "type": "Nghe tin nhắn",
+      "stimulus": "Hello, this is Leo from reception. A package arrived for your department this morning. It's too heavy for our mail cart. Could someone from your team come down with a trolley before we close at five?",
+      "prompt": "Why does Leo ask the team to come downstairs?",
+      "choices": [
+        "The package has the wrong address.",
+        "The team must sign a contract.",
+        "The package is difficult to move.",
+        "The reception desk is being replaced."
+      ],
+      "answer": 2,
+      "explanation": "Leo nói kiện hàng quá nặng đối với xe đẩy thư và nhờ nhóm mang xe đẩy hàng xuống."
+    },
+    {
+      "title": "Chuyến xe sân bay",
+      "type": "Nghe hướng dẫn",
+      "stimulus": "Passengers for the airport shuttle, please note that construction is blocking our usual stop outside the main entrance. Walk through the station café and wait by the south exit. The shuttle will leave at its regular time.",
+      "prompt": "What should passengers do?",
+      "choices": [
+        "Ask the driver for a new ticket.",
+        "Wait near a different exit.",
+        "Board a later shuttle.",
+        "Meet outside the main entrance."
+      ],
+      "answer": 1,
+      "explanation": "Điểm đón cũ bị chặn. Hành khách cần đi xuyên qua quán cà phê và đợi ở lối ra phía nam. Giờ xe chạy vẫn như cũ."
+    },
+    {
+      "title": "Chiếc bánh sinh nhật",
+      "type": "Chọn lời đáp",
+      "stimulus": "Why hasn't the bakery confirmed our cake order yet?",
+      "prompt": "Which response best answers the question?",
+      "choices": [
+        "It's chocolate with fresh fruit.",
+        "The party starts at noon.",
+        "We ordered from the same bakery last year.",
+        "They're waiting for us to choose the size."
+      ],
+      "answer": 3,
+      "explanation": "Câu hỏi dùng “why” để hỏi nguyên nhân. Tiệm bánh đang đợi nhóm chọn kích cỡ trước khi xác nhận."
+    },
+    {
+      "title": "Đổi lịch giao hàng",
+      "type": "Nghe tin nhắn",
+      "stimulus": "Hi, Ken. Our supplier can deliver the chairs on Thursday afternoon. Unfortunately, our loading bay is booked all afternoon. I've asked for Friday morning instead. Please keep the bay free then, and I'll let you know once the supplier replies.",
+      "prompt": "What is Ken asked to do?",
+      "choices": [
+        "Keep the loading bay available on Friday morning.",
+        "Confirm that the chairs arrived on Thursday.",
+        "Choose a different chair supplier.",
+        "Cancel the afternoon booking."
+      ],
+      "answer": 0,
+      "explanation": "Người gọi đã đề nghị giao sáng thứ Sáu và đang chờ xác nhận. Việc Ken cần làm ngay là giữ trống khu nhận hàng vào thời gian đó."
+    },
+    {
+      "title": "Thẻ vào cửa",
+      "type": "Nghe lời nhắc",
+      "stimulus": "As you leave today's training session, please drop your temporary name tags in the blue box beside the door. Keep the green cards in your folders. You'll need to show those cards to enter tomorrow's workshop.",
+      "prompt": "What will participants need tomorrow?",
+      "choices": [
+        "A temporary name tag",
+        "A blue folder",
+        "A green card",
+        "A completed survey"
+      ],
+      "answer": 2,
+      "explanation": "Thẻ tên tạm thời cần được trả vào hộp xanh dương. Thẻ màu xanh lá phải được giữ lại để vào buổi tập huấn ngày mai."
+    },
+    {
+      "title": "Sửa máy pha cà phê",
+      "type": "Suy ra bước tiếp theo",
+      "stimulus": "Thanks for checking the coffee machine, Andy. The technician said it would work again after we replaced the filter. We did that this morning, but the warning light is still on. Could you give the technician another call?",
+      "prompt": "What has already been done?",
+      "choices": [
+        "The warning light has been removed.",
+        "A new filter has been installed.",
+        "A new coffee machine has been ordered.",
+        "The technician has made a second visit."
+      ],
+      "answer": 1,
+      "explanation": "“We did that this morning” nhắc lại hành động thay bộ lọc ở câu trước. Việc gọi lại cho kỹ thuật viên mới chỉ là đề nghị."
+    },
+    {
+      "title": "Vé hội chợ",
+      "type": "Nghe điều kiện",
+      "stimulus": "Welcome to the regional book fair. General admission includes all talks on the main stage. The editing workshop requires a separate reservation, even for guests with a weekend pass. There are a few seats left. To reserve one, visit the desk opposite the café.",
+      "prompt": "Who needs a separate reservation?",
+      "choices": [
+        "Anyone attending a main-stage talk",
+        "Only guests without a weekend pass",
+        "All visitors who want to enter the café",
+        "Anyone attending the editing workshop"
+      ],
+      "answer": 3,
+      "explanation": "Hội thảo biên tập yêu cầu đặt chỗ riêng, kể cả với khách đã có vé cuối tuần. Vé vào cửa đã bao gồm các buổi nói chuyện ở sân khấu chính."
+    },
+    {
+      "title": "Người mới trong nhóm",
+      "type": "Suy ra vai trò",
+      "stimulus": "Before we look at today's sales figures, I'd like to welcome Clara. She's joining us for six weeks while our usual photographer is away. If you need new images for the online store, please send your requests directly to her.",
+      "prompt": "What will Clara most likely do?",
+      "choices": [
+        "Photograph products for the website.",
+        "Analyze six weeks of sales data.",
+        "Train the usual photographer.",
+        "Manage customer orders online."
+      ],
+      "answer": 0,
+      "explanation": "Clara thay nhiếp ảnh gia trong sáu tuần và sẽ nhận yêu cầu về hình ảnh cho cửa hàng trực tuyến. Hai chi tiết này cho thấy cô sẽ chụp ảnh sản phẩm."
+    },
+    {
+      "title": "Lời nhắn cho ban tổ chức",
+      "type": "Kết hợp chi tiết",
+      "stimulus": "Hello, this is Nina from Oak Street Hotel. We're happy to host your awards dinner for forty guests. Our chef can offer a vegetarian main course, but we need the number of vegetarian meals by Wednesday. The seating chart can wait until Friday. Please call me with the meal count first.",
+      "prompt": "Which information does Nina need first?",
+      "choices": [
+        "The final seating chart",
+        "The name of the chef",
+        "The number of vegetarian meals",
+        "The hotel's street address"
+      ],
+      "answer": 2,
+      "explanation": "Nhà hàng cần số suất chay vào thứ Tư. Sơ đồ chỗ ngồi có thể gửi vào thứ Sáu, nên số suất chay là thông tin cần trước."
+    }
+  ],
+  "reading": [
+    {
+      "title": "Chọn đúng dạng từ",
+      "type": "Điền vào chỗ trống",
+      "stimulus": "The manager praised Linh for responding _____ to the customer's request.",
+      "prompt": "Which word completes the sentence?",
+      "choices": [
+        "prompt",
+        "promptness",
+        "promptly",
+        "prompted"
+      ],
+      "answer": 2,
+      "explanation": "“Responding” là động từ. Trạng từ “promptly” bổ nghĩa cho cách phản hồi, mang nghĩa nhanh chóng."
+    },
+    {
+      "title": "Giờ mở cửa",
+      "type": "Đọc thông báo",
+      "stimulus": "Library notice: On Saturday, the reading room will open at noon instead of nine because the lights are being replaced. Book returns may still be left in the box outside at any time.",
+      "prompt": "What can visitors do before noon on Saturday?",
+      "choices": [
+        "Leave books in the outdoor return box.",
+        "Study in the reading room.",
+        "Ask a librarian to replace a light.",
+        "Collect a book from the service desk."
+      ],
+      "answer": 0,
+      "explanation": "Phòng đọc mở lúc 12 giờ vì đang thay đèn, nhưng hộp trả sách bên ngoài nhận sách bất cứ lúc nào."
+    },
+    {
+      "title": "Một lời mời họp",
+      "type": "Điền vào chỗ trống",
+      "stimulus": "Please send the revised budget to our finance team _____ the meeting begins, so they have time to review it.",
+      "prompt": "Which word completes the sentence?",
+      "choices": [
+        "during",
+        "among",
+        "until",
+        "before"
+      ],
+      "answer": 3,
+      "explanation": "Nhóm tài chính cần thời gian xem ngân sách trước khi họp. “Before” nối hai mệnh đề và thể hiện đúng thứ tự."
+    },
+    {
+      "title": "Mã giảm giá",
+      "type": "Đọc điều kiện",
+      "stimulus": "Use code GREEN at checkout for 15 percent off reusable bottles. The offer applies only to orders placed through our website by May 20. Orders collected in store are eligible if payment is made online.",
+      "prompt": "Which order qualifies for the discount?",
+      "choices": [
+        "A bottle paid for at the store on May 19.",
+        "A bottle paid for online on May 19 and collected in store.",
+        "A bottle ordered online on May 22.",
+        "A reusable cup paid for online on May 18."
+      ],
+      "answer": 1,
+      "explanation": "Điều kiện là mua bình tái sử dụng trên website muộn nhất ngày 20/5. Khách có thể nhận tại cửa hàng nếu đã trả tiền trực tuyến và dùng mã."
+    },
+    {
+      "title": "Một buổi hướng dẫn",
+      "type": "Đọc thư điện tử",
+      "stimulus": "To: New assistants\nSubject: Friday orientation\n\nPlease meet us at the main desk at 8:45. A staff member will take your photo and issue a badge. Bring a photo ID. We will provide notebooks, pens and a printed copy of the schedule.",
+      "prompt": "What must new assistants bring?",
+      "choices": [
+        "A printed schedule",
+        "A recent photograph",
+        "An identification document with a photo",
+        "Their own writing materials"
+      ],
+      "answer": 2,
+      "explanation": "Email yêu cầu người tham dự mang giấy tờ tùy thân có ảnh. Nhân viên sẽ chụp ảnh tại chỗ và cung cấp văn phòng phẩm."
+    },
+    {
+      "title": "Chỉ dẫn cho khách",
+      "type": "Hoàn thành văn bản",
+      "stimulus": "The restaurant entrance on Hill Street is closed for repairs. _____. Signs inside the lobby will guide you to the dining room.",
+      "prompt": "Which sentence best fills the gap?",
+      "choices": [
+        "Guests should enter through the hotel lobby instead.",
+        "Our recipe book is available at the counter.",
+        "Our chef previously worked in Hill Street.",
+        "The restaurant closes at ten every night."
+      ],
+      "answer": 0,
+      "explanation": "Câu trước nói lối vào đang đóng. Câu sau nhắc biển chỉ dẫn trong sảnh. Câu hướng khách đi qua sảnh khách sạn liên kết hai ý đó."
+    },
+    {
+      "title": "Ghế ngồi trên chuyến tàu",
+      "type": "Hiểu nghĩa trong ngữ cảnh",
+      "stimulus": "Our company has secured a block of seats on the 7:20 train for staff traveling to the exhibition. Contact Mai by Thursday if you would like one.",
+      "prompt": "What does “secured” mean in this notice?",
+      "choices": [
+        "Repaired",
+        "Inspected",
+        "Fastened",
+        "Reserved"
+      ],
+      "answer": 3,
+      "explanation": "“Secured a block of seats” trong thông báo đi tàu có nghĩa là công ty đã đặt được một nhóm ghế cho nhân viên."
+    },
+    {
+      "title": "Quầy nhận tài liệu",
+      "type": "Đọc lịch trình",
+      "stimulus": "Tuesday conference\n8:00–9:00 | Registration | Lobby\n9:00–10:00 | Opening talk | Hall A\n10:15–11:00 | Product workshops | Rooms 2–5\nAfter 9:00, late arrivals should collect their badges from the information desk in Hall B.",
+      "prompt": "A guest arrives at 9:20. Where should she collect her badge?",
+      "choices": [
+        "In the lobby",
+        "In Hall B",
+        "At the entrance to Hall A",
+        "In Room 2"
+      ],
+      "answer": 1,
+      "explanation": "Sau 9 giờ, khách đến muộn phải đến quầy thông tin ở Hall B. Hall A là nơi đang diễn ra bài phát biểu, không phải nơi nhận thẻ."
+    },
+    {
+      "title": "Thay đổi ca làm",
+      "type": "Đọc chuỗi tin nhắn",
+      "stimulus": "Linh, 9:05: Could you cover my Thursday morning shift? I have a class until noon.\nDan, 9:09: I can start at ten. Will that help?\nLinh, 9:12: Yes. Ben has agreed to work from eight until you arrive.",
+      "prompt": "Who will work at 9:30 on Thursday?",
+      "choices": [
+        "Linh",
+        "Dan",
+        "Ben",
+        "Linh and Dan"
+      ],
+      "answer": 2,
+      "explanation": "Ben nhận làm từ 8 giờ cho đến khi Dan đến lúc 10 giờ. Vì vậy Ben phụ trách lúc 9 giờ 30."
+    },
+    {
+      "title": "Đợt thử dịch vụ",
+      "type": "Suy luận từ email",
+      "stimulus": "Thank you for testing our bicycle rental app. Several users said it took too long to find an available bike. In the next version, the map will open as soon as you sign in. Please try it again next week and tell us whether this change helps.",
+      "prompt": "Why will the app open the map automatically?",
+      "choices": [
+        "To make available bicycles easier to locate.",
+        "To show riders their past journeys.",
+        "To let users sign in without a password.",
+        "To help users pay for longer rides."
+      ],
+      "answer": 0,
+      "explanation": "Người dùng mất nhiều thời gian tìm xe còn trống. Mở bản đồ ngay khi đăng nhập là thay đổi nhằm giải quyết đúng vấn đề đó."
+    },
+    {
+      "title": "Đối chiếu hóa đơn",
+      "type": "Đọc hai văn bản",
+      "stimulus": "Order confirmation: Four desk lamps at $30 each. Delivery is free for orders over $100.\n\nMessage from customer: All four lamps arrived undamaged. However, my invoice lists a $10 delivery charge in addition to the price of the lamps. Could you send an updated invoice?",
+      "prompt": "What total should appear on the updated invoice?",
+      "choices": [
+        "$110",
+        "$130",
+        "$100",
+        "$120"
+      ],
+      "answer": 3,
+      "explanation": "Bốn đèn có tổng giá 4 × 30 = 120 đô la, vượt mức 100 đô la để được miễn phí giao hàng. Hóa đơn đúng là 120 đô la."
+    },
+    {
+      "title": "Chọn địa điểm tập huấn",
+      "type": "Đọc email và bảng chào giá",
+      "stimulus": "Email: We need a room on June 12 for 28 people. Our budget is $250, including equipment. A projector is essential.\n\nOffers for June 12:\nElm Room: 30 seats, $230, projector included.\nPine Room: 25 seats, $200, projector included.\nOak Room: 35 seats, $240, projector rental $30.\nBirch Room: 40 seats, $220, no projector available.",
+      "prompt": "Which room meets all the requirements?",
+      "choices": [
+        "Pine Room",
+        "Elm Room",
+        "Oak Room",
+        "Birch Room"
+      ],
+      "answer": 1,
+      "explanation": "Elm có đủ 30 ghế, máy chiếu và giá 230 đô la. Pine thiếu chỗ, Oak vượt ngân sách khi thuê máy chiếu còn Birch thiếu máy chiếu."
+    }
+  ],
+  "speaking": [
+    {
+      "title": "Thông báo mở cửa",
+      "type": "Đọc thành tiếng",
+      "stimulus": "Welcome to Greenfield Market. Our customer service desk is now open on the first floor. If you need help finding a product, please speak to a member of our team.",
+      "prompt": "Đọc to thông báo bằng tiếng Anh. Ngắt nhẹ sau mỗi câu và làm rõ thông tin về địa điểm.",
+      "model": "Welcome to Greenfield Market. Our customer service desk is now open on the first floor. If you need help finding a product, please speak to a member of our team.",
+      "criteria": [
+        "Mình đọc đủ ba câu và giữ được nhịp đều.",
+        "Mình nhấn rõ “customer service desk” và “first floor”.",
+        "Mình ngắt sau “product” để phần hướng dẫn cuối câu dễ hiểu."
+      ]
+    },
+    {
+      "title": "Một cuộc hẹn buổi sáng",
+      "type": "Đọc thành tiếng",
+      "stimulus": "Your dental appointment is scheduled for Tuesday, June eighteenth, at ten fifteen. Please arrive ten minutes early to complete a short form. Call us by Monday if you need to change your appointment.",
+      "prompt": "Đọc tin nhắn nhắc lịch bằng tiếng Anh. Chú ý phân biệt giờ hẹn với số phút cần đến sớm.",
+      "model": "Your dental appointment is scheduled for Tuesday, June eighteenth, at ten fifteen. Please arrive ten minutes early to complete a short form. Call us by Monday if you need to change your appointment.",
+      "criteria": [
+        "Mình đọc rõ ngày “June eighteenth” và giờ “ten fifteen”.",
+        "Người nghe phân biệt được giờ hẹn với “ten minutes early”.",
+        "Mình ngắt trước “if you need to change your appointment”."
+      ]
+    },
+    {
+      "title": "Cách bạn đi học",
+      "type": "Trả lời câu hỏi",
+      "stimulus": "A classmate asks: How do you usually get to campus, and why do you choose that way of traveling?",
+      "prompt": "Trả lời bằng tiếng Anh trong khoảng 15–25 giây. Nêu phương tiện và một lý do cụ thể.",
+      "model": "I usually take the bus to campus. The bus stop is close to my apartment, and I can review my notes on the way. If I have an early exam, I leave home a little earlier.",
+      "criteria": [
+        "Mình gọi tên phương tiện ở câu đầu.",
+        "Mình nêu một lý do cụ thể cho lựa chọn này.",
+        "Mình dùng thì hiện tại đơn để kể về thói quen."
+      ]
+    },
+    {
+      "title": "Nhận điện thoại thay đồng nghiệp",
+      "type": "Đóng vai",
+      "stimulus": "Sam, a client, calls for Ms. Lee. She is in a meeting until two. You can take a message or ask her to call back.",
+      "prompt": "Trả lời khách hàng bằng tiếng Anh. Nói khi nào cô Lee có thể phản hồi và đề nghị giúp người gọi.",
+      "model": "Thanks for calling, Sam. Ms. Lee is in a meeting until two this afternoon. Would you like to leave a message, or shall I ask her to call you back after the meeting?",
+      "criteria": [
+        "Mình nói rõ cô Lee đang họp đến 2 giờ.",
+        "Mình đề nghị ghi lời nhắn hoặc nhờ cô gọi lại.",
+        "Mình giữ cách xưng hô lịch sự khi nói với khách hàng."
+      ]
+    },
+    {
+      "title": "Giới thiệu lịch trình",
+      "type": "Trả lời theo thông tin",
+      "stimulus": "Workshop schedule: Check-in, 8:30 in the lobby. Product demonstration, 9:00 in Hall A. Lunch, 12:15 in the garden café.\nA visitor asks: When and where does the demonstration start?",
+      "prompt": "Trả lời bằng tiếng Anh, dùng đúng hai chi tiết trong lịch. Có thể nhắc thêm giờ làm thủ tục.",
+      "model": "The product demonstration starts at nine o'clock in Hall A. If you'd like to check in first, the registration desk opens in the lobby at eight thirty.",
+      "criteria": [
+        "Mình nói đúng giờ bắt đầu là 9 giờ.",
+        "Mình nói đúng địa điểm Hall A.",
+        "Nếu nhắc việc làm thủ tục, mình phân biệt rõ việc đó với buổi trình diễn."
+      ]
+    },
+    {
+      "title": "Hướng dẫn đến văn phòng",
+      "type": "Đưa chỉ dẫn",
+      "stimulus": "A guest is standing at the reception desk. Your office is on the third floor. The elevator is opposite reception. After leaving the elevator, turn left. Your office is the second door on the right.",
+      "prompt": "Hướng dẫn khách đến văn phòng bằng tiếng Anh theo đúng thứ tự. Nói đủ chậm để khách làm theo.",
+      "model": "Take the elevator opposite reception up to the third floor. When you get out, turn left. Our office is the second door on your right. I'll meet you there.",
+      "criteria": [
+        "Mình chỉ đúng thang máy và tầng cần đến.",
+        "Mình nói rẽ trái sau khi ra khỏi thang máy.",
+        "Mình kết thúc bằng vị trí cửa thứ hai bên phải."
+      ]
+    },
+    {
+      "title": "Đổi lịch với đối tác",
+      "type": "Đề xuất phương án",
+      "stimulus": "You have a call with Alex on Thursday at 3 p.m. A training session now overlaps with the call. You are free Thursday at 4:30 p.m. or Friday at 10 a.m.",
+      "prompt": "Để lại lời nhắn tiếng Anh khoảng 30 giây. Giải thích lý do, đề xuất hai khung giờ mới và xin xác nhận.",
+      "model": "Hi Alex, this is Minh. A training session now overlaps with our call at three on Thursday. Could we move it to four thirty that afternoon or ten on Friday morning? Please let me know which time works better for you. Thank you.",
+      "criteria": [
+        "Mình giải thích vì sao cần đổi lịch.",
+        "Mình nêu đúng cả hai khung giờ mới.",
+        "Mình mời Alex chọn và xác nhận một khung giờ."
+      ]
+    },
+    {
+      "title": "Xử lý món bị giao nhầm",
+      "type": "Giải quyết tình huống",
+      "stimulus": "A customer ordered a vegetarian lunch, but a chicken sandwich arrived. A replacement can be delivered in twenty minutes. The customer may also choose a refund.",
+      "prompt": "Gửi lời nhắn tiếng Anh cho khách. Thừa nhận giao sai món, đưa ra hai phương án và hỏi khách muốn chọn cách nào.",
+      "model": "Hello, I'm calling about your lunch order. I'm sorry we sent a chicken sandwich instead of the vegetarian meal. We can deliver the correct lunch in twenty minutes or give you a refund. Which option would you prefer?",
+      "criteria": [
+        "Mình xác định đúng lỗi giao nhầm món.",
+        "Mình nói rõ hai lựa chọn và thời gian giao lại.",
+        "Mình hỏi ý khách với giọng lịch sự."
+      ]
+    },
+    {
+      "title": "Hỗ trợ đồng nghiệp mới",
+      "type": "Kể trải nghiệm",
+      "stimulus": "Think about a time when you learned a new tool, in a class or at work. What made learning it easier?",
+      "prompt": "Kể một trải nghiệm bằng tiếng Anh trong khoảng 30–45 giây. Nêu công cụ, hành động đã làm và kết quả.",
+      "model": "Last semester I learned to use a shared calendar for a group project. A teammate showed me how to add deadlines, and then I entered our next three tasks myself. Practicing with real dates helped me remember the steps. By the next meeting, I could update the calendar without help.",
+      "criteria": [
+        "Mình giới thiệu được một công cụ cụ thể.",
+        "Mình kể ít nhất một hành động và dùng thì quá khứ phù hợp.",
+        "Mình cho biết hành động đó giúp mình làm được gì."
+      ]
+    },
+    {
+      "title": "Học một mình hay học nhóm",
+      "type": "Trình bày quan điểm",
+      "stimulus": "Some students study English alone, while others prefer working with a partner. Which do you prefer for speaking practice?",
+      "prompt": "Nêu lựa chọn bằng tiếng Anh trong khoảng 45 giây. Đưa ra lý do và một ví dụ thực tế.",
+      "model": "I prefer practicing with a partner. When I speak alone, I can repeat familiar sentences, but a partner asks questions that I don't expect. For example, my classmate and I practiced a restaurant conversation yesterday. She changed her order halfway through, so I had to listen carefully and respond in my own words.",
+      "criteria": [
+        "Mình nêu rõ mình chọn cách nào.",
+        "Mình giải thích vì sao lựa chọn đó giúp luyện nói.",
+        "Mình dùng một ví dụ có chi tiết cụ thể."
+      ]
+    },
+    {
+      "title": "So sánh hai địa điểm",
+      "type": "So sánh và đề xuất",
+      "stimulus": "Your team is choosing a place for a planning session. Room A is free and next to the office, but has no screen. Room B is a 15-minute walk away, costs $40, and has a large screen. The team needs to review several charts.",
+      "prompt": "Bằng tiếng Anh, đề xuất một địa điểm, so sánh ưu nhược điểm và liên hệ với nhu cầu của nhóm.",
+      "model": "I'd choose Room B because we need to look at several charts together. Room A is closer and free, but without a screen, people at the back might miss important details. The short walk and the forty-dollar fee seem worthwhile for this meeting.",
+      "criteria": [
+        "Mình xác định phòng muốn chọn.",
+        "Mình so sánh ít nhất hai chi tiết chính xác về hai phòng.",
+        "Mình liên hệ đề xuất với nhu cầu xem biểu đồ."
+      ]
+    },
+    {
+      "title": "Một thay đổi cho thư viện",
+      "type": "Lập luận có ví dụ",
+      "stimulus": "The campus library can either stay open one hour later on weekdays or open one hour earlier on Saturdays. Which change would benefit students more?",
+      "prompt": "Trình bày quan điểm bằng tiếng Anh trong khoảng 60 giây. Nêu một lợi ích, một ví dụ và giải thích vì sao phương án còn lại ít phù hợp hơn trong trường hợp của cậu.",
+      "model": "I would extend the weekday evening hours. Many students finish classes late, especially when they have lab sessions. For example, my project group meets after our last class on Wednesday, and an extra hour would let us finish our work together. Opening earlier on Saturday would help some students, but several of us commute and rarely go to campus on weekends.",
+      "criteria": [
+        "Mình nêu lựa chọn ngay đầu câu trả lời.",
+        "Mình có ví dụ minh họa cho lợi ích đã nêu.",
+        "Mình giải thích được một hạn chế của lựa chọn còn lại."
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "title": "Gửi tài liệu đúng hạn",
+      "type": "Đặt câu theo ngữ cảnh",
+      "stimulus": "Your team needs the report by Friday. Use both words: submit / deadline.",
+      "prompt": "Viết một câu tiếng Anh có cả hai từ gợi ý. Cậu có thể chia động từ cho phù hợp.",
+      "model": "We need to submit the report before Friday's deadline.",
+      "criteria": [
+        "Câu có động từ “submit” hoặc dạng chia phù hợp và danh từ “deadline”.",
+        "Câu cho thấy hạn nộp báo cáo là thứ Sáu.",
+        "Câu có chủ ngữ, động từ và dấu kết câu."
+      ]
+    },
+    {
+      "title": "Một buổi sáng ở quầy vé",
+      "type": "Đặt câu theo ngữ cảnh",
+      "stimulus": "Two passengers are waiting near the ticket counter. Use both words: passengers / while.",
+      "prompt": "Viết một câu tiếng Anh dùng hai từ gợi ý để diễn tả hai hành động đang xảy ra cùng lúc.",
+      "model": "Two passengers are checking the timetable while they wait near the ticket counter.",
+      "criteria": [
+        "Mình dùng được “passengers” và “while”.",
+        "Mình diễn tả hai hành động có thể xảy ra cùng lúc.",
+        "Động từ phù hợp với chủ ngữ số nhiều “passengers”."
+      ]
+    },
+    {
+      "title": "Chỉ dẫn cho cộng sự",
+      "type": "Viết lời nhắn",
+      "stimulus": "New teammate: Where can I find the meeting notes?\nThe notes are in the shared folder called Weekly Updates.",
+      "prompt": "Viết lời nhắn tiếng Anh gồm 1–2 câu. Chỉ đúng vị trí và đề nghị giúp nếu bạn ấy gặp khó khăn.",
+      "model": "You'll find the meeting notes in the shared folder called Weekly Updates. Let me know if you have trouble opening it.",
+      "criteria": [
+        "Mình nêu đúng tên thư mục “Weekly Updates”.",
+        "Mình đề nghị giúp nếu người nhận gặp khó khăn.",
+        "Lời nhắn ngắn và dễ làm theo."
+      ]
+    },
+    {
+      "title": "Đổi giờ phỏng vấn",
+      "type": "Phản hồi email",
+      "stimulus": "From: Hiring team\nWe would like to interview you on Monday at 9 a.m. Please confirm whether you can attend.\n\nYou have an exam that morning but are free after 2 p.m.",
+      "prompt": "Viết email phản hồi bằng tiếng Anh. Cảm ơn, giải thích ngắn gọn và đề xuất một giờ cụ thể sau 14 giờ cùng ngày.",
+      "model": "Dear hiring team,\nThank you for inviting me to interview. I have an exam on Monday morning, so I can't attend at nine. Would Monday at three in the afternoon work for you?\nBest regards,\nMinh",
+      "criteria": [
+        "Mình cảm ơn vì lời mời phỏng vấn.",
+        "Mình giải thích được lý do không đến lúc 9 giờ.",
+        "Mình đề xuất một giờ cụ thể sau 14 giờ thứ Hai."
+      ]
+    },
+    {
+      "title": "Thông báo bảo trì",
+      "type": "Viết thông báo",
+      "stimulus": "The office kitchen will be closed from 1 p.m. to 3 p.m. on Wednesday for maintenance. A small kitchen on the second floor will remain open.",
+      "prompt": "Soạn thông báo ngắn bằng tiếng Anh cho đồng nghiệp. Cho biết địa điểm, khung giờ, lý do và nơi có thể sử dụng thay thế.",
+      "model": "The office kitchen will be closed for maintenance this Wednesday from 1 p.m. to 3 p.m. During that time, please use the small kitchen on the second floor. Thank you for your patience.",
+      "criteria": [
+        "Mình nói rõ bếp văn phòng sẽ đóng để bảo trì.",
+        "Mình ghi đúng thứ Tư, từ 13 giờ đến 15 giờ.",
+        "Mình hướng dẫn đồng nghiệp đến bếp ở tầng hai."
+      ]
+    },
+    {
+      "title": "Hỏi trước khi đặt phòng",
+      "type": "Email yêu cầu thông tin",
+      "stimulus": "You are booking a hotel room for a guest arriving on April 8. Before booking, you need to know whether breakfast is included and whether the hotel offers an airport shuttle.",
+      "prompt": "Viết email tiếng Anh cho khách sạn. Nêu ngày khách đến và đặt hai câu hỏi cần thiết.",
+      "model": "Dear reservations team,\nI'm arranging a room for a guest arriving on April 8. Could you tell me whether breakfast is included in the room rate? I'd also like to know if you offer an airport shuttle.\nThank you,\nMinh",
+      "criteria": [
+        "Mình ghi đúng ngày 8 tháng 4.",
+        "Mình hỏi rõ bữa sáng có nằm trong giá phòng không.",
+        "Mình hỏi về dịch vụ xe đưa đón sân bay."
+      ]
+    },
+    {
+      "title": "Báo giao thiếu hàng",
+      "type": "Viết email khiếu nại",
+      "stimulus": "Order 841 included five desk lamps, but only four arrived. The packaging was undamaged. You would like the missing lamp delivered by Friday.",
+      "prompt": "Viết email tiếng Anh cho nhà cung cấp. Dùng giọng lịch sự, nêu mã đơn, sự chênh lệch và yêu cầu có thời hạn.",
+      "model": "Dear support team,\nI'm writing about order 841. We ordered five desk lamps, but the package contained only four. The box arrived undamaged. Could you send the missing lamp so that it reaches our office by Friday?\nBest regards,\nMinh",
+      "criteria": [
+        "Mình nêu đúng mã đơn 841.",
+        "Mình phân biệt số lượng đã đặt và số lượng đã nhận.",
+        "Mình yêu cầu giao chiếc đèn còn thiếu chậm nhất vào thứ Sáu."
+      ]
+    },
+    {
+      "title": "Thay đổi kế hoạch sự kiện",
+      "type": "Viết email cập nhật",
+      "stimulus": "Rain is expected on the day of your welcome lunch. It will now take place in Hall C instead of the garden. The start time is still 12:30. Attendees should reply by Tuesday if they need a vegetarian meal.",
+      "prompt": "Viết email tiếng Anh đến người tham dự. Nêu điều thay đổi, điều được giữ nguyên và việc người nhận cần làm.",
+      "model": "Hello everyone,\nBecause rain is expected, our welcome lunch will take place in Hall C instead of the garden. We will still start at 12:30. If you would like a vegetarian meal, please reply by Tuesday so we can inform the caterer.\nSee you there,\nMinh",
+      "criteria": [
+        "Mình giải thích buổi ăn trưa chuyển từ vườn vào Hall C do dự báo mưa.",
+        "Mình cho biết vẫn bắt đầu lúc 12 giờ 30.",
+        "Mình yêu cầu người cần suất chay phản hồi chậm nhất vào thứ Ba."
+      ]
+    },
+    {
+      "title": "Chọn gói in tài liệu",
+      "type": "Viết đề xuất",
+      "stimulus": "Your club needs 100 handouts by Thursday. Printer A charges $25 and delivers on Wednesday. Printer B charges $20 and delivers on Friday.",
+      "prompt": "Viết đoạn 3–4 câu tiếng Anh đề xuất một nhà in cho câu lạc bộ. Dùng số liệu để giải thích quyết định.",
+      "model": "I recommend Printer A for our 100 handouts. It costs five dollars more than Printer B, but it can deliver on Wednesday. Printer B's Friday delivery would miss our Thursday deadline, so the extra cost is justified.",
+      "criteria": [
+        "Mình chọn được nhà in giao kịp hạn.",
+        "Mình so sánh đúng giá và ngày giao.",
+        "Mình liên kết chênh lệch chi phí với hạn thứ Năm."
+      ]
+    },
+    {
+      "title": "Tóm tắt phản hồi",
+      "type": "Tóm tắt dữ liệu",
+      "stimulus": "Feedback from 40 workshop visitors: 28 liked the practical exercises most, 8 preferred the short lectures, and 4 preferred the printed guide. Several visitors asked for more time to practice.",
+      "prompt": "Viết 3–4 câu tiếng Anh gửi người tổ chức. Nêu xu hướng nổi bật, dẫn số liệu và đề xuất một thay đổi.",
+      "model": "Practical exercises were the most popular part of the workshop. Twenty-eight of the forty visitors preferred them, compared with eight who chose the lectures and four who chose the guide. Since several visitors wanted more practice time, I suggest adding a longer exercise to the next session.",
+      "criteria": [
+        "Mình xác định đúng phần thực hành được ưa thích nhất.",
+        "Mình trích dẫn ít nhất một con số chính xác.",
+        "Mình đề xuất thay đổi phù hợp với phản hồi."
+      ]
+    },
+    {
+      "title": "Nên tiếp nhận thực tập sinh?",
+      "type": "Viết đoạn nêu quan điểm",
+      "stimulus": "A small company is considering taking on interns. Some employees say interns bring fresh ideas. Others say training them takes too much time.",
+      "prompt": "Viết một đoạn tiếng Anh khoảng 70–100 từ. Nêu quan điểm, đưa ví dụ và giải quyết một lo ngại của phía còn lại.",
+      "model": "I think a small company should take on interns if it can give them clear tasks. Interns often notice problems that experienced employees have stopped seeing. For example, an intern trying an ordering system for the first time might spot a confusing instruction. Training does take time, so the company could start with one intern and assign a mentor for two short meetings each week. This would give the intern support while keeping the team's workload manageable.",
+      "criteria": [
+        "Mình nêu lập trường rõ ràng và cho ví dụ minh họa.",
+        "Mình phản hồi lo ngại về thời gian đào tạo.",
+        "Các câu nối tiếp nhau thành một lập luận dễ theo dõi."
+      ]
+    },
+    {
+      "title": "Làm việc tại nhà một ngày",
+      "type": "Viết bài nêu quan điểm",
+      "stimulus": "An office is considering allowing employees to work from home one day each week. Do you support this policy? Use reasons and examples from your experience or observations.",
+      "prompt": "Viết bài tiếng Anh 130–180 từ để luyện triển khai ý. Chia đoạn, nêu quan điểm, dùng ví dụ rồi kết luận.",
+      "model": "I support giving employees the option to work from home one day each week. A regular day at home can help people concentrate on tasks that are hard to finish in a busy office.\n\nFor example, my cousin writes customer reports. At the office, she often stops to answer quick questions. When she works at home, she can set aside an uninterrupted hour to check figures and correct mistakes. Saving travel time also gives her more time to prepare for the next day.\n\nHowever, the team still needs a way to reach her. I would ask everyone to share their working hours and attend one short online check-in. Employees could also agree on a common office day for training and group discussions.\n\nWith these arrangements, one remote day could improve concentration while still giving the team plenty of time to work together.",
+      "criteria": [
+        "Mình trình bày lập trường và phát triển ít nhất một lý do bằng ví dụ.",
+        "Mình giải thích một khó khăn của chính sách hoặc một cách xử lý.",
+        "Mình chia đoạn hợp lý và kết luận nhất quán với quan điểm ban đầu."
+      ]
+    }
+  ]
+}

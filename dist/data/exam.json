@@ -1,0 +1,3213 @@
+[
+  {
+    "id": "p1-01",
+    "part": 1,
+    "title": "Phòng làm việc",
+    "image": "/assets/exam-photos/p1-01.webp",
+    "alt": "Ảnh 1. Không gian làm việc cạnh cửa sổ.",
+    "stimulus": "A. She is hanging a picture on the wall.\nB. She is watering a plant near the window.\nC. She is carrying a plant out of the room.\nD. She is opening a set of blinds.",
+    "questions": [
+      {
+        "prompt": "Which statement best describes the photograph?",
+        "choices": [
+          "She is hanging a picture on the wall.",
+          "She is watering a plant near the window.",
+          "She is carrying a plant out of the room.",
+          "She is opening a set of blinds."
+        ],
+        "answer": 1,
+        "explanation": "Người phụ nữ nghiêng bình tưới về phía chậu cây cạnh cửa sổ. Cây vẫn ở tại chỗ.",
+        "tag": "Mô tả ảnh"
+      }
+    ]
+  },
+  {
+    "id": "p1-02",
+    "part": 1,
+    "title": "Khu vực kho",
+    "image": "/assets/exam-photos/p1-02.webp",
+    "alt": "Ảnh 2. Một lối đi trong khu vực kho hàng.",
+    "stimulus": "A. The man is sealing a box with tape.\nB. The man is climbing a ladder.\nC. The man is loading a package into a van.\nD. The man is pushing a cart loaded with boxes.",
+    "questions": [
+      {
+        "prompt": "Which statement best describes the photograph?",
+        "choices": [
+          "The man is sealing a box with tape.",
+          "The man is climbing a ladder.",
+          "The man is loading a package into a van.",
+          "The man is pushing a cart loaded with boxes."
+        ],
+        "answer": 3,
+        "explanation": "Người đàn ông đứng sau tay đẩy của chiếc xe chở các thùng hàng.",
+        "tag": "Mô tả ảnh"
+      }
+    ]
+  },
+  {
+    "id": "p1-03",
+    "part": 1,
+    "title": "Không gian làm việc chung",
+    "image": "/assets/exam-photos/p1-03.webp",
+    "alt": "Ảnh 3. Nội thất của một phòng làm việc chung.",
+    "stimulus": "A. Several chairs are arranged around a table.\nB. Some people are handing out documents.\nC. The chairs have been stacked against a wall.\nD. A woman is writing on a whiteboard.",
+    "questions": [
+      {
+        "prompt": "Which statement best describes the photograph?",
+        "choices": [
+          "Several chairs are arranged around a table.",
+          "Some people are handing out documents.",
+          "The chairs have been stacked against a wall.",
+          "A woman is writing on a whiteboard."
+        ],
+        "answer": 0,
+        "explanation": "Các ghế được xếp quanh chiếc bàn họp. Không có người đang làm việc trong phòng.",
+        "tag": "Mô tả ảnh"
+      }
+    ]
+  },
+  {
+    "id": "p1-04",
+    "part": 1,
+    "title": "Xưởng dịch vụ",
+    "image": "/assets/exam-photos/p1-04.webp",
+    "alt": "Ảnh 4. Một góc bên trong xưởng dịch vụ.",
+    "stimulus": "A. A man is riding a bicycle down a street.\nB. A man is fitting a new seat on a bicycle.\nC. A man is working on a bicycle wheel.\nD. A man is hanging a helmet on the wall.",
+    "questions": [
+      {
+        "prompt": "Which statement best describes the photograph?",
+        "choices": [
+          "A man is riding a bicycle down a street.",
+          "A man is fitting a new seat on a bicycle.",
+          "A man is working on a bicycle wheel.",
+          "A man is hanging a helmet on the wall."
+        ],
+        "answer": 2,
+        "explanation": "Người thợ đang thao tác ở bánh xe đạp trong xưởng; chiếc xe được giữ trên giá.",
+        "tag": "Mô tả ảnh"
+      }
+    ]
+  },
+  {
+    "id": "p1-05",
+    "part": 1,
+    "title": "Cơ sở thực phẩm",
+    "image": "/assets/exam-photos/p1-05.webp",
+    "alt": "Ảnh 5. Một người tại khu vực làm việc trong tiệm bánh.",
+    "stimulus": "A. The worker is cutting a loaf into slices.\nB. The worker is holding a tray of rolls.\nC. The worker is pouring flour into a mixing bowl.\nD. The worker is wrapping a cake in paper.",
+    "questions": [
+      {
+        "prompt": "Which statement best describes the photograph?",
+        "choices": [
+          "The worker is cutting a loaf into slices.",
+          "The worker is holding a tray of rolls.",
+          "The worker is pouring flour into a mixing bowl.",
+          "The worker is wrapping a cake in paper."
+        ],
+        "answer": 1,
+        "explanation": "Người làm bánh đeo găng, hai tay giữ khay có nhiều bánh mì tròn. Trong các lựa chọn, chỉ phương án B mô tả đúng vật người này đang cầm.",
+        "tag": "Mô tả ảnh"
+      }
+    ]
+  },
+  {
+    "id": "p1-06",
+    "part": 1,
+    "title": "Phương tiện công cộng",
+    "image": "/assets/exam-photos/p1-06.webp",
+    "alt": "Ảnh 6. Quang cảnh tại một nhà ga.",
+    "stimulus": "A. Passengers are getting off a train.\nB. A suitcase is being lifted onto a bench.\nC. Workers are painting the roof of a station.\nD. There is seating under a platform roof.",
+    "questions": [
+      {
+        "prompt": "Which statement best describes the photograph?",
+        "choices": [
+          "Passengers are getting off a train.",
+          "A suitcase is being lifted onto a bench.",
+          "Workers are painting the roof of a station.",
+          "There is seating under a platform roof."
+        ],
+        "answer": 3,
+        "explanation": "Có chỗ ngồi dưới mái che của sân ga. Sân ga trống, không thấy hành khách xuống tàu hay công nhân sơn mái.",
+        "tag": "Mô tả ảnh"
+      }
+    ]
+  },
+  {
+    "id": "p2-01",
+    "part": 2,
+    "title": "Văn phòng",
+    "stimulus": "Where should I leave these signed delivery slips?\nA. Our new delivery van is gray.\nB. Put them in the top drawer by the scanner.\nC. I signed up for a morning class.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "Our new delivery van is gray.",
+          "Put them in the top drawer by the scanner.",
+          "I signed up for a morning class."
+        ],
+        "answer": 1,
+        "explanation": "Hỏi nơi để phiếu giao hàng đã ký. Lời đáp chỉ đúng một vị trí cụ thể: ngăn kéo trên cùng cạnh máy quét.",
+        "tag": "Nơi chốn"
+      }
+    ]
+  },
+  {
+    "id": "p2-02",
+    "part": 2,
+    "title": "Cuộc họp",
+    "stimulus": "Who is taking the minutes at this afternoon's meeting?\nA. It usually takes about an hour.\nB. Yes, the meeting room is upstairs.\nC. Nora offered to write them up.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "It usually takes about an hour.",
+          "Yes, the meeting room is upstairs.",
+          "Nora offered to write them up."
+        ],
+        "answer": 2,
+        "explanation": "“Take the minutes” là ghi biên bản. Người nghe cần nêu người phụ trách, ở đây là Nora.",
+        "tag": "Người phụ trách"
+      }
+    ]
+  },
+  {
+    "id": "p2-03",
+    "part": 2,
+    "title": "Lịch giao hàng",
+    "stimulus": "When will the replacement chairs arrive?\nA. The supplier expects to send them on Thursday, so probably Friday.\nB. These seats have adjustable backs.\nC. The shipment contained twelve tables.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "The supplier expects to send them on Thursday, so probably Friday.",
+          "These seats have adjustable backs.",
+          "The shipment contained twelve tables."
+        ],
+        "answer": 0,
+        "explanation": "Câu hỏi cần thời điểm ghế đến nơi. Người đáp dựa vào lịch gửi thứ Năm để ước tính ngày đến là thứ Sáu.",
+        "tag": "Thời gian"
+      }
+    ]
+  },
+  {
+    "id": "p2-04",
+    "part": 2,
+    "title": "Bảo trì",
+    "stimulus": "Why is the side entrance locked today?\nA. The lock is on the left.\nB. The maintenance crew is repairing the steps.\nC. I entered my email address.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "The lock is on the left.",
+          "The maintenance crew is repairing the steps.",
+          "I entered my email address."
+        ],
+        "answer": 1,
+        "explanation": "Lý do khóa lối vào là đội bảo trì đang sửa bậc thềm. “On the left” chỉ vị trí, không giải thích nguyên nhân.",
+        "tag": "Nguyên nhân"
+      }
+    ]
+  },
+  {
+    "id": "p2-05",
+    "part": 2,
+    "title": "Dịch vụ",
+    "stimulus": "Would you like a paper receipt or an electronic one?\nA. Just email it to me, please.\nB. No, I haven't read the paper.\nC. The price includes a service fee.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "Just email it to me, please.",
+          "No, I haven't read the paper.",
+          "The price includes a service fee."
+        ],
+        "answer": 0,
+        "explanation": "Đây là câu hỏi lựa chọn. Đề nghị gửi email thể hiện khách chọn hóa đơn điện tử.",
+        "tag": "Câu hỏi lựa chọn"
+      }
+    ]
+  },
+  {
+    "id": "p2-06",
+    "part": 2,
+    "title": "Lịch làm việc",
+    "stimulus": "Can you cover my shift on Saturday morning?\nA. The boxes are covered in blue paper.\nB. I bought two tickets yesterday.\nC. I'm visiting my parents that weekend.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "The boxes are covered in blue paper.",
+          "I bought two tickets yesterday.",
+          "I'm visiting my parents that weekend."
+        ],
+        "answer": 2,
+        "explanation": "Người nói nhờ làm thay ca sáng thứ Bảy. Việc đi thăm bố mẹ dịp cuối tuần là lời từ chối gián tiếp hợp lý.",
+        "tag": "Từ chối gián tiếp"
+      }
+    ]
+  },
+  {
+    "id": "p2-07",
+    "part": 2,
+    "title": "Hội thảo",
+    "stimulus": "How do I register for the design workshop?\nA. The designer works on the third floor.\nB. Use the link in yesterday's staff email.\nC. It has room for thirty people.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "The designer works on the third floor.",
+          "Use the link in yesterday's staff email.",
+          "It has room for thirty people."
+        ],
+        "answer": 1,
+        "explanation": "Cần chỉ cách đăng ký. Đường dẫn trong email nhân viên gửi hôm qua là hướng dẫn thực hiện.",
+        "tag": "Cách thức"
+      }
+    ]
+  },
+  {
+    "id": "p2-08",
+    "part": 2,
+    "title": "Đặt phòng",
+    "stimulus": "Didn't you book a larger room for the presentation?\nA. I tried, but the auditorium was already taken.\nB. The presenter is holding a book.\nC. The carpet was replaced last spring.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "I tried, but the auditorium was already taken.",
+          "The presenter is holding a book.",
+          "The carpet was replaced last spring."
+        ],
+        "answer": 0,
+        "explanation": "Người đáp giải thích đã thử đặt phòng lớn nhưng hội trường đã có người đặt. “Book” ở đây là đặt chỗ.",
+        "tag": "Câu hỏi phủ định"
+      }
+    ]
+  },
+  {
+    "id": "p2-09",
+    "part": 2,
+    "title": "Ăn trưa",
+    "stimulus": "The cafeteria is closed for cleaning today.\nA. Yes, the window cleaners arrived on time.\nB. Lunch breaks last forty minutes.\nC. There's a sandwich shop across the street.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "Yes, the window cleaners arrived on time.",
+          "Lunch breaks last forty minutes.",
+          "There's a sandwich shop across the street."
+        ],
+        "answer": 2,
+        "explanation": "Trước thông báo căng tin đóng cửa, người nghe đề xuất quán bánh mì đối diện làm phương án ăn trưa.",
+        "tag": "Phản hồi lời thông báo"
+      }
+    ]
+  },
+  {
+    "id": "p2-10",
+    "part": 2,
+    "title": "Đi công tác",
+    "stimulus": "How long does the express bus take to get downtown?\nA. Every twenty minutes.\nB. About half an hour in light traffic.\nC. At the stop outside the station.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "Every twenty minutes.",
+          "About half an hour in light traffic.",
+          "At the stop outside the station."
+        ],
+        "answer": 1,
+        "explanation": "“How long ... take” hỏi thời gian một chuyến đi. Nửa giờ là thời lượng, còn “every twenty minutes” là tần suất.",
+        "tag": "Phân biệt thời lượng"
+      }
+    ]
+  },
+  {
+    "id": "p2-11",
+    "part": 2,
+    "title": "Thanh toán",
+    "stimulus": "Whose signature is missing from the expense form?\nA. The printing costs went up.\nB. I signed for a parcel at noon.\nC. The department manager still needs to sign it.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "The printing costs went up.",
+          "I signed for a parcel at noon.",
+          "The department manager still needs to sign it."
+        ],
+        "answer": 2,
+        "explanation": "Câu hỏi hỏi chữ ký của ai còn thiếu. Người quản lý bộ phận là người vẫn cần ký.",
+        "tag": "Người phụ trách"
+      }
+    ]
+  },
+  {
+    "id": "p2-12",
+    "part": 2,
+    "title": "Mua sắm",
+    "stimulus": "Shall we order more envelopes before the sale starts?\nA. Let's count the unopened boxes first.\nB. The shop opens at nine.\nC. Yes, that letter was addressed to me.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "Let's count the unopened boxes first.",
+          "The shop opens at nine.",
+          "Yes, that letter was addressed to me."
+        ],
+        "answer": 0,
+        "explanation": "Câu gợi ý đặt thêm phong bì nhận được đề xuất kiểm tra hàng còn trong kho trước khi quyết định.",
+        "tag": "Phản hồi đề xuất"
+      }
+    ]
+  },
+  {
+    "id": "p2-13",
+    "part": 2,
+    "title": "Kế toán",
+    "stimulus": "Which account should I charge the conference tickets to?\nA. Yes, the phone is fully charged.\nB. Use the training budget for those.\nC. The conference starts at half past ten.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "Yes, the phone is fully charged.",
+          "Use the training budget for those.",
+          "The conference starts at half past ten."
+        ],
+        "answer": 1,
+        "explanation": "“Charge ... to” nghĩa là hạch toán vào một khoản ngân sách. Người đáp chỉ khoản chi đào tạo.",
+        "tag": "Ngân sách"
+      }
+    ]
+  },
+  {
+    "id": "p2-14",
+    "part": 2,
+    "title": "Thư tín",
+    "stimulus": "Have you sent the revised proposal to the client yet?\nA. It was a very polite invitation.\nB. The client has two offices.\nC. I'm waiting for the director's approval.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "It was a very polite invitation.",
+          "The client has two offices.",
+          "I'm waiting for the director's approval."
+        ],
+        "answer": 2,
+        "explanation": "Việc còn chờ giám đốc phê duyệt ngụ ý đề xuất chưa được gửi cho khách hàng.",
+        "tag": "Phản hồi gián tiếp"
+      }
+    ]
+  },
+  {
+    "id": "p2-15",
+    "part": 2,
+    "title": "Tuyển dụng",
+    "stimulus": "How many candidates are coming in for interviews this week?\nA. The interview room is near reception.\nB. Four today and two on Friday.\nC. The opening was advertised online.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "The interview room is near reception.",
+          "Four today and two on Friday.",
+          "The opening was advertised online."
+        ],
+        "answer": 1,
+        "explanation": "Hỏi số ứng viên trong cả tuần. Người đáp cung cấp hai số có thể cộng lại: bốn hôm nay và hai vào thứ Sáu.",
+        "tag": "Số lượng"
+      }
+    ]
+  },
+  {
+    "id": "p2-16",
+    "part": 2,
+    "title": "Vận chuyển",
+    "stimulus": "The labels on these packages don't match the invoices.\nA. I'll compare them with the original orders.\nB. The packages weigh less than a kilogram.\nC. Yes, I prefer the blue label.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "I'll compare them with the original orders.",
+          "The packages weigh less than a kilogram.",
+          "Yes, I prefer the blue label."
+        ],
+        "answer": 0,
+        "explanation": "Khi nhãn kiện hàng khác hóa đơn, đối chiếu với đơn đặt hàng gốc là hành động xử lý phù hợp.",
+        "tag": "Xử lý sự cố"
+      }
+    ]
+  },
+  {
+    "id": "p2-17",
+    "part": 2,
+    "title": "Hệ thống",
+    "stimulus": "Where can I find the instructions for resetting my password?\nA. The instructions were quite clear.\nB. I find the new keyboard comfortable.\nC. Look under Help on the sign-in page.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "The instructions were quite clear.",
+          "I find the new keyboard comfortable.",
+          "Look under Help on the sign-in page."
+        ],
+        "answer": 2,
+        "explanation": "Câu hỏi yêu cầu chỗ tra hướng dẫn, nên chọn mục Help trên trang đăng nhập.",
+        "tag": "Nơi chốn"
+      }
+    ]
+  },
+  {
+    "id": "p2-18",
+    "part": 2,
+    "title": "Sự kiện",
+    "stimulus": "Would Thursday morning suit you for a rehearsal?\nA. The suit is a size medium.\nB. Of course, the hall has a stage.\nC. Could we make it Thursday afternoon instead?",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "The suit is a size medium.",
+          "Of course, the hall has a stage.",
+          "Could we make it Thursday afternoon instead?"
+        ],
+        "answer": 2,
+        "explanation": "Đề nghị chuyển sang chiều thứ Năm trả lời trực tiếp về việc sắp xếp lịch tập. “Suit you” nghĩa là phù hợp với lịch của bạn.",
+        "tag": "Thương lượng lịch"
+      }
+    ]
+  },
+  {
+    "id": "p2-19",
+    "part": 2,
+    "title": "Kiểm hàng",
+    "stimulus": "Who checked the loading bay before the truck left?\nA. A load of office furniture.\nB. The driver's inspection sheet is signed by Luis.\nC. It leaves from the north gate.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "A load of office furniture.",
+          "The driver's inspection sheet is signed by Luis.",
+          "It leaves from the north gate."
+        ],
+        "answer": 1,
+        "explanation": "Phiếu kiểm tra có chữ ký của Luis là bằng chứng gián tiếp xác định người đã kiểm tra khu bốc hàng.",
+        "tag": "Suy luận từ lời đáp"
+      }
+    ]
+  },
+  {
+    "id": "p2-20",
+    "part": 2,
+    "title": "Thông báo",
+    "stimulus": "You're giving the safety briefing tomorrow, aren't you?\nA. Actually, Nina and I switched days.\nB. The briefing notes have six pages.\nC. The safe is kept in the back office.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "Actually, Nina and I switched days.",
+          "The briefing notes have six pages.",
+          "The safe is kept in the back office."
+        ],
+        "answer": 0,
+        "explanation": "Câu hỏi đuôi nhằm xác nhận lịch hướng dẫn an toàn. Người đáp đính chính rằng hai người đã đổi ngày.",
+        "tag": "Câu hỏi đuôi"
+      }
+    ]
+  },
+  {
+    "id": "p2-21",
+    "part": 2,
+    "title": "Điện thoại",
+    "stimulus": "Could you tell me how much the international call cost?\nA. The call lasted fifteen minutes.\nB. Yes, the caller lives overseas.\nC. Let me check the itemized bill.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "The call lasted fifteen minutes.",
+          "Yes, the caller lives overseas.",
+          "Let me check the itemized bill."
+        ],
+        "answer": 2,
+        "explanation": "Cần biết chi phí, nên tra hóa đơn chi tiết. Thời lượng cuộc gọi không đủ để trả lời giá tiền.",
+        "tag": "Phản hồi gián tiếp"
+      }
+    ]
+  },
+  {
+    "id": "p2-22",
+    "part": 2,
+    "title": "Đào tạo",
+    "stimulus": "Do we need to bring our own laptops to the training session?\nA. The lab has one at every seat.\nB. The session ended a little early.\nC. I trained for the race last month.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "The lab has one at every seat.",
+          "The session ended a little early.",
+          "I trained for the race last month."
+        ],
+        "answer": 0,
+        "explanation": "Phòng máy đã có máy tính ở mọi chỗ ngồi, ngụ ý người tham gia không cần đem máy cá nhân.",
+        "tag": "Suy luận từ lời đáp"
+      }
+    ]
+  },
+  {
+    "id": "p2-23",
+    "part": 2,
+    "title": "Tài liệu",
+    "stimulus": "Why don't we send the manual as a digital file?\nA. I mailed the parcel from the post office.\nB. Good idea. That will save on postage.\nC. The file cabinet is beside the printer.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "I mailed the parcel from the post office.",
+          "Good idea. That will save on postage.",
+          "The file cabinet is beside the printer."
+        ],
+        "answer": 1,
+        "explanation": "“Why don't we ...?” nêu đề xuất gửi tệp điện tử. Người đáp đồng tình và giải thích lợi ích là tiết kiệm bưu phí.",
+        "tag": "Nhận diện lời đề xuất"
+      }
+    ]
+  },
+  {
+    "id": "p2-24",
+    "part": 2,
+    "title": "Bảo hành",
+    "stimulus": "How often should the water filters be replaced?\nA. The replacement is in the cupboard.\nB. The water cooler is on the ground floor.\nC. Once every six months, according to the manual.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "The replacement is in the cupboard.",
+          "The water cooler is on the ground floor.",
+          "Once every six months, according to the manual."
+        ],
+        "answer": 2,
+        "explanation": "“How often” hỏi tần suất. Hướng dẫn thay sáu tháng một lần đáp ứng đúng yêu cầu.",
+        "tag": "Tần suất"
+      }
+    ]
+  },
+  {
+    "id": "p2-25",
+    "part": 2,
+    "title": "Dịch vụ khách hàng",
+    "stimulus": "Should I contact the customer by phone or in writing?\nA. She asked us to send everything by email.\nB. The phone was delivered in a small box.\nC. Our writing course starts next month.",
+    "questions": [
+      {
+        "prompt": "Choose the best response.",
+        "choices": [
+          "She asked us to send everything by email.",
+          "The phone was delivered in a small box.",
+          "Our writing course starts next month."
+        ],
+        "answer": 0,
+        "explanation": "Khách đã yêu cầu gửi mọi thông tin qua email. Đây là câu trả lời gián tiếp cho lựa chọn gọi điện hay viết thư.",
+        "tag": "Câu hỏi lựa chọn"
+      }
+    ]
+  },
+  {
+    "id": "p3-01",
+    "part": 3,
+    "title": "Phòng họp có đường truyền video",
+    "stimulus": "A: I reserved the Maple Room for our supplier visit on Thursday, but I've just learned that one of their engineers will join from overseas.\nB: Maple has a screen but no camera. Why don't you use Cedar? The marketing team had it for the morning, but they've moved their training online.\nA: That would work. I'll change the room on the invitation. Could you test the video connection before the meeting?\nB: Of course. I'll bring my laptop at eight thirty.",
+    "questions": [
+      {
+        "prompt": "Why does the first speaker want to reconsider the room?",
+        "choices": [
+          "The supplier is arriving a day early.",
+          "The meeting will include a larger group.",
+          "A participant will attend remotely.",
+          "A training session has run overtime."
+        ],
+        "answer": 2,
+        "explanation": "Một kỹ sư sẽ tham dự từ nước ngoài, trong khi phòng Maple chỉ có màn hình và thiếu camera.",
+        "tag": "Lý do"
+      },
+      {
+        "prompt": "Why is the Cedar Room available?",
+        "choices": [
+          "Another team changed its training format.",
+          "A visitor canceled the meeting.",
+          "Its camera was recently repaired.",
+          "It has just opened for afternoon use."
+        ],
+        "answer": 0,
+        "explanation": "Nhóm marketing chuyển buổi tập huấn lên mạng nên bỏ lịch dùng phòng Cedar.",
+        "tag": "Suy luận"
+      },
+      {
+        "prompt": "What will the second speaker do at eight thirty?",
+        "choices": [
+          "Change the invitation.",
+          "Contact the supplier.",
+          "Lead a training session.",
+          "Check the video connection."
+        ],
+        "answer": 3,
+        "explanation": "Người thứ nhất nhờ kiểm tra kết nối trước cuộc họp và người thứ hai đồng ý mang laptop đến lúc 8:30.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p3-02",
+    "part": 3,
+    "title": "Bàn giao chìa khóa căn hộ",
+    "stimulus": "A: I'm calling about the keys for apartment fourteen. My train gets in at six fifteen, and I see your office closes at six.\nB: Our caretaker can meet you at the side entrance. Before I arrange that, could you send us a photo of the signed move-in form? The copy in your email only has the first page.\nA: Certainly. I'll photograph both pages now. Is there somewhere near the building to leave my bicycle?\nB: Yes, there's a covered rack beside that same entrance.",
+    "questions": [
+      {
+        "prompt": "What problem does the caller mention?",
+        "choices": [
+          "A bicycle has been left on a train.",
+          "The office will be closed when the caller arrives.",
+          "An apartment has the wrong number.",
+          "The side entrance is being repaired."
+        ],
+        "answer": 1,
+        "explanation": "Tàu đến lúc 6:15 nhưng văn phòng đóng lúc 6:00, khiến người gọi cần cách nhận chìa khóa khác.",
+        "tag": "Xác định vấn đề"
+      },
+      {
+        "prompt": "What must the caller do before the caretaker is contacted?",
+        "choices": [
+          "Send the complete signed form.",
+          "Choose another apartment.",
+          "Pay for a replacement key.",
+          "Confirm a train ticket number."
+        ],
+        "answer": 0,
+        "explanation": "Người quản lý chỉ nhận được trang đầu nên yêu cầu ảnh của mẫu bàn giao có chữ ký đầy đủ.",
+        "tag": "Điều kiện"
+      },
+      {
+        "prompt": "Where can the caller leave a bicycle?",
+        "choices": [
+          "Inside the management office.",
+          "Opposite the railway station.",
+          "Beside the side entrance.",
+          "Behind apartment fourteen."
+        ],
+        "answer": 2,
+        "explanation": "Chỗ để xe có mái che nằm cạnh chính cửa bên nơi nhân viên trông nhà sẽ gặp người thuê.",
+        "tag": "Chi tiết địa điểm"
+      }
+    ]
+  },
+  {
+    "id": "p3-03",
+    "part": 3,
+    "title": "Điều chỉnh đơn in",
+    "stimulus": "A: Here is the proof for the spring menu. Would you check the prices before we print the five hundred copies?\nB: The prices look right, but our chef just added a vegetarian soup. Could we fit its name under the salads?\nA: We could move the opening hours to the back. That would free up a line without making the type smaller.\nB: Good idea. Send me the revised proof this afternoon, and I'll approve it before the kitchen closes.",
+    "questions": [
+      {
+        "prompt": "What are the speakers reviewing?",
+        "choices": [
+          "A price list for printing equipment.",
+          "A restaurant menu.",
+          "An invitation to a cooking class.",
+          "A schedule for kitchen employees."
+        ],
+        "answer": 1,
+        "explanation": "Họ đang xem bản in thử thực đơn mùa xuân trước khi in 500 bản.",
+        "tag": "Chủ đề"
+      },
+      {
+        "prompt": "Why does the first speaker suggest moving the opening hours?",
+        "choices": [
+          "To correct an incorrect closing time.",
+          "To put all the prices on one side.",
+          "To make the restaurant name larger.",
+          "To make room for another dish."
+        ],
+        "answer": 3,
+        "explanation": "Chuyển giờ mở cửa ra mặt sau sẽ có thêm một dòng ghi món súp chay mới.",
+        "tag": "Mục đích"
+      },
+      {
+        "prompt": "What does the second speaker request?",
+        "choices": [
+          "Five hundred copies by noon.",
+          "Smaller type for the salads.",
+          "An updated proof this afternoon.",
+          "A written price estimate."
+        ],
+        "answer": 2,
+        "explanation": "Người thứ hai yêu cầu gửi bản in thử đã sửa vào buổi chiều để duyệt trước giờ bếp đóng cửa.",
+        "tag": "Yêu cầu"
+      }
+    ]
+  },
+  {
+    "id": "p3-04",
+    "part": 3,
+    "title": "Gửi mẫu vải cho khách",
+    "stimulus": "A: These fabric samples need to reach our client by Wednesday. The regular carrier collects at four, doesn't it?\nB: Normally, yes, but today its truck is leaving early for the holiday. I spoke to the driver ten minutes ago, and he's already on the highway.\nA: In that case, I'll use the express counter near the station.\nB: Take the account card from my desk. They can charge the shipment to us, so you won't have to pay out of pocket.",
+    "questions": [
+      {
+        "prompt": "What are the speakers trying to send?",
+        "choices": [
+          "Holiday gifts.",
+          "Fabric samples.",
+          "A replacement account card.",
+          "A set of train tickets."
+        ],
+        "answer": 1,
+        "explanation": "Ngay đầu đoạn, người nói nhắc đến các mẫu vải phải đến tay khách trước thứ Tư.",
+        "tag": "Chi tiết đồ vật"
+      },
+      {
+        "prompt": "What does the second speaker mean by saying the driver is already on the highway?",
+        "choices": [
+          "The highway is close to the client's office.",
+          "The regular truck is arriving soon.",
+          "The driver needs directions to the station.",
+          "Today's regular pickup has been missed."
+        ],
+        "answer": 3,
+        "explanation": "Xe đã rời đi sớm vì ngày lễ; câu nói ngụ ý đã lỡ lượt lấy hàng thông thường.",
+        "tag": "Hàm ý"
+      },
+      {
+        "prompt": "Why should the first speaker take the account card?",
+        "choices": [
+          "To bill the delivery to the company.",
+          "To enter the client's building.",
+          "To qualify for free train travel.",
+          "To identify the fabric color."
+        ],
+        "answer": 0,
+        "explanation": "Thẻ giúp quầy chuyển phát ghi phí vào tài khoản công ty, tránh việc nhân viên tự ứng tiền.",
+        "tag": "Mục đích"
+      }
+    ]
+  },
+  {
+    "id": "p3-05",
+    "part": 3,
+    "title": "Sửa lỗi hóa đơn nhóm",
+    "stimulus": "A: Our invoice for yesterday's workshop lists twenty lunches, but only eighteen people attended.\nB: Let me check the final order. Yes, you asked for eighteen. It looks as if our billing system used the original estimate.\nA: That explains it. Could you send the corrected invoice to our accounts team as well as to me?\nB: I'll do that this morning. Please hold off on payment until the new copy arrives; its reference number will be different.",
+    "questions": [
+      {
+        "prompt": "What is wrong with the invoice?",
+        "choices": [
+          "It uses the wrong workshop date.",
+          "It includes two extra lunches.",
+          "It lists an outdated mailing address.",
+          "It is missing a reference number."
+        ],
+        "answer": 1,
+        "explanation": "Hóa đơn ghi 20 suất, còn đơn cuối cùng và số người tham dự đều là 18, chênh hai suất.",
+        "tag": "Đối chiếu số liệu"
+      },
+      {
+        "prompt": "What probably caused the error?",
+        "choices": [
+          "The workshop was extended by a day.",
+          "Two participants placed late orders.",
+          "The accounts team entered an incorrect price.",
+          "The system used an initial estimate."
+        ],
+        "answer": 3,
+        "explanation": "Người kiểm tra xác nhận hệ thống lập hóa đơn đã lấy số dự kiến ban đầu.",
+        "tag": "Nguyên nhân"
+      },
+      {
+        "prompt": "Why is the customer asked to wait before paying?",
+        "choices": [
+          "The replacement invoice will have a new reference number.",
+          "A refund must first be approved.",
+          "The lunch price may increase.",
+          "The workshop date has not been confirmed."
+        ],
+        "answer": 0,
+        "explanation": "Mã tham chiếu của hóa đơn mới sẽ thay đổi, nên khách phải đợi bản đã sửa trước khi thanh toán.",
+        "tag": "Lý do"
+      }
+    ]
+  },
+  {
+    "id": "p3-06",
+    "part": 3,
+    "title": "Ca làm tại quầy bảo tàng",
+    "stimulus": "A: Nina, could you cover the museum shop from two to three on Friday? I'm supposed to show a school group around the exhibition.\nB: I can cover the first half hour, but at half past two I'm collecting a delivery of postcards. Is Omar available after that?\nA: He probably is. Before I ask him, I'll see whether the driver can deliver the postcards earlier.\nB: If they arrive before two, I can cover the whole hour.",
+    "questions": [
+      {
+        "prompt": "Why does the first speaker need help?",
+        "choices": [
+          "The shop is opening an hour earlier.",
+          "A shipment must be returned.",
+          "A school group needs a guide.",
+          "A colleague is taking Friday off."
+        ],
+        "answer": 2,
+        "explanation": "Người thứ nhất cần rời quầy để dẫn một đoàn học sinh đi xem triển lãm.",
+        "tag": "Lý do"
+      },
+      {
+        "prompt": "What is Nina scheduled to do at two thirty?",
+        "choices": [
+          "Meet a school group.",
+          "Train a new guide.",
+          "Receive a delivery.",
+          "Close the exhibition."
+        ],
+        "answer": 2,
+        "explanation": "Nina phải nhận lô bưu thiếp lúc 2:30 nên ban đầu chỉ nhận trông quầy nửa giờ.",
+        "tag": "Chi tiết thời gian"
+      },
+      {
+        "prompt": "What will the first speaker do before asking Omar?",
+        "choices": [
+          "Check whether the delivery can be moved earlier.",
+          "Ask the school to change its visit.",
+          "Count the remaining postcards.",
+          "Post a new work schedule."
+        ],
+        "answer": 0,
+        "explanation": "Người thứ nhất nói sẽ hỏi tài xế xem có thể giao bưu thiếp trước giờ hẹn rồi mới nhờ Omar.",
+        "tag": "Trình tự"
+      }
+    ]
+  },
+  {
+    "id": "p3-07",
+    "part": 3,
+    "title": "Trục trặc khi đăng ký hội thảo",
+    "stimulus": "A: I filled out the registration page for your photography workshop, but it kept returning me to the first screen.\nB: Did you select a camera type? It's a required field, even if you're planning to borrow our equipment.\nA: I left it blank because I don't own a camera.\nB: Choose the option marked rental. A reservation for a camera will be added automatically. You can pay for the equipment when you check in on Saturday.",
+    "questions": [
+      {
+        "prompt": "What is the caller having trouble doing?",
+        "choices": [
+          "Returning a rented camera.",
+          "Opening an equipment manual.",
+          "Finding the photography studio.",
+          "Registering for a workshop."
+        ],
+        "answer": 3,
+        "explanation": "Người gọi đã điền trang đăng ký hội thảo nhiếp ảnh nhưng cứ bị đưa về màn hình đầu.",
+        "tag": "Xác định vấn đề"
+      },
+      {
+        "prompt": "Why did the caller leave a field blank?",
+        "choices": [
+          "The rental price was unclear.",
+          "The caller does not have a camera.",
+          "The field was marked optional.",
+          "The workshop date was incorrect."
+        ],
+        "answer": 1,
+        "explanation": "Người gọi bỏ qua mục loại máy vì không sở hữu máy ảnh.",
+        "tag": "Lý do"
+      },
+      {
+        "prompt": "When can the caller pay for the equipment?",
+        "choices": [
+          "At check-in on Saturday.",
+          "Before opening the registration page.",
+          "As soon as the course ends.",
+          "After receiving an invoice next week."
+        ],
+        "answer": 0,
+        "explanation": "Nhân viên cho biết có thể trả tiền thiết bị khi làm thủ tục đến dự vào thứ Bảy.",
+        "tag": "Chi tiết thời gian"
+      }
+    ]
+  },
+  {
+    "id": "p3-08",
+    "part": 3,
+    "title": "Thử nghiệm bao bì mới",
+    "stimulus": "A: The new jars are lighter, which should cut our shipping costs. Did the first batch survive the transport test?\nB: The jars themselves were fine, but two lids came loose. We changed the seal yesterday, and the afternoon test went well.\nA: Great. Can we start packing the customer's order today?\nB: I'd wait until tomorrow. The quality manager wants a written report before she signs off. I'll put the test results on her desk before lunch.",
+    "questions": [
+      {
+        "prompt": "What benefit of the new jars is mentioned?",
+        "choices": [
+          "They can hold more of the product.",
+          "They require fewer labels.",
+          "They could reduce delivery expenses.",
+          "They are quicker to fill."
+        ],
+        "answer": 2,
+        "explanation": "Lọ mới nhẹ hơn nên chi phí vận chuyển dự kiến giảm.",
+        "tag": "Chi tiết lợi ích"
+      },
+      {
+        "prompt": "What was changed after the first test?",
+        "choices": [
+          "The shape of the jar.",
+          "The seal on the lid.",
+          "The size of the first batch.",
+          "The destination of the shipment."
+        ],
+        "answer": 1,
+        "explanation": "Hai nắp bị lỏng trong lần thử đầu; nhóm sửa phần làm kín rồi thử lại vào buổi chiều.",
+        "tag": "Trình tự"
+      },
+      {
+        "prompt": "Why does the second speaker recommend waiting?",
+        "choices": [
+          "The customer has requested different jars.",
+          "The new lids have not arrived.",
+          "The transport company is on holiday.",
+          "Written results are needed for approval."
+        ],
+        "answer": 3,
+        "explanation": "Quản lý chất lượng muốn xem báo cáo bằng văn bản trước khi phê duyệt việc đóng gói.",
+        "tag": "Điều kiện"
+      }
+    ]
+  },
+  {
+    "id": "p3-09",
+    "part": 3,
+    "title": "Đổi chỗ ngồi trên tàu",
+    "stimulus": "A: I booked a table seat on the ten o'clock train because I need to spread out some drawings. My ticket shows an aisle seat with a folding tray.\nB: The ten o'clock service has a different train today, so the seating plan changed. There's a table seat on the ten twenty.\nA: Will that still get me to Milton before noon?\nB: Yes, it arrives at eleven forty. I can move your booking without a fee.",
+    "questions": [
+      {
+        "prompt": "Why does the passenger want a table seat?",
+        "choices": [
+          "To have lunch with another passenger.",
+          "To charge a large computer.",
+          "To examine some drawings.",
+          "To keep a suitcase off the floor."
+        ],
+        "answer": 2,
+        "explanation": "Hành khách cần trải các bản vẽ ra nên muốn một chỗ có bàn đủ rộng.",
+        "tag": "Mục đích"
+      },
+      {
+        "prompt": "What caused the seating change?",
+        "choices": [
+          "The passenger booked the wrong date.",
+          "Different equipment is being used on the service.",
+          "A station is closed for repairs.",
+          "Table seats are now reserved for staff."
+        ],
+        "answer": 1,
+        "explanation": "Chuyến 10 giờ dùng đoàn tàu khác hôm nay, kéo theo thay đổi sơ đồ chỗ ngồi.",
+        "tag": "Nguyên nhân"
+      },
+      {
+        "prompt": "What does the second speaker offer?",
+        "choices": [
+          "A refund for the passenger's drawings.",
+          "A seat at a station restaurant.",
+          "A ticket for a noon departure.",
+          "A free transfer to a later train."
+        ],
+        "answer": 3,
+        "explanation": "Nhân viên đề nghị chuyển đặt chỗ sang chuyến 10:20 miễn phí; chuyến đó đến lúc 11:40.",
+        "tag": "Đề nghị"
+      }
+    ]
+  },
+  {
+    "id": "p3-10",
+    "part": 3,
+    "title": "Phân công khảo sát khách hàng",
+    "stimulus": "A: We've received eighty survey replies about the new delivery service. Is that enough for Friday's update?\nB: For the city center, yes. Almost all the replies are from there. We still need to hear from people living farther out.\nC: The suburban store has a collection desk. I could invite customers there to complete the same survey while they wait.\nA: Please do. Use the original link so that the results appear in the same report.",
+    "questions": [
+      {
+        "prompt": "What concern does the second speaker express?",
+        "choices": [
+          "One area is overrepresented in the replies.",
+          "The survey link is broken.",
+          "Too many people used a collection desk.",
+          "Friday's meeting has been canceled."
+        ],
+        "answer": 0,
+        "explanation": "Hầu hết phản hồi đến từ trung tâm thành phố nên còn thiếu ý kiến người ở xa hơn.",
+        "tag": "Xác định vấn đề"
+      },
+      {
+        "prompt": "Where does the third speaker plan to find more participants?",
+        "choices": [
+          "At a city-center office.",
+          "At a suburban store.",
+          "At a distribution warehouse.",
+          "At a Friday conference."
+        ],
+        "answer": 1,
+        "explanation": "Người thứ ba muốn mời khách tại quầy nhận hàng của cửa hàng ngoại ô điền khảo sát trong lúc chờ.",
+        "tag": "Chi tiết địa điểm"
+      },
+      {
+        "prompt": "Why use the original link?",
+        "choices": [
+          "To offer each customer a discount.",
+          "To shorten the survey questions.",
+          "To identify staff at the collection desk.",
+          "To combine responses in one report."
+        ],
+        "answer": 3,
+        "explanation": "Dùng cùng liên kết cho phép các phản hồi mới hiển thị trong cùng báo cáo với dữ liệu đã thu.",
+        "tag": "Mục đích"
+      }
+    ]
+  },
+  {
+    "id": "p3-11",
+    "part": 3,
+    "title": "Báo giá vệ sinh văn phòng",
+    "stimulus": "A: Thanks for the cleaning estimate. Does it include the windows on the top floor?\nB: It includes the inside surfaces. For the outside, we'd need a lifting platform, and that would add to the cost.\nA: Let's stick with the indoor work for now. We're repainting the front of the building next month, so we can arrange the outside cleaning after that.\nB: Understood. I'll send a schedule for the indoor work by the end of the day.",
+    "questions": [
+      {
+        "prompt": "What is already included in the estimate?",
+        "choices": [
+          "Cleaning the inside of the windows.",
+          "Hiring a lifting platform.",
+          "Painting the front of the building.",
+          "Replacing top-floor windows."
+        ],
+        "answer": 0,
+        "explanation": "Báo giá đã gồm việc lau mặt trong kính; lau mặt ngoài sẽ cần thiết bị và phụ phí.",
+        "tag": "Chi tiết dịch vụ"
+      },
+      {
+        "prompt": "Why does the customer postpone the outside work?",
+        "choices": [
+          "The top floor is being rented out.",
+          "The indoor schedule is full.",
+          "The building exterior will be repainted.",
+          "A platform has been ordered."
+        ],
+        "answer": 2,
+        "explanation": "Khách dự định sơn lại mặt trước tòa nhà tháng sau nên muốn vệ sinh mặt ngoài sau khi sơn.",
+        "tag": "Lý do"
+      },
+      {
+        "prompt": "What will the second speaker send?",
+        "choices": [
+          "A color chart for the paint.",
+          "A bill for the lifting platform.",
+          "A timetable for the approved work.",
+          "A list of replacement windows."
+        ],
+        "answer": 2,
+        "explanation": "Người thứ hai hứa gửi lịch thực hiện phần việc trong nhà trước khi hết ngày.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p3-12",
+    "part": 3,
+    "title": "Sắp xếp lịch thuyết trình",
+    "stimulus": "A: Is the product demonstration still after lunch? Our technician has to leave the conference by one.\nB: The program has already gone to print. We could ask the morning speaker to exchange slots, though. Her talk doesn't require a technician.\nA: I'll check with her. If she agrees, can you tell the front desk about the change?\nB: Yes. Since the printed programs won't show it, I'll also have the change announced at the opening session.",
+    "questions": [
+      {
+        "prompt": "Why is the demonstration time inconvenient?",
+        "choices": [
+          "A technician must leave early.",
+          "The product will arrive late.",
+          "The venue is closed at lunchtime.",
+          "The speaker has a morning flight."
+        ],
+        "answer": 0,
+        "explanation": "Kỹ thuật viên phải rời hội nghị trước hoặc vào 1 giờ, nên buổi giới thiệu sau bữa trưa gây khó khăn.",
+        "tag": "Lý do"
+      },
+      {
+        "prompt": "What solution do the speakers consider?",
+        "choices": [
+          "Printing a shorter product guide.",
+          "Moving the entire conference online.",
+          "Giving the demonstration without equipment.",
+          "Swapping times with another presenter."
+        ],
+        "answer": 3,
+        "explanation": "Bài nói buổi sáng không cần kỹ thuật viên, vì vậy họ định hỏi người thuyết trình có thể đổi giờ hay không.",
+        "tag": "Giải pháp"
+      },
+      {
+        "prompt": "Why would an opening announcement be useful?",
+        "choices": [
+          "The front desk will open late.",
+          "The printed schedule would still show the old order.",
+          "The morning speaker is unfamiliar with the venue.",
+          "Attendees have not been given the technician's name."
+        ],
+        "answer": 1,
+        "explanation": "Chương trình đã gửi đi in, nên cần thông báo miệng để người tham dự biết thứ tự mới nếu đổi được lịch.",
+        "tag": "Hàm ý"
+      }
+    ]
+  },
+  {
+    "id": "p3-13",
+    "part": 3,
+    "title": "Hướng dẫn khách đi nhận xe",
+    "stimulus": "A: I'm at your downtown rental desk, but the sign says the car collection point is behind the hotel. Should I walk there now?\nB: Please come to the desk first. We have your online payment, but we need to see the license of everyone who will drive.\nA: My colleague will drive too, and she's still at the station.\nB: In that case, you can collect the car yourself now. She can be added later if you both return to a staffed desk with her license.",
+    "questions": [
+      {
+        "prompt": "What has the customer already done?",
+        "choices": [
+          "Paid online.",
+          "Collected the vehicle.",
+          "Shown both drivers' licenses.",
+          "Returned to a staffed desk."
+        ],
+        "answer": 0,
+        "explanation": "Nhân viên xác nhận bên cho thuê đã nhận được khoản thanh toán trực tuyến.",
+        "tag": "Chi tiết"
+      },
+      {
+        "prompt": "Why is the colleague mentioned?",
+        "choices": [
+          "She is bringing the customer's payment.",
+          "She works at the hotel desk.",
+          "She also plans to drive the car.",
+          "She is inspecting the car now."
+        ],
+        "answer": 2,
+        "explanation": "Người thuê cho biết đồng nghiệp cũng sẽ lái xe, nhưng cô ấy vẫn ở nhà ga nên chưa thể xuất trình bằng.",
+        "tag": "Vai trò"
+      },
+      {
+        "prompt": "What can the customer do immediately?",
+        "choices": [
+          "Add the colleague by telephone.",
+          "Collect the car as its only registered driver.",
+          "Have the car sent to the station.",
+          "Leave without showing a license."
+        ],
+        "answer": 1,
+        "explanation": "Khách có thể nhận xe một mình trước. Muốn bổ sung đồng nghiệp, cả hai phải quay lại quầy có nhân viên và mang bằng của cô ấy.",
+        "tag": "Suy luận"
+      }
+    ]
+  },
+  {
+    "id": "p4-01",
+    "part": 4,
+    "title": "Thông báo trong thư viện",
+    "stimulus": "Good afternoon, library visitors. The carpet near the main entrance is being replaced today. If you've come to pick up a reserved book, please use the desk in the children's room, just past the staircase. For returns, the outside drop box is open as usual. We expect the main desk to reopen on Thursday. Anyone whose reservation expires today may collect it through Friday without calling to request an extension.",
+    "questions": [
+      {
+        "prompt": "Why has the pickup location changed?",
+        "choices": [
+          "The children's room has just opened.",
+          "A staircase is being removed.",
+          "Work is being done on the entrance carpet.",
+          "Some reserved books are missing."
+        ],
+        "answer": 2,
+        "explanation": "Thư viện đang thay thảm gần cửa vào nên chuyển nơi nhận sách đã đặt.",
+        "tag": "Nguyên nhân"
+      },
+      {
+        "prompt": "Where should visitors collect reserved books?",
+        "choices": [
+          "In the children's room.",
+          "At the outside drop box.",
+          "Beside the main entrance.",
+          "On the staircase landing."
+        ],
+        "answer": 0,
+        "explanation": "Quầy tạm để nhận sách đặt trước nằm trong phòng thiếu nhi, qua cầu thang một đoạn.",
+        "tag": "Chi tiết địa điểm"
+      },
+      {
+        "prompt": "What is offered to visitors whose reservations expire today?",
+        "choices": [
+          "Free delivery to their homes.",
+          "A telephone reminder on Thursday.",
+          "Priority access to the new carpeted area.",
+          "Extra time to collect their books."
+        ],
+        "answer": 3,
+        "explanation": "Những người có lượt giữ sách hết hạn hôm nay được đến lấy đến hết thứ Sáu mà không cần gọi xin gia hạn.",
+        "tag": "Quy định"
+      }
+    ]
+  },
+  {
+    "id": "p4-02",
+    "part": 4,
+    "title": "Tin nhắn từ xưởng xe đạp",
+    "stimulus": "Hello, Mr. Lawson. This is Pia from Hill Street Cycles. The brake cable you ordered arrived this morning, so your repair will be finished by three. When you collect the bicycle, please use the workshop entrance on Green Lane. Our display area is full of boxes from today's shipment. I've also put your old bell in a small bag on the handlebars, just as you requested.",
+    "questions": [
+      {
+        "prompt": "Why is Pia calling?",
+        "choices": [
+          "To ask for a bicycle model number.",
+          "To give an update about a repair.",
+          "To cancel a parts shipment.",
+          "To advertise a new bicycle display."
+        ],
+        "answer": 1,
+        "explanation": "Pia thông báo dây phanh đã đến và xe sẽ được sửa xong vào lúc 3 giờ.",
+        "tag": "Mục đích"
+      },
+      {
+        "prompt": "Why should Mr. Lawson use the workshop entrance?",
+        "choices": [
+          "Boxes are taking up space in the display area.",
+          "The workshop has moved to another town.",
+          "The front door closes at three.",
+          "His bicycle is too large for the main door."
+        ],
+        "answer": 0,
+        "explanation": "Khu trưng bày đang có nhiều thùng hàng mới nhận nên Pia hướng dẫn khách vào bằng lối xưởng.",
+        "tag": "Lý do"
+      },
+      {
+        "prompt": "Where will Mr. Lawson find his old bell?",
+        "choices": [
+          "On a shelf by the workshop door.",
+          "In a box of new brake cables.",
+          "On the handlebars in a bag.",
+          "Behind the display counter."
+        ],
+        "answer": 2,
+        "explanation": "Pia đã bỏ chuông cũ vào một túi nhỏ treo ở ghi đông theo yêu cầu của khách.",
+        "tag": "Chi tiết đồ vật"
+      }
+    ]
+  },
+  {
+    "id": "p4-03",
+    "part": 4,
+    "title": "Khai mạc buổi hướng dẫn nhân viên",
+    "stimulus": "Welcome to your first morning at Keston Foods. We had planned to start with a tour of the packing line, but the night shift is completing a large order. Instead, we'll meet the payroll team in this room. They can help you enter your bank information using the tablets on your tables. Leave the tablets here when you go to lunch. Your guides will collect you from the cafeteria at one for the tour.",
+    "questions": [
+      {
+        "prompt": "Who are the listeners most likely to be?",
+        "choices": [
+          "Customers waiting for an order.",
+          "New employees.",
+          "Visitors from a bank.",
+          "Members of the night shift finishing work."
+        ],
+        "answer": 1,
+        "explanation": "Câu mở đầu chào mọi người trong buổi sáng đầu tiên tại công ty. Việc hướng dẫn nhập thông tin nhận lương cũng dành cho nhân viên mới.",
+        "tag": "Đối tượng"
+      },
+      {
+        "prompt": "What will happen first?",
+        "choices": [
+          "A walk along the packing line.",
+          "A cafeteria tour.",
+          "A delivery of tablets.",
+          "A meeting with the payroll team."
+        ],
+        "answer": 3,
+        "explanation": "Vì ca đêm vẫn đang hoàn tất đơn hàng lớn, chương trình bắt đầu bằng buổi gặp bộ phận tiền lương.",
+        "tag": "Thay đổi lịch"
+      },
+      {
+        "prompt": "What should listeners do with the tablets before lunch?",
+        "choices": [
+          "Take them to the cafeteria.",
+          "Give them to their guides.",
+          "Leave them in the room.",
+          "Return them to the bank."
+        ],
+        "answer": 2,
+        "explanation": "Người nói yêu cầu để máy tính bảng tại chỗ khi đi ăn trưa.",
+        "tag": "Hướng dẫn"
+      }
+    ]
+  },
+  {
+    "id": "p4-04",
+    "part": 4,
+    "title": "Quảng cáo dịch vụ rau theo mùa",
+    "stimulus": "Tired of buying a whole bunch of herbs when a recipe calls for just a few leaves? Try Brook Farm's new small kitchen box. Each Friday it contains enough seasonal produce for two people, with herbs measured for the three recipes inside. The first delivery is free when you order before Tuesday evening. If you prefer to collect your box, tell us when you order; pickup is at the farm shop, not at our market stall.",
+    "questions": [
+      {
+        "prompt": "What problem does the service address?",
+        "choices": [
+          "Finding a market that opens on Friday.",
+          "Buying more herbs than a recipe needs.",
+          "Choosing meals for a large group.",
+          "Getting a refund on unused produce."
+        ],
+        "answer": 1,
+        "explanation": "Lời mở đầu nêu việc mua cả bó rau thơm trong khi chỉ cần vài lá. Hộp mới chia sẵn lượng cần dùng cho công thức.",
+        "tag": "Nhu cầu khách hàng"
+      },
+      {
+        "prompt": "What is included in each box?",
+        "choices": [
+          "A voucher for the market stall.",
+          "A set of kitchen scales.",
+          "Produce for an entire family reunion.",
+          "Three recipes."
+        ],
+        "answer": 3,
+        "explanation": "Hộp có rau củ cho hai người và rau thơm được đong theo ba công thức đi kèm.",
+        "tag": "Chi tiết sản phẩm"
+      },
+      {
+        "prompt": "How can a customer receive free first delivery?",
+        "choices": [
+          "Place the order before Tuesday evening.",
+          "Pay at the market on Friday.",
+          "Pick the box up at the shop.",
+          "Order at least three boxes."
+        ],
+        "answer": 0,
+        "explanation": "Điều kiện để miễn phí lần giao đầu tiên là đặt hàng trước tối thứ Ba.",
+        "tag": "Điều kiện"
+      }
+    ]
+  },
+  {
+    "id": "p4-05",
+    "part": 4,
+    "title": "Cập nhật vận chuyển cho cửa hàng",
+    "stimulus": "This is a message for the afternoon team at Silver Homeware. The truck carrying our new lamps will arrive tomorrow instead of today. Please leave the current window display in place until the boxes have been checked. We promised two customers a call as soon as the lamps were ready to collect. Their names are in the blue folder beside the phone. Call them only after you have inspected the lamps for damage.",
+    "questions": [
+      {
+        "prompt": "What does the speaker announce?",
+        "choices": [
+          "A window display has been damaged.",
+          "A shipment has been delayed.",
+          "Two customers have canceled orders.",
+          "A store will close for the afternoon."
+        ],
+        "answer": 1,
+        "explanation": "Xe chở lô đèn mới đến vào ngày mai thay cho hôm nay.",
+        "tag": "Ý chính"
+      },
+      {
+        "prompt": "What should the team do about the window display?",
+        "choices": [
+          "Replace it before the store closes.",
+          "Put the blue folder inside it.",
+          "Remove the lamps immediately.",
+          "Keep it as it is for now."
+        ],
+        "answer": 3,
+        "explanation": "Nhân viên được dặn giữ nguyên khu trưng bày cho tới khi kiểm tra xong các thùng hàng.",
+        "tag": "Hướng dẫn"
+      },
+      {
+        "prompt": "When should the two customers be called?",
+        "choices": [
+          "After the lamps have been inspected.",
+          "When the truck leaves the warehouse.",
+          "Before the new lamps are unpacked.",
+          "After the display has been photographed."
+        ],
+        "answer": 0,
+        "explanation": "Chỉ gọi cho khách sau khi đã kiểm tra xem đèn có bị hư hại không.",
+        "tag": "Trình tự"
+      }
+    ]
+  },
+  {
+    "id": "p4-06",
+    "part": 4,
+    "title": "Hướng dẫn dùng máy in chung",
+    "stimulus": "Before we finish today's office orientation, let me show you the shared printer. Sending a file from your laptop won't print it immediately. At the machine, tap your staff card and choose the document from the screen. This keeps private papers from sitting in the tray. If you don't collect a document within twelve hours, it disappears from the list. You'll need to send the file again if you still want a paper copy.",
+    "questions": [
+      {
+        "prompt": "What must users do at the printer?",
+        "choices": [
+          "Enter their laptop password.",
+          "Write their names on a list.",
+          "Tap a staff card.",
+          "Connect a charging cable."
+        ],
+        "answer": 2,
+        "explanation": "Tại máy in, người dùng phải chạm thẻ nhân viên rồi chọn tài liệu trên màn hình.",
+        "tag": "Quy trình"
+      },
+      {
+        "prompt": "What is the purpose of this printing method?",
+        "choices": [
+          "To use less paper in each document.",
+          "To print all files at the same hour.",
+          "To protect unattended documents.",
+          "To reduce the price of a staff card."
+        ],
+        "answer": 2,
+        "explanation": "Cơ chế chỉ in khi người dùng có mặt giúp giấy tờ riêng tư không nằm sẵn ở khay.",
+        "tag": "Mục đích"
+      },
+      {
+        "prompt": "What happens to a file that is not collected within twelve hours?",
+        "choices": [
+          "It is removed from the printer's list.",
+          "It is printed at the main desk.",
+          "It is sent to another printer.",
+          "Its owner receives a paper reminder."
+        ],
+        "answer": 0,
+        "explanation": "Sau 12 giờ tài liệu biến mất khỏi danh sách và phải gửi lại tệp nếu còn muốn in.",
+        "tag": "Hệ quả"
+      }
+    ]
+  },
+  {
+    "id": "p4-07",
+    "part": 4,
+    "title": "Tin nhắn đặt lịch giao bánh",
+    "stimulus": "Hi, Jordan. I'm calling from Little Orchard Bakery about the cake for your retirement reception. The writing on top is finished, and I've emailed a photograph for you to check. Please reply before noon if a name needs correcting. Our driver will use the loading entrance at two. Could someone bring a trolley downstairs? The cake is already on a wide board, and our smaller trolley won't fit under it.",
+    "questions": [
+      {
+        "prompt": "What event is the cake for?",
+        "choices": [
+          "An employee's first day.",
+          "The opening of a bakery.",
+          "A driver's wedding.",
+          "A retirement reception."
+        ],
+        "answer": 3,
+        "explanation": "Người gọi nói rõ chiếc bánh dành cho buổi tiệc mừng nghỉ hưu.",
+        "tag": "Chi tiết sự kiện"
+      },
+      {
+        "prompt": "What should Jordan check in the photograph?",
+        "choices": [
+          "The width of the entrance.",
+          "The spelling of the names.",
+          "The size of the trolley wheels.",
+          "The driver's uniform."
+        ],
+        "answer": 1,
+        "explanation": "Ảnh cho thấy phần chữ đã viết trên bánh; Jordan cần báo trước trưa nếu có tên phải sửa.",
+        "tag": "Mục đích"
+      },
+      {
+        "prompt": "Why does the bakery ask for a trolley?",
+        "choices": [
+          "The bakery's trolley is too small for the cake board.",
+          "The driver will be carrying several boards upstairs.",
+          "The loading entrance has stairs outside.",
+          "The cake has not yet been put on a board."
+        ],
+        "answer": 0,
+        "explanation": "Bánh đã nằm trên tấm đế rộng và xe đẩy nhỏ của tiệm không phù hợp với tấm đế ấy.",
+        "tag": "Lý do"
+      }
+    ]
+  },
+  {
+    "id": "p4-08",
+    "part": 4,
+    "title": "Báo cáo thử nghiệm khung giờ mới",
+    "stimulus": "Here's a quick update on our early opening trial. For the past four Saturdays, the swimming pool has opened at six instead of seven. Attendance before seven has risen each week. Most of those swimmers used their regular passes, so ticket income hasn't grown much. We'll keep the early hours for another month, but I'd like the front desk to ask early arrivals how they heard about the change. That will help us decide where to advertise.",
+    "questions": [
+      {
+        "prompt": "What has the swimming pool been testing?",
+        "choices": [
+          "A new type of monthly pass.",
+          "A larger front desk.",
+          "An earlier Saturday opening time.",
+          "A change in the admission price."
+        ],
+        "answer": 2,
+        "explanation": "Trong bốn thứ Bảy vừa qua, hồ bơi mở lúc 6 giờ thay vì 7 giờ.",
+        "tag": "Chủ đề"
+      },
+      {
+        "prompt": "Why has ticket income changed very little?",
+        "choices": [
+          "Admission was free on all four Saturdays.",
+          "Most early swimmers used existing passes.",
+          "Fewer people swam before seven each week.",
+          "Revenue from early tickets was counted separately."
+        ],
+        "answer": 1,
+        "explanation": "Lượng khách sáng sớm tăng nhưng phần lớn dùng thẻ đang có nên doanh thu bán vé tăng ít.",
+        "tag": "Giải thích số liệu"
+      },
+      {
+        "prompt": "What information should the front desk collect?",
+        "choices": [
+          "Which lifeguard each swimmer prefers.",
+          "When each pass is due to expire.",
+          "How long swimmers stay after seven.",
+          "How people learned about the new hours."
+        ],
+        "answer": 3,
+        "explanation": "Quầy tiếp tân cần hỏi khách biết lịch mở cửa mới qua đâu để chọn kênh quảng cáo.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p4-09",
+    "part": 4,
+    "title": "Lời nhắn trước buổi phỏng vấn",
+    "stimulus": "Hello, this is Farah in recruitment at Valley Design. I'm confirming your interview on Monday at ten. Come to the glass doors on West Street and ask for me at reception. Please bring one example of a project where you worked with a client. A printed copy is fine. Our guest computers are being updated, so if you want to show a digital version, bring your own device. We'll spend the last few minutes answering your questions about the role.",
+    "questions": [
+      {
+        "prompt": "Who is the message intended for?",
+        "choices": [
+          "A client placing a new order.",
+          "A technician updating computers.",
+          "A job applicant.",
+          "A receptionist starting a new shift."
+        ],
+        "answer": 2,
+        "explanation": "Farah làm ở bộ phận tuyển dụng và đang xác nhận lịch phỏng vấn cho ứng viên.",
+        "tag": "Đối tượng"
+      },
+      {
+        "prompt": "What kind of work sample does Farah request?",
+        "choices": [
+          "An advertisement for Valley Design.",
+          "A project involving a client.",
+          "A report on computer maintenance.",
+          "An example of a recruitment interview."
+        ],
+        "answer": 1,
+        "explanation": "Ứng viên cần mang một ví dụ về dự án từng phối hợp với khách hàng.",
+        "tag": "Yêu cầu"
+      },
+      {
+        "prompt": "Why might the listener bring a personal device?",
+        "choices": [
+          "Printed samples cannot be accepted.",
+          "The reception desk has no telephone.",
+          "The interview will take place online.",
+          "The guest computers are being updated."
+        ],
+        "answer": 3,
+        "explanation": "Nếu trình bày bản số, ứng viên nên mang thiết bị riêng vì máy tính dành cho khách đang cập nhật.",
+        "tag": "Lý do"
+      }
+    ]
+  },
+  {
+    "id": "p4-10",
+    "part": 4,
+    "title": "Đổi lối vào buổi hòa nhạc",
+    "stimulus": "May I have your attention, please? The next performance in our lunchtime concert series begins in fifteen minutes. Ticket holders for the balcony should use the stairs beside the café. The lift near the main doors is out of service today. If you need a step-free route, speak to the usher in the green jacket. She can take you to a second lift backstage. Please keep your ticket with you; staff will check it again when you enter the balcony.",
+    "questions": [
+      {
+        "prompt": "What is about to take place?",
+        "choices": [
+          "A musical performance.",
+          "A tour of a new café.",
+          "A backstage safety course.",
+          "A ticket sales meeting."
+        ],
+        "answer": 0,
+        "explanation": "Thông báo nói buổi biểu diễn kế tiếp của chuỗi hòa nhạc buổi trưa sẽ bắt đầu sau 15 phút.",
+        "tag": "Sự kiện"
+      },
+      {
+        "prompt": "Who should speak to the usher in green?",
+        "choices": [
+          "Musicians who left their tickets backstage.",
+          "Visitors who need access without using stairs.",
+          "Customers ordering lunch before the show.",
+          "People who would like to buy a balcony seat."
+        ],
+        "answer": 1,
+        "explanation": "Nhân viên mặc áo xanh sẽ hướng dẫn người cần lối không có bậc thang đến thang máy phía hậu trường.",
+        "tag": "Đối tượng"
+      },
+      {
+        "prompt": "Why are listeners told to hold on to their tickets?",
+        "choices": [
+          "They can exchange them for café drinks.",
+          "They show the concert's finishing time.",
+          "They are needed to operate the second lift.",
+          "There will be another ticket check."
+        ],
+        "answer": 3,
+        "explanation": "Nhân viên sẽ kiểm tra vé thêm lần nữa khi khách vào khu ban công.",
+        "tag": "Lý do"
+      }
+    ]
+  },
+  {
+    "id": "p5-01",
+    "part": 5,
+    "title": "Biển chỉ dẫn",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "The new signs help visitors find the conference hall more _____ than before.",
+        "choices": [
+          "easy",
+          "easily",
+          "ease",
+          "easier"
+        ],
+        "answer": 1,
+        "explanation": "Chỗ trống bổ nghĩa cho động từ find nên cần trạng từ easily. Cụm more easily than before diễn tả việc tìm hội trường dễ dàng hơn trước.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p5-02",
+    "part": 5,
+    "title": "Đơn mua hàng",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "No purchase order can be processed _____ it bears the signature of a department head.",
+        "choices": [
+          "although",
+          "whereas",
+          "despite",
+          "unless"
+        ],
+        "answer": 3,
+        "explanation": "Đơn chỉ được xử lý khi có chữ ký của trưởng bộ phận. Unless tạo điều kiện mang nghĩa “trừ khi”.",
+        "tag": "Liên từ điều kiện"
+      }
+    ]
+  },
+  {
+    "id": "p5-03",
+    "part": 5,
+    "title": "Khai trương cửa hàng",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "By the time the new shop opens in July, the owner _____ all six sales assistants.",
+        "choices": [
+          "will have hired",
+          "has been hiring",
+          "hires",
+          "was hiring"
+        ],
+        "answer": 0,
+        "explanation": "Việc tuyển đủ sáu nhân viên sẽ hoàn tất trước thời điểm cửa hàng mở trong tương lai. By the time ... opens đi với will have hired ở mệnh đề chính.",
+        "tag": "Thì tương lai hoàn thành"
+      }
+    ]
+  },
+  {
+    "id": "p5-04",
+    "part": 5,
+    "title": "Lịch hướng dẫn",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Please _____ the reception desk if you need a printed copy of the tour schedule.",
+        "choices": [
+          "contacting",
+          "contacts",
+          "contact",
+          "contacted"
+        ],
+        "answer": 2,
+        "explanation": "Sau Please ở đầu câu yêu cầu, dùng động từ nguyên mẫu contact. Contact the reception desk nghĩa là liên hệ quầy lễ tân.",
+        "tag": "Động từ nguyên mẫu"
+      }
+    ]
+  },
+  {
+    "id": "p5-05",
+    "part": 5,
+    "title": "Làm việc từ xa",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "The handbook explains how employees can reset _____ passwords when working from home.",
+        "choices": [
+          "they",
+          "their",
+          "them",
+          "theirs"
+        ],
+        "answer": 1,
+        "explanation": "Passwords là danh từ số nhiều. Tính từ sở hữu their phải đứng ngay trước danh từ để chỉ mật khẩu của nhân viên.",
+        "tag": "Đại từ sở hữu"
+      }
+    ]
+  },
+  {
+    "id": "p5-06",
+    "part": 5,
+    "title": "Lịch chiếu phim",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Ticket holders may attend _____ of the two screenings, but the ticket is valid only once.",
+        "choices": [
+          "either",
+          "every",
+          "both",
+          "much"
+        ],
+        "answer": 0,
+        "explanation": "Vé chỉ có giá trị một lần nên người xem có thể chọn một trong hai suất. Either of the two diễn đạt đúng lựa chọn đó.",
+        "tag": "Từ chỉ số lượng"
+      }
+    ]
+  },
+  {
+    "id": "p5-07",
+    "part": 5,
+    "title": "Hỗ trợ kỹ thuật",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Since the new help desk opened in March, customer complaints _____ significantly.",
+        "choices": [
+          "were declining",
+          "will decline",
+          "had declined",
+          "have declined"
+        ],
+        "answer": 3,
+        "explanation": "Since nêu mốc bắt đầu trong quá khứ và xu hướng kéo dài đến hiện tại. Chủ ngữ complaints ở số nhiều nên dùng have declined.",
+        "tag": "Thì hiện tại hoàn thành"
+      }
+    ]
+  },
+  {
+    "id": "p5-08",
+    "part": 5,
+    "title": "Kế hoạch giao hàng",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "The supplier promised to deliver the replacement parts _____ Friday at the latest.",
+        "choices": [
+          "during",
+          "since",
+          "by",
+          "for"
+        ],
+        "answer": 2,
+        "explanation": "At the latest cho biết hạn cuối. By Friday nghĩa là giao vào thứ Sáu hoặc sớm hơn.",
+        "tag": "Giới từ thời gian"
+      }
+    ]
+  },
+  {
+    "id": "p5-09",
+    "part": 5,
+    "title": "Đặt chỗ hội thảo",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Early _____ is recommended because the training room has only thirty seats.",
+        "choices": [
+          "register",
+          "registered",
+          "registration",
+          "registers"
+        ],
+        "answer": 2,
+        "explanation": "Câu cần một danh từ làm chủ ngữ của is recommended. Early registration là việc đăng ký sớm để giữ chỗ.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p5-10",
+    "part": 5,
+    "title": "Kiểm kê cửa hàng",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Employees _____ count the items in pairs are less likely to overlook damaged stock.",
+        "choices": [
+          "who",
+          "whose",
+          "where",
+          "which"
+        ],
+        "answer": 0,
+        "explanation": "Đại từ quan hệ làm chủ ngữ của count và thay cho employees, tức người, nên chọn who.",
+        "tag": "Mệnh đề quan hệ"
+      }
+    ]
+  },
+  {
+    "id": "p5-11",
+    "part": 5,
+    "title": "Bảo trì hệ thống",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "All orders placed after noon _____ the following business day.",
+        "choices": [
+          "will ship them",
+          "will be shipped",
+          "have shipping",
+          "is shipped"
+        ],
+        "answer": 1,
+        "explanation": "Chủ ngữ All orders nhận hành động giao hàng và the following business day chỉ thời điểm tương lai. Dạng bị động thích hợp là will be shipped.",
+        "tag": "Câu bị động"
+      }
+    ]
+  },
+  {
+    "id": "p5-12",
+    "part": 5,
+    "title": "Hóa đơn tiền điện",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "The accounting team noticed a _____ between the meter reading and the figure on the bill.",
+        "choices": [
+          "subscription",
+          "destination",
+          "ceremony",
+          "discrepancy"
+        ],
+        "answer": 3,
+        "explanation": "Hai con số đáng lẽ phải trùng nhau. A discrepancy between A and B là sự sai lệch giữa A và B.",
+        "tag": "Từ vựng kế toán"
+      }
+    ]
+  },
+  {
+    "id": "p5-13",
+    "part": 5,
+    "title": "Khu vực sửa chữa",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "_____ the loading dock is being repaired, deliveries should be taken to the side entrance.",
+        "choices": [
+          "While",
+          "During",
+          "Because of",
+          "In spite of"
+        ],
+        "answer": 0,
+        "explanation": "Sau chỗ trống là mệnh đề đủ chủ ngữ và động từ. While giới thiệu khoảng thời gian bến nhận hàng đang được sửa.",
+        "tag": "Liên từ thời gian"
+      }
+    ]
+  },
+  {
+    "id": "p5-14",
+    "part": 5,
+    "title": "Nhắc lịch họp",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Ms. Green sent a reminder to everyone _____ to attend the budget review.",
+        "choices": [
+          "schedules",
+          "schedule",
+          "was scheduled",
+          "scheduled"
+        ],
+        "answer": 3,
+        "explanation": "Everyone scheduled to attend rút gọn từ everyone who was scheduled to attend. Scheduled ở dạng phân từ quá khứ bổ nghĩa cho everyone.",
+        "tag": "Rút gọn mệnh đề"
+      }
+    ]
+  },
+  {
+    "id": "p5-15",
+    "part": 5,
+    "title": "Đánh giá sản phẩm",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Of the three packages we tested, the basic plan was the _____.",
+        "choices": [
+          "less expensive",
+          "more expensively",
+          "least expensive",
+          "expensively"
+        ],
+        "answer": 2,
+        "explanation": "Cụm of the three yêu cầu so sánh nhất trong ba gói. The least expensive là gói có giá thấp nhất.",
+        "tag": "So sánh nhất"
+      }
+    ]
+  },
+  {
+    "id": "p5-16",
+    "part": 5,
+    "title": "Dịch vụ khách hàng",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Our service team will _____ any concerns you have about the new payment process.",
+        "choices": [
+          "enclose",
+          "address",
+          "postpone",
+          "assemble"
+        ],
+        "answer": 1,
+        "explanation": "Address concerns là xem xét và giải quyết các mối lo ngại. Cụm này phù hợp với vai trò của bộ phận dịch vụ.",
+        "tag": "Kết hợp từ"
+      }
+    ]
+  },
+  {
+    "id": "p5-17",
+    "part": 5,
+    "title": "Kiểm toán kho",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Neither the inspectors nor the warehouse supervisor _____ available to sign the report today.",
+        "choices": [
+          "are",
+          "is",
+          "have",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "Với neither ... nor, động từ hòa hợp với chủ ngữ gần nhất. The warehouse supervisor ở số ít nên dùng is available.",
+        "tag": "Hòa hợp chủ ngữ"
+      }
+    ]
+  },
+  {
+    "id": "p5-18",
+    "part": 5,
+    "title": "Suất ăn hội nghị",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Please let the caterer know _____ any guests require a meal without dairy products.",
+        "choices": [
+          "whose",
+          "unless",
+          "whether",
+          "despite"
+        ],
+        "answer": 2,
+        "explanation": "Let someone know whether ... yêu cầu thông báo có hay không việc khách cần suất ăn không có sản phẩm từ sữa.",
+        "tag": "Mệnh đề danh từ"
+      }
+    ]
+  },
+  {
+    "id": "p5-19",
+    "part": 5,
+    "title": "Giấy phép nhà thầu",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Applications _____ without a copy of the contractor’s license will be returned.",
+        "choices": [
+          "submitted",
+          "submitting",
+          "submit",
+          "submission"
+        ],
+        "answer": 0,
+        "explanation": "Đơn là thứ được nộp. Submitted without ... bổ nghĩa cho Applications, tương đương which are submitted without ...",
+        "tag": "Phân từ quá khứ"
+      }
+    ]
+  },
+  {
+    "id": "p5-20",
+    "part": 5,
+    "title": "Nghiệm thu thiết bị",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Before _____ the delivery receipt, check that every item on the packing list has arrived.",
+        "choices": [
+          "signed",
+          "signs",
+          "signature",
+          "signing"
+        ],
+        "answer": 3,
+        "explanation": "Sau before khi không có chủ ngữ riêng, dùng cụm V-ing. Before signing the delivery receipt nghĩa là trước khi ký biên nhận.",
+        "tag": "Danh động từ"
+      }
+    ]
+  },
+  {
+    "id": "p5-21",
+    "part": 5,
+    "title": "Dự án cải tạo",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "If the council approved the proposal today, construction _____ next month.",
+        "choices": [
+          "begins",
+          "has begun",
+          "could begin",
+          "will have begun"
+        ],
+        "answer": 2,
+        "explanation": "Approved trong mệnh đề if đặt ra giả định ở hiện tại. Could begin diễn tả kết quả có thể xảy ra của giả định ấy.",
+        "tag": "Câu điều kiện"
+      }
+    ]
+  },
+  {
+    "id": "p5-22",
+    "part": 5,
+    "title": "Bàn giao chìa khóa",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "The guest returned the keys _____ the receptionist before leaving the hotel.",
+        "choices": [
+          "about",
+          "to",
+          "across",
+          "into"
+        ],
+        "answer": 1,
+        "explanation": "Cấu trúc return something to someone chỉ người nhận lại vật. Ở đây người nhận chìa khóa là lễ tân.",
+        "tag": "Giới từ"
+      }
+    ]
+  },
+  {
+    "id": "p5-23",
+    "part": 5,
+    "title": "Nhận ca trực",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "_____ her limited experience with the machine, Linh completed the setup without assistance.",
+        "choices": [
+          "Although",
+          "Even if",
+          "While",
+          "Despite"
+        ],
+        "answer": 3,
+        "explanation": "Her limited experience là cụm danh từ. Despite đứng trước cụm này để diễn tả sự tương phản với việc Linh tự lắp đặt thành công.",
+        "tag": "Giới từ nhượng bộ"
+      }
+    ]
+  },
+  {
+    "id": "p5-24",
+    "part": 5,
+    "title": "Tư vấn quy trình",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "The consultant recommended _____ a separate checklist for incoming international orders.",
+        "choices": [
+          "creating",
+          "to create",
+          "created",
+          "creates"
+        ],
+        "answer": 0,
+        "explanation": "Recommend đi trực tiếp với danh động từ khi đề xuất một hành động. Recommended creating a checklist là đề xuất lập bảng kiểm.",
+        "tag": "Dạng động từ"
+      }
+    ]
+  },
+  {
+    "id": "p5-25",
+    "part": 5,
+    "title": "Lỗi máy in",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "The old printer is no longer _____ with the latest version of our design software.",
+        "choices": [
+          "eligible",
+          "occupied",
+          "responsible",
+          "compatible"
+        ],
+        "answer": 3,
+        "explanation": "Compatible with diễn tả khả năng hai thiết bị hoặc phần mềm hoạt động cùng nhau. Máy in cũ không còn tương thích với phiên bản mới.",
+        "tag": "Kết hợp từ"
+      }
+    ]
+  },
+  {
+    "id": "p5-26",
+    "part": 5,
+    "title": "Nội quy phòng thí nghiệm",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Each of the labels on these sample bottles _____ a unique tracking number.",
+        "choices": [
+          "carries",
+          "carry",
+          "are carrying",
+          "have carried"
+        ],
+        "answer": 0,
+        "explanation": "Chủ ngữ chính là Each, ở số ít dù labels theo sau of ở số nhiều. Cần carries để nói mỗi nhãn có một mã riêng.",
+        "tag": "Hòa hợp chủ ngữ"
+      }
+    ]
+  },
+  {
+    "id": "p5-27",
+    "part": 5,
+    "title": "Ngân sách quảng cáo",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "We reserved part of the advertising budget _____ the product launch could be promoted locally.",
+        "choices": [
+          "in case of",
+          "in order to",
+          "so that",
+          "owing to"
+        ],
+        "answer": 2,
+        "explanation": "Sau chỗ trống là mệnh đề có chủ ngữ the product launch. So that giới thiệu mục đích dành tiền để quảng bá lễ ra mắt tại địa phương.",
+        "tag": "Liên từ mục đích"
+      }
+    ]
+  },
+  {
+    "id": "p5-28",
+    "part": 5,
+    "title": "Nhận xét bản thiết kế",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "We would appreciate it if you could give us _____ on the revised floor plan.",
+        "choices": [
+          "a feedback",
+          "feedback",
+          "feedbacks",
+          "many feedback"
+        ],
+        "answer": 1,
+        "explanation": "Feedback mang nghĩa ý kiến phản hồi và là danh từ không đếm được. Give us feedback on the plan là cách dùng tự nhiên.",
+        "tag": "Danh từ không đếm được"
+      }
+    ]
+  },
+  {
+    "id": "p5-29",
+    "part": 5,
+    "title": "Sắp xếp chỗ ngồi",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "The seating chart should be updated _____ to reflect any last-minute cancellations.",
+        "choices": [
+          "promptness",
+          "prompting",
+          "promptly",
+          "prompted"
+        ],
+        "answer": 2,
+        "explanation": "Chỗ trống bổ nghĩa cho cụm động từ bị động should be updated. Trạng từ promptly diễn tả yêu cầu cập nhật kịp thời khi có người hủy.",
+        "tag": "Trạng từ"
+      }
+    ]
+  },
+  {
+    "id": "p5-30",
+    "part": 5,
+    "title": "Quản lý sự kiện",
+    "stimulus": "",
+    "questions": [
+      {
+        "prompt": "Only after the lights went out _____ that the backup generator was offline.",
+        "choices": [
+          "did the manager realize",
+          "the manager realized",
+          "the manager did realize",
+          "realized the manager"
+        ],
+        "answer": 0,
+        "explanation": "Only after ... đứng đầu câu khiến mệnh đề chính đảo trợ động từ. Ở quá khứ đơn, cấu trúc là did + the manager + realize.",
+        "tag": "Đảo ngữ"
+      }
+    ]
+  },
+  {
+    "id": "p6-01",
+    "part": 6,
+    "title": "Nhận thẻ ra vào",
+    "stimulus": "To: All North Arcade tenants\nSubject: Replacement building passes\n\nOur security contractor will replace the card readers at the main entrance on April 12. New passes will be ready for [1] at the management office from April 8 through April 11. Please bring your current pass and a photo ID.\n\nTenants who cannot visit the office during opening hours may appoint a colleague to act on [2] behalf. [3] Without this document, staff will be unable to release a pass to anyone other than its owner.\n\nOld passes will stop working as soon as the new readers [4] on April 12. We encourage you to collect your replacement early to avoid a delay at the entrance.\n\nBuilding Management",
+    "questions": [
+      {
+        "prompt": "Choose the best option for blank [1].",
+        "choices": [
+          "collect",
+          "collected",
+          "collection",
+          "collectively"
+        ],
+        "answer": 2,
+        "explanation": "Ready for cần một danh từ chỉ hoạt động. Collection có nghĩa là việc đến nhận thẻ tại văn phòng.",
+        "tag": "Từ loại"
+      },
+      {
+        "prompt": "Choose the best option for blank [2].",
+        "choices": [
+          "their",
+          "them",
+          "theirs",
+          "themselves"
+        ],
+        "answer": 0,
+        "explanation": "On their behalf nghĩa là thay mặt họ. Their bổ nghĩa cho behalf và chỉ những người thuê không thể đến văn phòng.",
+        "tag": "Đại từ sở hữu"
+      },
+      {
+        "prompt": "Choose the best option for blank [3].",
+        "choices": [
+          "The west entrance is closed on public holidays.",
+          "You can check the bus timetable at reception.",
+          "All repair requests must include a floor number.",
+          "The colleague must present a signed authorization letter from the tenant."
+        ],
+        "answer": 3,
+        "explanation": "This document ở câu sau phải chỉ một giấy tờ vừa được nhắc tới. Thư ủy quyền có chữ ký cho phép đồng nghiệp nhận thay.",
+        "tag": "Chèn câu"
+      },
+      {
+        "prompt": "Choose the best option for blank [4].",
+        "choices": [
+          "were activating",
+          "are activated",
+          "will activate them",
+          "have activating"
+        ],
+        "answer": 1,
+        "explanation": "Các đầu đọc được kích hoạt nên cần dạng bị động. Sau as soon as chỉ thời điểm tương lai, dùng hiện tại đơn are activated.",
+        "tag": "Thì và thể"
+      }
+    ]
+  },
+  {
+    "id": "p6-02",
+    "part": 6,
+    "title": "Điều chỉnh lịch giao rau",
+    "stimulus": "From: Freshbrook Growers\nTo: Café and restaurant customers\nSubject: Changes to the Thursday delivery route\n\nFrom June 3 onward, our Thursday truck will reach the city center an hour earlier. This change will allow drivers to unload produce before the morning traffic [1].\n\nWe know that some cafés do not open until nine. [2] Simply send us the name of an employee who can receive the crates at your side entrance. Drivers may leave an order only after that employee [3] for it.\n\nThe new route affects Thursday morning deliveries only. Orders for every other day will follow the [4] schedule. If you would like to move your regular delivery to a different day, contact us by May 27.",
+    "questions": [
+      {
+        "prompt": "Choose the best option for blank [1].",
+        "choices": [
+          "sets out",
+          "builds up",
+          "turns in",
+          "falls through"
+        ],
+        "answer": 1,
+        "explanation": "Kẹt xe tăng dần trong buổi sáng. Traffic builds up là lượng xe bắt đầu dồn lại, giải thích lý do giao sớm.",
+        "tag": "Cụm động từ"
+      },
+      {
+        "prompt": "Choose the best option for blank [2].",
+        "choices": [
+          "We will collect empty crates from all farms on Sunday.",
+          "The new labels show the weight of each vegetable.",
+          "Our seasonal menu is available at the counter.",
+          "You can still accept an early delivery without opening the café to the public."
+        ],
+        "answer": 3,
+        "explanation": "Câu trước nêu quán mở muộn. Câu sau hướng dẫn cử nhân viên nhận ở cửa bên. Câu chèn phải nối hai ý bằng giải pháp nhận hàng sớm.",
+        "tag": "Chèn câu"
+      },
+      {
+        "prompt": "Choose the best option for blank [3].",
+        "choices": [
+          "signs",
+          "signing",
+          "signature",
+          "to sign"
+        ],
+        "answer": 0,
+        "explanation": "That employee là chủ ngữ số ít; trong mệnh đề sau after cần động từ signs. Sign for an order là ký nhận đơn hàng.",
+        "tag": "Hòa hợp chủ ngữ"
+      },
+      {
+        "prompt": "Choose the best option for blank [4].",
+        "choices": [
+          "usually",
+          "use",
+          "usual",
+          "using"
+        ],
+        "answer": 2,
+        "explanation": "Trước danh từ schedule cần tính từ. Usual schedule là lịch thông thường, phù hợp với câu chỉ thay đổi lịch sáng thứ Năm.",
+        "tag": "Từ loại"
+      }
+    ]
+  },
+  {
+    "id": "p6-03",
+    "part": 6,
+    "title": "Tuyển người thử xe đạp",
+    "stimulus": "Staff bulletin — Riverside Branch\n\nThe facilities team is considering a bicycle-sharing service for short trips between our two offices. Before making a long-term [1], we would like to see how often staff members actually use the bicycles.\n\nTwelve employees will take part in a three-week trial. Each volunteer will record the date, route, and duration of every trip in a shared log. [2] The team will use this information to decide where to locate the first permanent bicycle stands.\n\nIf you would like to volunteer, complete the online form by Tuesday. Participants will be selected from [3] who can attend the safety briefing on Friday. All test bicycles must be returned [4] the trial ends, even if the company later adopts the service.",
+    "questions": [
+      {
+        "prompt": "Choose the best option for blank [1].",
+        "choices": [
+          "committed",
+          "committing",
+          "commits",
+          "commitment"
+        ],
+        "answer": 3,
+        "explanation": "Sau mạo từ a và tính từ long-term cần danh từ đếm được. Make a long-term commitment là cam kết triển khai lâu dài.",
+        "tag": "Từ loại"
+      },
+      {
+        "prompt": "Choose the best option for blank [2].",
+        "choices": [
+          "Drivers should keep their fuel receipts until the end of the month.",
+          "The log also has a field for places where riders had trouble parking.",
+          "The customer lounge was painted last weekend.",
+          "Bicycle helmets are available in three colors."
+        ],
+        "answer": 1,
+        "explanation": "Thông tin về nơi khó đỗ xe liên quan trực tiếp đến nhật ký và giúp nhóm chọn vị trí đặt giá xe cố định.",
+        "tag": "Chèn câu"
+      },
+      {
+        "prompt": "Choose the best option for blank [3].",
+        "choices": [
+          "that",
+          "whom",
+          "those",
+          "whose"
+        ],
+        "answer": 2,
+        "explanation": "Those who can attend nghĩa là những người có thể tham dự. From those who ... xác định nhóm ứng viên đủ điều kiện.",
+        "tag": "Đại từ chỉ định"
+      },
+      {
+        "prompt": "Choose the best option for blank [4].",
+        "choices": [
+          "when",
+          "during",
+          "until the",
+          "because of"
+        ],
+        "answer": 0,
+        "explanation": "The trial ends là mệnh đề có chủ ngữ và động từ. When the trial ends xác định thời điểm phải trả xe.",
+        "tag": "Liên từ thời gian"
+      }
+    ]
+  },
+  {
+    "id": "p6-04",
+    "part": 6,
+    "title": "Phản hồi đơn in",
+    "stimulus": "Dear Mr. Lewis,\n\nThank you for sending the photographs of the brochures you received yesterday. They clearly show that the final page of each copy was printed upside down. We accept full [1] for the error and have already arranged a new print run.\n\nThe corrected copies will be delivered to your office on Wednesday morning [2] no additional charge. [3] Please keep them together in the box they arrived in so our driver can collect them during the delivery.\n\nOur production supervisor has added a final-page check to the packing routine. This extra step should [4] the same problem from occurring on future orders.\n\nSincerely,\nMira Patel\nCustomer Service, Alder Printworks",
+    "questions": [
+      {
+        "prompt": "Choose the best option for blank [1].",
+        "choices": [
+          "responsibility",
+          "responsible",
+          "responsibly",
+          "respond"
+        ],
+        "answer": 0,
+        "explanation": "Accept full responsibility for an error là nhận hoàn toàn trách nhiệm về lỗi. Sau full cần danh từ responsibility.",
+        "tag": "Kết hợp từ"
+      },
+      {
+        "prompt": "Choose the best option for blank [2].",
+        "choices": [
+          "under",
+          "into",
+          "at",
+          "beside"
+        ],
+        "answer": 2,
+        "explanation": "At no additional charge là cụm cố định có nghĩa là không tính thêm phí cho bản in thay thế.",
+        "tag": "Giới từ"
+      },
+      {
+        "prompt": "Choose the best option for blank [3].",
+        "choices": [
+          "Your account manager will call about a new design in August.",
+          "We will take back the misprinted brochures at the same time.",
+          "The new paper is heavier than the sample you chose.",
+          "Our showroom opens at ten every weekday."
+        ],
+        "answer": 1,
+        "explanation": "Them ở câu kế tiếp chỉ các bản in lỗi cần gom lại vào hộp. Câu chèn vì thế phải giới thiệu việc thu hồi chúng khi giao bản mới.",
+        "tag": "Chèn câu"
+      },
+      {
+        "prompt": "Choose the best option for blank [4].",
+        "choices": [
+          "replace",
+          "cancel",
+          "reject",
+          "prevent"
+        ],
+        "answer": 3,
+        "explanation": "Cấu trúc prevent something from occurring nghĩa là ngăn điều gì xảy ra. Việc kiểm tra trang cuối nhằm ngăn lỗi lặp lại.",
+        "tag": "Cấu trúc động từ"
+      }
+    ]
+  },
+  {
+    "id": "p7-01",
+    "part": 7,
+    "title": "Nhận thẻ thư viện",
+    "stimulus": "HARBOR LIBRARY — Your replacement card is ready. Collect it at the information desk on the ground floor. Although the library opens at eight, this desk is staffed from ten until six. Bring a photo ID. If you still have your old card, bring that as well so we can recycle it. We have already transferred your current loans to the new card.",
+    "questions": [
+      {
+        "prompt": "When can the recipient first collect the card?",
+        "choices": [
+          "At 8:00 A.M.",
+          "At 10:00 A.M.",
+          "At noon.",
+          "At 6:00 P.M."
+        ],
+        "answer": 1,
+        "explanation": "Thư viện mở lúc 8 giờ, nhưng quầy phát thẻ chỉ có nhân viên từ 10 giờ.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "What has the library already done?",
+        "choices": [
+          "Recycled the recipient's old card.",
+          "Changed the recipient's address.",
+          "Transferred the recipient's loans.",
+          "Returned the books to the shelves."
+        ],
+        "answer": 2,
+        "explanation": "Câu cuối xác nhận các khoản mượn đã được chuyển sang thẻ mới.",
+        "tag": "Nhận diện diễn đạt lại"
+      }
+    ]
+  },
+  {
+    "id": "p7-02",
+    "part": 7,
+    "title": "Lắp màn hình phòng họp",
+    "stimulus": "From: Colm Rees\nTo: Equipment desk\nSubject: Friday installation\n\nThe wall in Meeting Room J has been painted, and the contractors have handed back the key. You can now install the display we ordered. The room is booked for interviews between eleven and two on Friday. Could you come before eleven? I'll be at reception from eight thirty and can let you in. Our first presentation with the new display is next Tuesday.",
+    "questions": [
+      {
+        "prompt": "Why does Mr. Rees mention the contractors?",
+        "choices": [
+          "To request an estimate for painting.",
+          "To report that a key is missing.",
+          "To explain why the display must be returned.",
+          "To indicate that the room is ready for installation."
+        ],
+        "answer": 3,
+        "explanation": "Thợ đã sơn xong và trao lại chìa khóa, vì vậy có thể vào lắp màn hình.",
+        "tag": "Mục đích chi tiết"
+      },
+      {
+        "prompt": "What does Mr. Rees ask the equipment desk to do?",
+        "choices": [
+          "Visit on Friday morning.",
+          "Reserve another interview room.",
+          "Send a key on Tuesday.",
+          "Prepare a presentation for the contractors."
+        ],
+        "answer": 0,
+        "explanation": "Ông yêu cầu đến trước 11 giờ thứ Sáu để tránh giờ phỏng vấn.",
+        "tag": "Tìm chi tiết"
+      }
+    ]
+  },
+  {
+    "id": "p7-03",
+    "part": 7,
+    "title": "Thực đơn nhóm khách",
+    "stimulus": "FOUNDRY CAFÉ — For parties of eight or more, please choose one of our two set menus when you reserve. Individual guests may request a vegetarian version of either menu. Tell us the final number of diners, including those who need a vegetarian meal, by noon the day before your visit. We bring all main courses to the table together, so groups with a short lunch break are encouraged to arrive on time.",
+    "questions": [
+      {
+        "prompt": "Who must select a set menu in advance?",
+        "choices": [
+          "A customer collecting a single meal.",
+          "A couple arriving at noon.",
+          "Any individual ordering a vegetarian dish.",
+          "A group of eight colleagues dining together."
+        ],
+        "answer": 3,
+        "explanation": "Quy định chọn thực đơn khi đặt bàn áp dụng cho nhóm từ tám người trở lên.",
+        "tag": "Xác định đối tượng"
+      },
+      {
+        "prompt": "Why are groups encouraged to arrive on time?",
+        "choices": [
+          "Their main courses are served together.",
+          "Their reservation expires after five minutes.",
+          "The café closes after noon.",
+          "Vegetarian meals come from another location."
+        ],
+        "answer": 0,
+        "explanation": "Các món chính được phục vụ cùng lúc nên việc đến đúng giờ giúp tận dụng giờ nghỉ.",
+        "tag": "Nguyên nhân và kết quả"
+      }
+    ]
+  },
+  {
+    "id": "p7-04",
+    "part": 7,
+    "title": "Tuyển điều phối viên giao hàng",
+    "stimulus": "GREENLANE DISTRIBUTION — Temporary Route Coordinator\nHelp our dispatch team cover the summer rush. You will update delivery schedules, answer drivers' calls, and send delay notices to customers. All work takes place in our central office. You should be comfortable reading a street map, but the job does not require a driving licence. Shifts end at 9 P.M. on weekdays. Apply by e-mail with a résumé and one paragraph describing a time when you solved a scheduling problem.",
+    "questions": [
+      {
+        "prompt": "Which activity is part of the position?",
+        "choices": [
+          "Driving a van every evening.",
+          "Notifying customers of late deliveries.",
+          "Training drivers to read maps.",
+          "Collecting parcels from individual customers."
+        ],
+        "answer": 1,
+        "explanation": "Ứng viên gửi thông báo cho khách khi giao hàng trễ và làm việc tại văn phòng.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "What should accompany the résumé?",
+        "choices": [
+          "A copy of a driving licence.",
+          "A list of local streets.",
+          "An example of dealing with a scheduling difficulty.",
+          "A letter from a former delivery customer."
+        ],
+        "answer": 2,
+        "explanation": "Câu cuối yêu cầu đoạn văn kể một lần ứng viên giải quyết vấn đề lịch trình.",
+        "tag": "Nhận diện diễn đạt lại"
+      }
+    ]
+  },
+  {
+    "id": "p7-05",
+    "part": 7,
+    "title": "Điều chỉnh giờ tập huấn",
+    "stimulus": "Nora, 9:12: The safety trainer can stay until four, but he cannot get here before one thirty. Our booking starts at one. Can the afternoon group stay later?\nBen, 9:15: Everyone except Ida can. She works at the front desk from three.\nNora, 9:17: The session lasts ninety minutes. If we start as soon as he arrives, even Ida can attend the whole thing.\nBen, 9:20: Good point. I'll tell the group. Please ask the trainer to go straight to the workshop instead of checking in at my office.",
+    "questions": [
+      {
+        "prompt": "What caused the discussion?",
+        "choices": [
+          "A workshop moved to another building.",
+          "A trainer will arrive later than planned.",
+          "A participant asked for a seat near the front.",
+          "The front desk will close early."
+        ],
+        "answer": 1,
+        "explanation": "Giảng viên đến sớm nhất lúc 1 giờ 30, muộn hơn lịch cũ 30 phút.",
+        "tag": "Ý chính"
+      },
+      {
+        "prompt": "When should the revised session finish?",
+        "choices": [
+          "2:30 P.M.",
+          "3:30 P.M.",
+          "3:00 P.M.",
+          "4:00 P.M."
+        ],
+        "answer": 2,
+        "explanation": "Buổi học kéo dài 90 phút từ 1 giờ 30 đến đúng 3 giờ.",
+        "tag": "Suy luận thời gian"
+      },
+      {
+        "prompt": "What does Ben mean by “Good point”?",
+        "choices": [
+          "He wants to greet the trainer in his office.",
+          "He thinks the training needs to be shorter.",
+          "He has decided to change Ida's shift.",
+          "He agrees that Ida can attend the whole session."
+        ],
+        "answer": 3,
+        "explanation": "Ben đồng ý với tính toán của Nora rằng Ida học xong kịp giờ trực quầy.",
+        "tag": "Ý nghĩa trong ngữ cảnh"
+      }
+    ]
+  },
+  {
+    "id": "p7-06",
+    "part": 7,
+    "title": "Đánh giá dịch vụ in",
+    "stimulus": "CUSTOMER REVIEW — NORTH PIER PRINT\nI took a leaflet for our neighborhood concert to North Pier Print on Monday. I'd left very little space between the last line and the bottom of the page. The clerk printed one copy before running the order of 300. That was when I saw that our ticket phone number was partly missing. She showed me how to move it up and produced the rest that afternoon. The colors matched our poster. Next time I'll e-mail the file first, as walk-in customers sometimes have to wait for a computer.",
+    "questions": [
+      {
+        "prompt": "What problem did the customer find?",
+        "choices": [
+          "Part of a contact number was cut off.",
+          "The concert date was incorrect.",
+          "The leaflet colors did not match the poster.",
+          "The shop printed too few leaflets."
+        ],
+        "answer": 0,
+        "explanation": "Bản thử cho thấy số điện thoại bị cắt mất một phần do quá sát mép giấy.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "Why did the clerk initially print one copy?",
+        "choices": [
+          "To give the customer a receipt.",
+          "To advertise a different concert.",
+          "To estimate ticket sales.",
+          "To check the result before printing the full order."
+        ],
+        "answer": 3,
+        "explanation": "Bản in thử giúp khách phát hiện lỗi trước khi in đủ 300 tờ.",
+        "tag": "Suy luận mục đích"
+      },
+      {
+        "prompt": "What will the customer probably do differently next time?",
+        "choices": [
+          "Send the file before visiting.",
+          "Order fewer copies.",
+          "Bring a poster from another shop.",
+          "Book a time to use the ticket phone."
+        ],
+        "answer": 0,
+        "explanation": "Khách dự định gửi tệp trước để tránh phải đợi máy tính.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p7-07",
+    "part": 7,
+    "title": "Vận hành máy pha cà phê",
+    "stimulus": "STAFF KITCHEN — Place a cup under the spout and press one of the three drink buttons. The green light stays on while the machine is heating. A flashing blue light means the water tank needs filling. Pull out the tank, fill it at the sink, and slide it back in until it clicks. Do not pour water directly into the machine. The cleaning cycle starts automatically at six each evening, so leave the machine plugged in when you go home.",
+    "questions": [
+      {
+        "prompt": "What does a flashing blue light indicate?",
+        "choices": [
+          "The machine has finished heating.",
+          "The tank needs more water.",
+          "Three drinks are being made.",
+          "The cleaning cycle has finished."
+        ],
+        "answer": 1,
+        "explanation": "Đèn xanh dương nhấp nháy báo cần thêm nước vào bình.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "What does “spout” refer to in the instructions?",
+        "choices": [
+          "The handle on the water tank.",
+          "The button that turns on the heater.",
+          "The outlet where the drink comes out.",
+          "The cable connecting the machine to power."
+        ],
+        "answer": 2,
+        "explanation": "Cốc được đặt dưới bộ phận này để nhận đồ uống, nên spout là vòi ra.",
+        "tag": "Từ trong ngữ cảnh"
+      },
+      {
+        "prompt": "What are staff asked to do before leaving?",
+        "choices": [
+          "Run the cleaning cycle manually.",
+          "Keep the machine connected to power.",
+          "Empty the entire water tank.",
+          "Press all three buttons at once."
+        ],
+        "answer": 1,
+        "explanation": "Phải giữ máy cắm điện để chương trình tự vệ sinh lúc 6 giờ tối hoạt động.",
+        "tag": "Nhận diện diễn đạt lại"
+      }
+    ]
+  },
+  {
+    "id": "p7-08",
+    "part": 7,
+    "title": "Đổi điểm nhận xe đạp",
+    "stimulus": "RIVER LOOP BIKES — Weekend service notice\n\n[1] Beginning Saturday, all rental bicycles will be collected at the west gate of Beacon Park. The path to our old booth by the fountain is being resurfaced.\n\n[2] Online reservations are still valid. Show your confirmation message on your phone to the attendant at the west gate. Helmets are included in every reservation.\n\n[3] Return bicycles to the west gate by 5:30 P.M. If you expect to arrive later, call the number on your rental tag before five so we can arrange a return time.\n\n[4] Our fountain location will reopen once the park finishes the work. Check our website for the date before your next visit.",
+    "questions": [
+      {
+        "prompt": "Why is the collection point changing?",
+        "choices": [
+          "A fountain has been removed.",
+          "The west gate is closing.",
+          "A park path is under repair.",
+          "A new supplier is delivering bicycles."
+        ],
+        "answer": 2,
+        "explanation": "Đoạn [1] cho biết lối đến quầy cũ đang được làm lại mặt đường.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "What can customers use to collect a reserved bicycle?",
+        "choices": [
+          "A photo of the original booth.",
+          "A printed copy of the park map.",
+          "A receipt for a separate helmet purchase.",
+          "A confirmation on a phone."
+        ],
+        "answer": 3,
+        "explanation": "Đoạn [2] yêu cầu xuất trình tin nhắn xác nhận trên điện thoại.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "What should a customer expecting to return at 6 P.M. do?",
+        "choices": [
+          "Call before 5 P.M.",
+          "Leave the bicycle by the fountain.",
+          "Cancel the reservation online.",
+          "Wait until 5:30 before calling."
+        ],
+        "answer": 0,
+        "explanation": "Trả muộn hơn 5 giờ 30 thì phải gọi trước 5 giờ để thỏa thuận giờ trả.",
+        "tag": "Áp dụng quy định"
+      },
+      {
+        "prompt": "In which paragraph would “There is no need to print a paper copy” fit best?",
+        "choices": [
+          "Paragraph [1].",
+          "Paragraph [3].",
+          "Paragraph [4].",
+          "Paragraph [2]."
+        ],
+        "answer": 3,
+        "explanation": "Bản giấy liên quan đến xác nhận đặt xe, vốn có thể xuất trình trên điện thoại theo đoạn [2].",
+        "tag": "Liên kết văn bản"
+      }
+    ]
+  },
+  {
+    "id": "p7-09",
+    "part": 7,
+    "title": "Đổi cách đóng gói",
+    "stimulus": "From: Eli Morgan, Fulfilment\nTo: Packing team\nSubject: Trial results\n\nFor four weeks, we packed small ceramic bowls in folded cardboard supports instead of wrapping them in two layers of paper. Two customers reported breakage among the 240 boxes we sent with supports, compared with eight among the previous 240 boxes. The supports cost a little more per box but take half the time to fit.\n\nStarting Monday, use supports for all small bowls. Large serving bowls are a different shape, so continue using paper for those. Put any bent supports in the marked tray near my desk. Our supplier wants to inspect them before the next delivery.",
+    "questions": [
+      {
+        "prompt": "What is the main purpose of the e-mail?",
+        "choices": [
+          "To announce a packing procedure after a trial.",
+          "To ask customers to design new bowls.",
+          "To request a refund for a shipment.",
+          "To compare two suppliers of ceramic goods."
+        ],
+        "answer": 0,
+        "explanation": "Eli thông báo kết quả thử nghiệm rồi chỉ dẫn cách đóng gói từ thứ Hai.",
+        "tag": "Mục đích văn bản"
+      },
+      {
+        "prompt": "What improved during the trial?",
+        "choices": [
+          "The price of each support fell.",
+          "Fewer customers reported broken bowls.",
+          "Fewer boxes were needed per order.",
+          "The number of orders doubled."
+        ],
+        "answer": 1,
+        "explanation": "Với cùng 240 thùng, số khách báo vỡ giảm từ tám xuống hai.",
+        "tag": "So sánh số liệu"
+      },
+      {
+        "prompt": "Why will large bowls still be wrapped in paper?",
+        "choices": [
+          "They are always sent in pairs.",
+          "They take less time to wrap than small bowls.",
+          "Their shape differs from that of the small bowls.",
+          "They will be sold only until Monday."
+        ],
+        "answer": 2,
+        "explanation": "Email nêu hình dáng riêng của bát lớn là lý do giữ cách bọc giấy.",
+        "tag": "Nguyên nhân và kết quả"
+      },
+      {
+        "prompt": "What should a worker do with a bent support?",
+        "choices": [
+          "Use it for a large bowl.",
+          "Set it aside for inspection.",
+          "Send it to a customer.",
+          "Flatten it and return it to storage."
+        ],
+        "answer": 1,
+        "explanation": "Giá đỡ cong phải để vào khay có đánh dấu để nhà cung cấp kiểm tra.",
+        "tag": "Nhận diện diễn đạt lại"
+      }
+    ]
+  },
+  {
+    "id": "p7-10",
+    "part": 7,
+    "title": "Lớp học sửa thiết bị",
+    "stimulus": "LOCAL BUSINESS — A second life for broken appliances\nWhen the owner of Bright Kettle Repair retired last spring, two former employees took over the shop. “We expected most visitors to ask us to fix things for them,” said co-owner Lian Hart. “Instead, many wanted to learn to do simple repairs themselves.”\n\nThe owners began a Saturday class. Participants work on spare demonstration appliances supplied by the shop, rather than bringing equipment from home. The first two classes filled within a day. The shop then added an evening session for people who work at weekends.\n\nRepairs still account for most of the shop's income. Several people who took a class later booked the shop to repair a more complicated fault.",
+    "questions": [
+      {
+        "prompt": "Who currently owns Bright Kettle Repair?",
+        "choices": [
+          "The retired founder and a teacher.",
+          "Customers from the first class.",
+          "Two former employees.",
+          "An appliance supplier."
+        ],
+        "answer": 2,
+        "explanation": "Hai nhân viên cũ tiếp quản cửa hàng sau khi chủ trước nghỉ hưu.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "What surprised the owners?",
+        "choices": [
+          "Customers had already fixed their appliances.",
+          "Classes earned more than repairs.",
+          "Visitors could not find the shop.",
+          "Customers wanted to learn repair skills."
+        ],
+        "answer": 3,
+        "explanation": "Họ tưởng khách chỉ muốn nhờ sửa hộ, nhưng nhiều người lại muốn học cách sửa.",
+        "tag": "Suy luận"
+      },
+      {
+        "prompt": "What do class participants use?",
+        "choices": [
+          "Practice appliances supplied by the shop.",
+          "Broken items brought from home.",
+          "New equipment they must buy.",
+          "Tools borrowed from other shops."
+        ],
+        "answer": 0,
+        "explanation": "Đoạn hai nêu rõ cửa hàng cung cấp thiết bị thực hành.",
+        "tag": "Nhận diện diễn đạt lại"
+      },
+      {
+        "prompt": "How have classes helped the repair business?",
+        "choices": [
+          "They became the main source of revenue.",
+          "They removed the need for demonstrations.",
+          "They allowed the shop to end evening sessions.",
+          "Some learners returned with more difficult repairs."
+        ],
+        "answer": 3,
+        "explanation": "Một số học viên quay lại thuê cửa hàng xử lý lỗi phức tạp.",
+        "tag": "Nguyên nhân và kết quả"
+      }
+    ]
+  },
+  {
+    "id": "p7-11",
+    "part": 7,
+    "title": "Đổi chỗ hội thảo",
+    "stimulus": "DOCUMENT 1 — Booking confirmation\nShoreline Business Forum · 18 September\nAttendee: Petra Lane\nMorning session: Planning a Store Layout, Room 12, 9:30–11:00\nAfternoon session: Photographing Your Products, Studio 2, 1:15–2:45\nYour ticket includes both sessions and a lunch voucher. E-mail the booking desk before 12 September if you need to change a session. The photography studio has cameras for eight participants. If you have reserved a studio camera, collect a numbered card from reception before lunch.\n\nDOCUMENT 2 — E-mail, 10 September\nTo: Forum booking desk\nFrom: Petra Lane\nI've been asked to introduce the opening speaker at another event on the morning of the 18th, so I won't reach your venue until twelve thirty. Could my assistant Darius use my morning place? I still plan to attend after lunch. My own camera has now been repaired, so you can offer the one I reserved to someone else. If a separate ticket is required for Darius, please send me the price before you issue it.",
+    "questions": [
+      {
+        "prompt": "What is included in Ms. Lane's original ticket?",
+        "choices": [
+          "A lunch voucher.",
+          "A camera to keep.",
+          "Admission for an assistant.",
+          "A printed studio photograph."
+        ],
+        "answer": 0,
+        "explanation": "Xác nhận ghi vé bao gồm hai buổi học và phiếu ăn trưa.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "Which session would Darius attend if the change is approved?",
+        "choices": [
+          "Introducing Guest Speakers.",
+          "Planning a Store Layout.",
+          "Photographing Your Products.",
+          "Preparing a Lunch Menu."
+        ],
+        "answer": 1,
+        "explanation": "Darius xin dùng chỗ buổi sáng, và phiếu xác nhận ghi buổi sáng là Planning a Store Layout.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "Why will Ms. Lane arrive late?",
+        "choices": [
+          "She must collect her repaired camera.",
+          "She will have lunch with her assistant first.",
+          "She will introduce a speaker elsewhere.",
+          "She will teach at Studio 2."
+        ],
+        "answer": 2,
+        "explanation": "Email nói bà phải giới thiệu diễn giả khai mạc tại một sự kiện khác.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "What will Ms. Lane probably no longer need from reception?",
+        "choices": [
+          "A lunch voucher.",
+          "A numbered camera card.",
+          "A room schedule.",
+          "A ticket for Darius."
+        ],
+        "answer": 1,
+        "explanation": "Chỉ người mượn máy phải nhận thẻ; Petra sẽ dùng máy riêng vừa sửa.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "What does Ms. Lane request before an extra ticket is issued?",
+        "choices": [
+          "A new time for the opening speech.",
+          "A different afternoon session.",
+          "Information about its price.",
+          "A camera card for her assistant."
+        ],
+        "answer": 2,
+        "explanation": "Cuối email bà yêu cầu báo giá trước khi xuất thêm vé.",
+        "tag": "Hành động tiếp theo"
+      }
+    ]
+  },
+  {
+    "id": "p7-12",
+    "part": 7,
+    "title": "Đối chiếu hóa đơn cây cảnh",
+    "stimulus": "DOCUMENT 1 — Delivery receipt\nOakline Plants | Order 8164 | Client: Daymill Offices\nDelivered: 11 May, 8:40 A.M.\nFour tall palms @ $35 each: $140\nSix small ferns @ $12 each: $72\nTwo reusable trays @ $5 deposit each: $10\nDelivery: $18\nTotal charged: $240\nTray deposits are credited on return. Report plant damage within two business days with a photograph and order number.\n\nDOCUMENT 2 — E-mail, 12 May\nFrom: June Shah, Daymill Offices\nThe palms look excellent in reception. Unfortunately, one fern had several broken stems on arrival. I've attached a photo and a copy of receipt 8164. We'd prefer a replacement to a refund because we need a pair of ferns on each of our three meeting tables. Our cleaner returned both empty trays to your driver yesterday afternoon. Could you check whether a credit has been entered for them?",
+    "questions": [
+      {
+        "prompt": "What was the delivery charge?",
+        "choices": [
+          "$10.",
+          "$12.",
+          "$35.",
+          "$18."
+        ],
+        "answer": 3,
+        "explanation": "Biên nhận ghi phí giao là 18 đô la. Khoản 10 đô là cọc cho hai khay.",
+        "tag": "Đọc hóa đơn"
+      },
+      {
+        "prompt": "Which plant should the supplier replace?",
+        "choices": [
+          "A small fern.",
+          "A tall palm.",
+          "A flowering vine.",
+          "A tabletop cactus."
+        ],
+        "answer": 0,
+        "explanation": "June cho biết một cây dương xỉ bị gãy cành và yêu cầu cây thay thế.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "Why is a replacement preferable to a refund?",
+        "choices": [
+          "All plants are needed in reception.",
+          "A replacement has already been bought elsewhere.",
+          "The palms need to be exchanged before a meeting.",
+          "The office wants matching pairs on its meeting tables."
+        ],
+        "answer": 3,
+        "explanation": "Ba bàn họp đều cần một cặp dương xỉ, nên phải có đủ sáu cây.",
+        "tag": "Suy luận mục đích"
+      },
+      {
+        "prompt": "What credit is expected for the returned trays?",
+        "choices": [
+          "$10.",
+          "$5.",
+          "$24.",
+          "$72."
+        ],
+        "answer": 0,
+        "explanation": "Email nói đã trả hai khay; biên nhận cho biết mỗi khay cọc 5 đô, tổng 10 đô.",
+        "tag": "Đối chiếu số liệu"
+      },
+      {
+        "prompt": "How did Ms. Shah follow the reporting instructions?",
+        "choices": [
+          "She returned all the plants on arrival.",
+          "She sent a photo and the order number the next day.",
+          "She requested a refund before contacting the driver.",
+          "She delivered the fern to the shop within two hours."
+        ],
+        "answer": 1,
+        "explanation": "June báo ngày 12 cho đơn nhận ngày 11, đúng hạn hai ngày làm việc và có cả ảnh lẫn số đơn.",
+        "tag": "Đối chiếu văn bản"
+      }
+    ]
+  },
+  {
+    "id": "p7-13",
+    "part": 7,
+    "title": "Chọn tàu công tác",
+    "stimulus": "DOCUMENT 1 — Travel request\nFrom: Diego Kim\nPlease book my rail journey from Fairhaven to Glenport on 8 October. My client meeting starts at 11 A.M. It takes twenty minutes to walk from Glenport Station to the office, and I'd like at least ten minutes there to set up. A colleague may offer me a ride home, so book the outward journey only.\n\nDOCUMENT 2 — Timetable, 8 October\nService | Leaves Fairhaven | Arrives Glenport | Fare\nBrook | 8:00 A.M. | 9:45 A.M. | $41\nOrchard | 8:35 A.M. | 10:20 A.M. | $32\nHill | 9:00 A.M. | 10:40 A.M. | $28\nVale | 9:20 A.M. | 10:55 A.M. | $25\nFares are one-way. The desk books the cheapest service meeting the traveler's requirements.\n\nDOCUMENT 3 — Travel desk update, 7 October\nMr. Kim, you are booked on the lowest-priced service that met your original request. Your train will arrive five minutes later than shown in yesterday's timetable. Its departure from Fairhaven is unchanged. Your e-ticket remains valid. Other morning services are unaffected.",
+    "questions": [
+      {
+        "prompt": "Why is Mr. Kim visiting Glenport?",
+        "choices": [
+          "To collect a colleague.",
+          "To install railway equipment.",
+          "To meet a client.",
+          "To compare prices for a future trip."
+        ],
+        "answer": 2,
+        "explanation": "Yêu cầu đặt vé nêu cuộc họp khách hàng lúc 11 giờ.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "Why does Mr. Kim request a one-way ticket?",
+        "choices": [
+          "The last train leaves before his meeting ends.",
+          "A colleague may drive him home.",
+          "He has already bought the return ticket.",
+          "The client will reserve a return train."
+        ],
+        "answer": 1,
+        "explanation": "Mr. Kim giải thích đồng nghiệp có thể cho đi nhờ xe về.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "Which service did the desk book?",
+        "choices": [
+          "Brook.",
+          "Hill.",
+          "Orchard.",
+          "Vale."
+        ],
+        "answer": 2,
+        "explanation": "Anh phải đến ga trước hoặc đúng 10:30 để còn 20 phút đi bộ và 10 phút chuẩn bị. Orchard 32 đô rẻ hơn Brook 41 đô.",
+        "tag": "Đối chiếu số liệu"
+      },
+      {
+        "prompt": "With the update, when should he reach the office if he walks straight there?",
+        "choices": [
+          "10:25 A.M.",
+          "10:40 A.M.",
+          "10:50 A.M.",
+          "10:45 A.M."
+        ],
+        "answer": 3,
+        "explanation": "Orchard dự kiến đến 10:20, chậm 5 phút thành 10:25; cộng 20 phút đi bộ là 10:45.",
+        "tag": "Đối chiếu ba văn bản"
+      },
+      {
+        "prompt": "What remains unchanged for Mr. Kim's train?",
+        "choices": [
+          "Its departure time from Fairhaven.",
+          "Its arrival time at Glenport.",
+          "The time between arrival and the meeting.",
+          "The length of the journey from station to station."
+        ],
+        "answer": 0,
+        "explanation": "Thông báo khẳng định giờ khởi hành không đổi. Giờ đến muộn khiến thời lượng hành trình và thời gian chuẩn bị thay đổi.",
+        "tag": "Nhận diện diễn đạt lại"
+      }
+    ]
+  },
+  {
+    "id": "p7-14",
+    "part": 7,
+    "title": "Đổi phòng thu âm",
+    "stimulus": "DOCUMENT 1 — Willow Media Lab policy\nRoom A has a soundproof booth and seats four. Room B has a large screen and seats twelve, but hallway noise can be heard inside. Each room costs $18 per hour for members and $30 per hour for other users. The lab opens at nine. Staff can set up a microphone at no extra charge if requested by noon on the previous day.\n\nDOCUMENT 2 — Reservation\nNorthwind History Club (member)\n7 March, 10 A.M.–noon\nRoom B, large screen\nPurpose: Six volunteers will view a rough cut of our local history film.\n\nDOCUMENT 3 — Message received 6 March, 9:20 A.M.\nThree volunteers can no longer come tomorrow. The remaining members have already watched the film online, so we'd like to record a voice-over during our original two hours instead. Could we move to the quieter room and have a microphone ready? We won't need the screen. Please let me know today whether this is possible. — Rosa, Northwind History Club",
+    "questions": [
+      {
+        "prompt": "What was the original purpose of the reservation?",
+        "choices": [
+          "To interview twelve volunteers.",
+          "To teach visitors to set up microphones.",
+          "To show a finished film to paying customers.",
+          "To watch a film still in production."
+        ],
+        "answer": 3,
+        "explanation": "Phiếu đặt chỗ cho biết sáu tình nguyện viên định xem bản dựng thô của phim.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "What feature makes Room A suitable for the new activity?",
+        "choices": [
+          "A soundproof booth.",
+          "A larger screen.",
+          "A separate hallway door.",
+          "Seating for twelve people."
+        ],
+        "answer": 0,
+        "explanation": "Nhóm muốn thu lời dẫn nên cần buồng cách âm của phòng A. Phòng B có tiếng ồn hành lang.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "How many people are now expected?",
+        "choices": [
+          "Four.",
+          "Three.",
+          "Six.",
+          "Nine."
+        ],
+        "answer": 1,
+        "explanation": "Sáu người đăng ký ban đầu, ba người rút, còn lại ba.",
+        "tag": "Đối chiếu số liệu"
+      },
+      {
+        "prompt": "What is true of the microphone request?",
+        "choices": [
+          "It requires an extra hour of room rental.",
+          "It appeared in the original reservation.",
+          "It meets the deadline for free setup.",
+          "It arrived before the lab opened on 6 March."
+        ],
+        "answer": 2,
+        "explanation": "Yêu cầu đến 9:20 ngày 6, trước hạn trưa ngày liền trước lịch ngày 7.",
+        "tag": "Áp dụng quy định"
+      },
+      {
+        "prompt": "What should the revised booking cost if approved?",
+        "choices": [
+          "$18.",
+          "$36.",
+          "$60.",
+          "$72."
+        ],
+        "answer": 1,
+        "explanation": "Thành viên trả 18 đô mỗi giờ ở cả hai phòng. Hai giờ là 36 đô; micro được chuẩn bị miễn phí do đặt đúng hạn.",
+        "tag": "Đối chiếu ba văn bản"
+      }
+    ]
+  },
+  {
+    "id": "p7-15",
+    "part": 7,
+    "title": "Giao áo đồng phục hai đợt",
+    "stimulus": "DOCUMENT 1 — Order confirmation, 2 June\nClient: Cedar Lane Market\n24 forest-green aprons with the market's name embroidered in white.\nDelivery requested: 14 June; delivery address: 16 Bay Street, office entrance.\nPrice: $15 per apron, including embroidery.\nPlease check the attached lettering proof. Production starts only after written approval.\n\nDOCUMENT 2 — Customer e-mail, 3 June\nThe lettering looks right. Please go ahead. A larger group will be on duty for our reopening, so could we add six aprons? We need at least 24 for staff training on the morning of 15 June. The extra six can arrive later if necessary. — Tessa Long\n\nDOCUMENT 3 — Supplier reply, 4 June\nThank you for approving the lettering. The revised quantity is confirmed at the original unit price. The first 24 will arrive on 14 June. The rest will be ready on 17 June. For the smaller batch, choose free collection at our workshop on the 17th or courier delivery on the 18th for an extra $9. We'll use the original delivery address unless you tell us otherwise.",
+    "questions": [
+      {
+        "prompt": "What was required before production could start?",
+        "choices": [
+          "Collection of a sample apron.",
+          "Advance payment of a courier fee.",
+          "Written approval of the lettering.",
+          "A change to the embroidery color."
+        ],
+        "answer": 2,
+        "explanation": "Đơn yêu cầu khách duyệt mẫu chữ bằng văn bản trước khi sản xuất.",
+        "tag": "Tìm chi tiết"
+      },
+      {
+        "prompt": "Why does Ms. Long need more aprons?",
+        "choices": [
+          "The first samples were the wrong color.",
+          "The first order omitted white thread.",
+          "The supplier offered an early-order discount.",
+          "More people will work at the reopening."
+        ],
+        "answer": 3,
+        "explanation": "Email cho biết số nhân viên trực khi mở cửa trở lại tăng.",
+        "tag": "Tìm nguyên nhân"
+      },
+      {
+        "prompt": "Which requirement can the first delivery meet?",
+        "choices": [
+          "Having enough aprons for training.",
+          "Receiving the entire revised quantity before 15 June.",
+          "Sending six aprons to a second office.",
+          "Collecting the entire order on 14 June."
+        ],
+        "answer": 0,
+        "explanation": "Đợt đầu giao 24 áo ngày 14, đủ số tối thiểu cho buổi đào tạo sáng ngày 15.",
+        "tag": "Đối chiếu văn bản"
+      },
+      {
+        "prompt": "What will the total cost be if the market collects the second batch?",
+        "choices": [
+          "$360.",
+          "$369.",
+          "$459.",
+          "$450."
+        ],
+        "answer": 3,
+        "explanation": "Có 24 + 6 = 30 áo với giá 15 đô mỗi chiếc. Nhận tại xưởng miễn phí, nên tổng là 450 đô.",
+        "tag": "Đối chiếu ba văn bản"
+      },
+      {
+        "prompt": "Where will the extra aprons go if courier delivery is chosen and no instructions change?",
+        "choices": [
+          "The office entrance at 16 Bay Street.",
+          "The supplier's workshop on Bay Street.",
+          "The temporary training room.",
+          "The public entrance on 17 June."
+        ],
+        "answer": 0,
+        "explanation": "Thư phản hồi nói sẽ dùng địa chỉ cũ; xác nhận đơn ghi lối vào văn phòng tại 16 Bay Street.",
+        "tag": "Đối chiếu văn bản"
+      }
+    ]
+  }
+]

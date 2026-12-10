@@ -1,0 +1,1602 @@
+[
+  {
+    "word": "deadline",
+    "vi": "hạn chót",
+    "topic": "Văn phòng",
+    "example": "The deadline for submitting the monthly report is Friday at noon.",
+    "translation": "Hạn chót nộp báo cáo tháng là trưa thứ Sáu.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "stationery",
+    "vi": "văn phòng phẩm",
+    "topic": "Văn phòng",
+    "example": "Please order more stationery before we run out of envelopes.",
+    "translation": "Vui lòng đặt thêm văn phòng phẩm trước khi chúng ta hết phong bì.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "photocopier",
+    "vi": "máy photocopy",
+    "topic": "Văn phòng",
+    "example": "The photocopier near reception prints on both sides.",
+    "translation": "Máy photocopy gần quầy lễ tân có thể in hai mặt.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "drawer",
+    "vi": "ngăn kéo",
+    "topic": "Văn phòng",
+    "example": "I keep the spare keys in the top drawer.",
+    "translation": "Tôi để chìa khóa dự phòng trong ngăn kéo trên cùng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "extension",
+    "vi": "số máy lẻ",
+    "topic": "Văn phòng",
+    "example": "Dial extension 204 to reach the accounts department.",
+    "translation": "Hãy quay số máy lẻ 204 để liên hệ phòng kế toán.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "memo",
+    "vi": "thông báo nội bộ",
+    "topic": "Văn phòng",
+    "example": "The manager sent a memo about the new lunch hours.",
+    "translation": "Quản lý gửi thông báo nội bộ về khung giờ nghỉ trưa mới.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "correspondence",
+    "vi": "thư từ trao đổi",
+    "topic": "Văn phòng",
+    "example": "Please file all correspondence with the supplier in this folder.",
+    "translation": "Vui lòng lưu toàn bộ thư từ trao đổi với nhà cung cấp vào thư mục này.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "attachment",
+    "vi": "tệp đính kèm",
+    "topic": "Văn phòng",
+    "example": "The attachment contains a map of our new offices.",
+    "translation": "Tệp đính kèm có bản đồ các văn phòng mới của chúng tôi.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "forward",
+    "vi": "chuyển tiếp",
+    "topic": "Văn phòng",
+    "example": "Could you forward the client's email to the design team?",
+    "translation": "Bạn có thể chuyển tiếp email của khách hàng cho nhóm thiết kế không?",
+    "pos": "Động từ"
+  },
+  {
+    "word": "proofread",
+    "vi": "đọc soát lỗi",
+    "topic": "Văn phòng",
+    "example": "Please proofread the letter before you send it.",
+    "translation": "Hãy đọc soát lỗi trong thư trước khi gửi.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "confidential",
+    "vi": "bảo mật, cần giữ kín",
+    "topic": "Văn phòng",
+    "example": "Store confidential documents in the locked cabinet.",
+    "translation": "Hãy cất tài liệu mật trong tủ có khóa.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "archive",
+    "vi": "lưu trữ",
+    "topic": "Văn phòng",
+    "example": "We archive last year's files every January.",
+    "translation": "Cứ tháng Một, chúng tôi lại lưu trữ hồ sơ của năm trước.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "directory",
+    "vi": "danh bạ",
+    "topic": "Văn phòng",
+    "example": "Look up her phone number in the staff directory.",
+    "translation": "Hãy tra số điện thoại của cô ấy trong danh bạ nhân viên.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "cubicle",
+    "vi": "ô làm việc có vách ngăn",
+    "topic": "Văn phòng",
+    "example": "The new designer's cubicle is next to the printer.",
+    "translation": "Ô làm việc của nhà thiết kế mới nằm cạnh máy in.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "receptionist",
+    "vi": "nhân viên lễ tân",
+    "topic": "Văn phòng",
+    "example": "The receptionist asked the visitor to sign in.",
+    "translation": "Nhân viên lễ tân đề nghị vị khách ký tên khi đến.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "inquiry",
+    "vi": "câu hỏi, yêu cầu cung cấp thông tin",
+    "topic": "Văn phòng",
+    "example": "I received an inquiry about the opening hours of our branch.",
+    "translation": "Tôi nhận được câu hỏi về giờ mở cửa của chi nhánh.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "in advance",
+    "vi": "trước",
+    "topic": "Văn phòng",
+    "example": "Please reserve the conference room two days in advance.",
+    "translation": "Hãy đặt phòng họp trước hai ngày.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "out of order",
+    "vi": "bị hỏng",
+    "topic": "Văn phòng",
+    "example": "The scanner is out of order, so please use the one upstairs.",
+    "translation": "Máy quét bị hỏng nên vui lòng dùng máy ở tầng trên.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "department",
+    "vi": "phòng ban",
+    "topic": "Văn phòng",
+    "example": "Each department must update its contact details this week.",
+    "translation": "Mỗi phòng ban phải cập nhật thông tin liên hệ trong tuần này.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "colleague",
+    "vi": "đồng nghiệp",
+    "topic": "Văn phòng",
+    "example": "My colleague will cover the front desk during my break.",
+    "translation": "Đồng nghiệp của tôi sẽ trực quầy lễ tân trong lúc tôi nghỉ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "headquarters",
+    "vi": "trụ sở chính",
+    "topic": "Văn phòng",
+    "example": "Our headquarters will move to a larger building in June.",
+    "translation": "Trụ sở chính của chúng tôi sẽ chuyển sang một tòa nhà lớn hơn vào tháng Sáu.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "notify",
+    "vi": "thông báo cho",
+    "topic": "Văn phòng",
+    "example": "Please notify the office manager if a visitor arrives early.",
+    "translation": "Vui lòng báo cho quản lý văn phòng nếu khách đến sớm.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "distribute",
+    "vi": "phân phát",
+    "topic": "Văn phòng",
+    "example": "We distribute visitor badges at the front desk.",
+    "translation": "Chúng tôi phát thẻ khách tại quầy lễ tân.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "legible",
+    "vi": "dễ đọc, rõ chữ",
+    "topic": "Văn phòng",
+    "example": "Please make sure your signature and address are legible.",
+    "translation": "Vui lòng bảo đảm chữ ký và địa chỉ của bạn dễ đọc.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "on behalf of",
+    "vi": "thay mặt cho",
+    "topic": "Văn phòng",
+    "example": "I signed the welcome letter on behalf of our director.",
+    "translation": "Tôi đã ký thư chào mừng thay mặt giám đốc.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "agenda",
+    "vi": "chương trình họp",
+    "topic": "Cuộc họp",
+    "example": "The first item on today's agenda is the summer schedule.",
+    "translation": "Nội dung đầu tiên trong chương trình họp hôm nay là lịch làm việc mùa hè.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "minutes",
+    "vi": "biên bản cuộc họp",
+    "topic": "Cuộc họp",
+    "example": "I will send the minutes to everyone who attended.",
+    "translation": "Tôi sẽ gửi biên bản cuộc họp cho tất cả người tham dự.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "attendee",
+    "vi": "người tham dự",
+    "topic": "Cuộc họp",
+    "example": "Each attendee received a copy of the annual report.",
+    "translation": "Mỗi người tham dự nhận được một bản báo cáo thường niên.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "chairperson",
+    "vi": "chủ tọa",
+    "topic": "Cuộc họp",
+    "example": "The chairperson invited questions after the presentation.",
+    "translation": "Chủ tọa mời mọi người đặt câu hỏi sau bài thuyết trình.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "convene",
+    "vi": "triệu tập, tổ chức họp",
+    "topic": "Cuộc họp",
+    "example": "The director will convene a meeting to discuss the new branch.",
+    "translation": "Giám đốc sẽ triệu tập một cuộc họp để thảo luận về chi nhánh mới.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "adjourn",
+    "vi": "kết thúc hoặc tạm ngừng phiên họp",
+    "topic": "Cuộc họp",
+    "example": "We agreed to adjourn the meeting until Monday morning.",
+    "translation": "Chúng tôi thống nhất tạm ngừng cuộc họp đến sáng thứ Hai.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "postpone",
+    "vi": "hoãn lại",
+    "topic": "Cuộc họp",
+    "example": "We must postpone the workshop because the speaker is ill.",
+    "translation": "Chúng ta phải hoãn buổi hội thảo vì diễn giả bị ốm.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "reschedule",
+    "vi": "đổi lịch",
+    "topic": "Cuộc họp",
+    "example": "Could we reschedule the call for Thursday afternoon?",
+    "translation": "Chúng ta có thể đổi lịch cuộc gọi sang chiều thứ Năm không?",
+    "pos": "Động từ"
+  },
+  {
+    "word": "venue",
+    "vi": "địa điểm tổ chức",
+    "topic": "Cuộc họp",
+    "example": "The venue has enough seats for all fifty guests.",
+    "translation": "Địa điểm tổ chức có đủ chỗ ngồi cho cả năm mươi khách mời.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "presentation",
+    "vi": "bài thuyết trình",
+    "topic": "Cuộc họp",
+    "example": "Her presentation explained why customers prefer the new design.",
+    "translation": "Bài thuyết trình của cô ấy giải thích vì sao khách hàng thích thiết kế mới hơn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "handout",
+    "vi": "tài liệu phát tay",
+    "topic": "Cuộc họp",
+    "example": "The handout includes a summary of the speaker's main points.",
+    "translation": "Tài liệu phát tay có phần tóm tắt các ý chính của diễn giả.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "projector",
+    "vi": "máy chiếu",
+    "topic": "Cuộc họp",
+    "example": "Please test the projector before the guests arrive.",
+    "translation": "Hãy kiểm tra máy chiếu trước khi khách đến.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "discussion",
+    "vi": "cuộc thảo luận",
+    "topic": "Cuộc họp",
+    "example": "Our discussion focused on reducing waiting times.",
+    "translation": "Cuộc thảo luận của chúng tôi tập trung vào việc rút ngắn thời gian chờ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "consensus",
+    "vi": "sự đồng thuận",
+    "topic": "Cuộc họp",
+    "example": "The committee reached a consensus on the opening date.",
+    "translation": "Ủy ban đã đạt được sự đồng thuận về ngày khai trương.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "proposal",
+    "vi": "đề xuất",
+    "topic": "Cuộc họp",
+    "example": "The team reviewed a proposal to extend the support hours.",
+    "translation": "Nhóm đã xem xét đề xuất kéo dài giờ hỗ trợ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "raise a concern",
+    "vi": "nêu mối lo ngại",
+    "topic": "Cuộc họp",
+    "example": "I'd like to raise a concern about the delivery schedule.",
+    "translation": "Tôi muốn nêu một mối lo ngại về lịch giao hàng.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "clarify",
+    "vi": "làm rõ",
+    "topic": "Cuộc họp",
+    "example": "Could you clarify which costs are included in the estimate?",
+    "translation": "Bạn có thể làm rõ những chi phí nào đã được tính trong dự toán không?",
+    "pos": "Động từ"
+  },
+  {
+    "word": "summarize",
+    "vi": "tóm tắt",
+    "topic": "Cuộc họp",
+    "example": "Let me summarize our decisions before we leave.",
+    "translation": "Để tôi tóm tắt các quyết định của chúng ta trước khi ra về.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "unanimous",
+    "vi": "nhất trí tuyệt đối",
+    "topic": "Cuộc họp",
+    "example": "The board made a unanimous decision to reopen the branch.",
+    "translation": "Hội đồng đã nhất trí tuyệt đối về việc mở lại chi nhánh.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "take the floor",
+    "vi": "bắt đầu phát biểu",
+    "topic": "Cuộc họp",
+    "example": "The finance director will take the floor after the break.",
+    "translation": "Giám đốc tài chính sẽ phát biểu sau giờ nghỉ.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "in attendance",
+    "vi": "có mặt, tham dự",
+    "topic": "Cuộc họp",
+    "example": "Both branch managers were in attendance at the meeting.",
+    "translation": "Cả hai quản lý chi nhánh đều có mặt tại cuộc họp.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "follow up",
+    "vi": "tiếp tục trao đổi, theo sát",
+    "topic": "Cuộc họp",
+    "example": "I'll follow up with the venue manager about the seating plan.",
+    "translation": "Tôi sẽ trao đổi thêm với quản lý địa điểm về sơ đồ chỗ ngồi.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "availability",
+    "vi": "thời gian rảnh, khả năng tham dự",
+    "topic": "Cuộc họp",
+    "example": "Please send me your availability for a call next week.",
+    "translation": "Vui lòng cho tôi biết thời gian bạn rảnh để gọi điện vào tuần tới.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "briefing",
+    "vi": "buổi phổ biến thông tin",
+    "topic": "Cuộc họp",
+    "example": "The safety briefing starts ten minutes before the tour.",
+    "translation": "Buổi phổ biến thông tin an toàn bắt đầu mười phút trước chuyến tham quan.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "tentative",
+    "vi": "tạm thời, chưa chính thức",
+    "topic": "Cuộc họp",
+    "example": "We set a tentative date while waiting for the speaker's reply.",
+    "translation": "Chúng tôi đã ấn định ngày dự kiến trong khi chờ diễn giả trả lời.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "personnel",
+    "vi": "nhân sự, nhân viên",
+    "topic": "Nhân sự",
+    "example": "Only authorized personnel may enter the records room.",
+    "translation": "Chỉ nhân viên được cấp phép mới được vào phòng hồ sơ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "payroll",
+    "vi": "bảng lương",
+    "topic": "Nhân sự",
+    "example": "Please update your bank details before payroll is processed.",
+    "translation": "Vui lòng cập nhật thông tin ngân hàng trước khi bảng lương được xử lý.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "benefits",
+    "vi": "chế độ phúc lợi",
+    "topic": "Nhân sự",
+    "example": "The benefits include dental care and paid vacation.",
+    "translation": "Các chế độ phúc lợi bao gồm chăm sóc răng miệng và nghỉ phép có lương.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "allowance",
+    "vi": "khoản phụ cấp",
+    "topic": "Nhân sự",
+    "example": "Employees who travel frequently receive a meal allowance.",
+    "translation": "Nhân viên thường xuyên đi công tác được nhận phụ cấp ăn uống.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "overtime",
+    "vi": "thời gian làm thêm giờ",
+    "topic": "Nhân sự",
+    "example": "You need your supervisor's approval to work overtime.",
+    "translation": "Bạn cần cấp trên phê duyệt để làm thêm giờ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "annual leave",
+    "vi": "phép năm",
+    "topic": "Nhân sự",
+    "example": "I plan to take annual leave during the first week of July.",
+    "translation": "Tôi dự định nghỉ phép năm vào tuần đầu của tháng Bảy.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "sick leave",
+    "vi": "nghỉ ốm",
+    "topic": "Nhân sự",
+    "example": "Linh is on sick leave, so I will handle her appointments.",
+    "translation": "Linh đang nghỉ ốm nên tôi sẽ phụ trách các lịch hẹn của cô ấy.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "promotion",
+    "vi": "sự thăng chức",
+    "topic": "Nhân sự",
+    "example": "His promotion to team leader takes effect next month.",
+    "translation": "Quyết định thăng chức anh ấy lên trưởng nhóm có hiệu lực vào tháng tới.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "transfer",
+    "vi": "thuyên chuyển",
+    "topic": "Nhân sự",
+    "example": "The company will transfer two engineers to its new branch.",
+    "translation": "Công ty sẽ thuyên chuyển hai kỹ sư đến chi nhánh mới.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "retirement",
+    "vi": "sự nghỉ hưu",
+    "topic": "Nhân sự",
+    "example": "We are planning a lunch to celebrate our manager's retirement.",
+    "translation": "Chúng tôi đang lên kế hoạch tổ chức bữa trưa mừng quản lý nghỉ hưu.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "resign",
+    "vi": "xin thôi việc",
+    "topic": "Nhân sự",
+    "example": "She decided to resign after accepting a position closer to home.",
+    "translation": "Cô ấy quyết định xin thôi việc sau khi nhận một vị trí gần nhà hơn.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "supervisor",
+    "vi": "người giám sát, cấp trên trực tiếp",
+    "topic": "Nhân sự",
+    "example": "Your supervisor can approve changes to your shift.",
+    "translation": "Cấp trên trực tiếp có thể duyệt thay đổi ca làm của bạn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "shift",
+    "vi": "ca làm việc",
+    "topic": "Nhân sự",
+    "example": "My evening shift begins at four and ends at midnight.",
+    "translation": "Ca tối của tôi bắt đầu lúc bốn giờ chiều và kết thúc lúc nửa đêm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "probationary period",
+    "vi": "thời gian thử việc",
+    "topic": "Nhân sự",
+    "example": "Your supervisor will review your progress after the probationary period.",
+    "translation": "Cấp trên trực tiếp sẽ đánh giá tiến bộ của bạn sau thời gian thử việc.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "performance review",
+    "vi": "buổi đánh giá kết quả làm việc",
+    "topic": "Nhân sự",
+    "example": "We discussed my goals for next year during my performance review.",
+    "translation": "Chúng tôi thảo luận về mục tiêu năm sau trong buổi đánh giá kết quả làm việc của tôi.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "salary",
+    "vi": "lương cố định",
+    "topic": "Nhân sự",
+    "example": "The company reviews each employee's salary once a year.",
+    "translation": "Công ty xem xét mức lương của từng nhân viên mỗi năm một lần.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "hourly wage",
+    "vi": "tiền công theo giờ",
+    "topic": "Nhân sự",
+    "example": "The store increased the hourly wage for weekend staff.",
+    "translation": "Cửa hàng đã tăng tiền công theo giờ cho nhân viên cuối tuần.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "bonus",
+    "vi": "tiền thưởng",
+    "topic": "Nhân sự",
+    "example": "The team received a bonus for finishing the work early.",
+    "translation": "Nhóm được nhận tiền thưởng vì hoàn thành công việc sớm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "flexible hours",
+    "vi": "giờ làm việc linh hoạt",
+    "topic": "Nhân sự",
+    "example": "Flexible hours allow employees to start between seven and nine.",
+    "translation": "Giờ làm việc linh hoạt cho phép nhân viên bắt đầu làm từ bảy đến chín giờ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "eligible",
+    "vi": "đủ điều kiện",
+    "topic": "Nhân sự",
+    "example": "Part-time staff are eligible for the transport allowance.",
+    "translation": "Nhân viên bán thời gian đủ điều kiện nhận phụ cấp đi lại.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "reimburse",
+    "vi": "hoàn trả chi phí",
+    "topic": "Nhân sự",
+    "example": "The company will reimburse employees for approved travel expenses.",
+    "translation": "Công ty sẽ hoàn trả cho nhân viên các chi phí đi lại đã được phê duyệt.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "vacancy",
+    "vi": "vị trí còn trống",
+    "topic": "Nhân sự",
+    "example": "Her transfer created a vacancy in the evening shift.",
+    "translation": "Việc cô ấy chuyển công tác đã để lại một vị trí trống trong ca tối.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "employee handbook",
+    "vi": "sổ tay nhân viên",
+    "topic": "Nhân sự",
+    "example": "The employee handbook explains how to request time off.",
+    "translation": "Sổ tay nhân viên giải thích cách xin nghỉ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "mandatory",
+    "vi": "bắt buộc",
+    "topic": "Nhân sự",
+    "example": "Wearing an identification badge is mandatory in this building.",
+    "translation": "Trong tòa nhà này, việc đeo thẻ nhận dạng là bắt buộc.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "workload",
+    "vi": "khối lượng công việc",
+    "topic": "Nhân sự",
+    "example": "We hired an assistant to reduce the team's workload.",
+    "translation": "Chúng tôi thuê một trợ lý để giảm khối lượng công việc của nhóm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "applicant",
+    "vi": "người nộp đơn ứng tuyển",
+    "topic": "Tuyển dụng",
+    "example": "Each applicant must submit a writing sample.",
+    "translation": "Mỗi người ứng tuyển phải nộp một bài viết mẫu.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "candidate",
+    "vi": "ứng viên",
+    "topic": "Tuyển dụng",
+    "example": "The panel invited the strongest candidate back for a second interview.",
+    "translation": "Hội đồng mời ứng viên nổi bật nhất trở lại phỏng vấn vòng hai.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "résumé",
+    "vi": "bản tóm tắt kinh nghiệm làm việc",
+    "topic": "Tuyển dụng",
+    "example": "Her résumé highlights three years of customer service experience.",
+    "translation": "Bản tóm tắt kinh nghiệm làm việc của cô ấy nêu bật ba năm làm dịch vụ khách hàng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "cover letter",
+    "vi": "thư ứng tuyển",
+    "topic": "Tuyển dụng",
+    "example": "In your cover letter, explain why this position interests you.",
+    "translation": "Trong thư ứng tuyển, hãy giải thích vì sao bạn quan tâm đến vị trí này.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "job description",
+    "vi": "bản mô tả công việc",
+    "topic": "Tuyển dụng",
+    "example": "The job description lists the software you will use daily.",
+    "translation": "Bản mô tả công việc liệt kê các phần mềm bạn sẽ dùng hằng ngày.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "qualification",
+    "vi": "trình độ, bằng cấp cần có",
+    "topic": "Tuyển dụng",
+    "example": "A degree in accounting is a required qualification for the role.",
+    "translation": "Bằng kế toán là điều kiện về trình độ bắt buộc đối với vị trí này.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "reference",
+    "vi": "người cung cấp thông tin tham chiếu",
+    "topic": "Tuyển dụng",
+    "example": "She listed her former manager as a reference.",
+    "translation": "Cô ấy ghi tên quản lý cũ làm người cung cấp thông tin tham chiếu.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "recruiter",
+    "vi": "chuyên viên tuyển dụng",
+    "topic": "Tuyển dụng",
+    "example": "The recruiter called to confirm my interview time.",
+    "translation": "Chuyên viên tuyển dụng đã gọi để xác nhận giờ phỏng vấn của tôi.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "shortlist",
+    "vi": "đưa vào danh sách rút gọn",
+    "topic": "Tuyển dụng",
+    "example": "We will shortlist five applicants for the final interview.",
+    "translation": "Chúng tôi sẽ đưa năm ứng viên vào danh sách rút gọn cho vòng phỏng vấn cuối.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "interview panel",
+    "vi": "hội đồng phỏng vấn",
+    "topic": "Tuyển dụng",
+    "example": "The interview panel included a designer and two team leaders.",
+    "translation": "Hội đồng phỏng vấn gồm một nhà thiết kế và hai trưởng nhóm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "job offer",
+    "vi": "lời mời làm việc",
+    "topic": "Tuyển dụng",
+    "example": "I asked for two days to consider the job offer.",
+    "translation": "Tôi xin hai ngày để cân nhắc lời mời làm việc.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "position",
+    "vi": "vị trí công việc",
+    "topic": "Tuyển dụng",
+    "example": "The position requires occasional travel to our plants.",
+    "translation": "Vị trí này thỉnh thoảng yêu cầu đi công tác đến các nhà máy của chúng tôi.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "entry-level",
+    "vi": "ở cấp độ mới vào nghề",
+    "topic": "Tuyển dụng",
+    "example": "This entry-level role includes six weeks of training.",
+    "translation": "Vị trí dành cho người mới vào nghề này có sáu tuần đào tạo.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "permanent",
+    "vi": "dài hạn, lâu dài",
+    "topic": "Tuyển dụng",
+    "example": "The department is hiring a permanent assistant for its director.",
+    "translation": "Phòng ban đang tuyển một trợ lý dài hạn cho giám đốc.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "temporary",
+    "vi": "tạm thời",
+    "topic": "Tuyển dụng",
+    "example": "We need a temporary receptionist during the summer holidays.",
+    "translation": "Chúng tôi cần một lễ tân tạm thời trong kỳ nghỉ hè.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "experienced",
+    "vi": "có kinh nghiệm",
+    "topic": "Tuyển dụng",
+    "example": "We are seeking an experienced technician for the night shift.",
+    "translation": "Chúng tôi đang tìm một kỹ thuật viên có kinh nghiệm cho ca đêm.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "proficient",
+    "vi": "thành thạo",
+    "topic": "Tuyển dụng",
+    "example": "Candidates must be proficient in spreadsheet software.",
+    "translation": "Ứng viên phải thành thạo phần mềm bảng tính.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "relevant",
+    "vi": "có liên quan, phù hợp",
+    "topic": "Tuyển dụng",
+    "example": "Please describe any relevant experience in customer support.",
+    "translation": "Vui lòng mô tả những kinh nghiệm liên quan đến hỗ trợ khách hàng.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "credential",
+    "vi": "văn bằng, chứng chỉ",
+    "topic": "Tuyển dụng",
+    "example": "A teaching certificate is a useful credential for this training role.",
+    "translation": "Chứng chỉ sư phạm là một lợi thế về chuyên môn cho vị trí đào tạo này.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "background check",
+    "vi": "việc kiểm tra lý lịch",
+    "topic": "Tuyển dụng",
+    "example": "The company completes a background check before confirming each offer.",
+    "translation": "Công ty hoàn tất việc kiểm tra lý lịch trước khi xác nhận từng lời mời làm việc.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "career fair",
+    "vi": "ngày hội việc làm",
+    "topic": "Tuyển dụng",
+    "example": "Students can meet local employers at the career fair.",
+    "translation": "Sinh viên có thể gặp các nhà tuyển dụng địa phương tại ngày hội việc làm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "apply for",
+    "vi": "ứng tuyển vào",
+    "topic": "Tuyển dụng",
+    "example": "You can apply for the analyst position through our website.",
+    "translation": "Bạn có thể ứng tuyển vào vị trí chuyên viên phân tích qua trang web của chúng tôi.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "select",
+    "vi": "chọn",
+    "topic": "Tuyển dụng",
+    "example": "The panel will select a candidate by Friday.",
+    "translation": "Hội đồng sẽ chọn một ứng viên chậm nhất vào thứ Sáu.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "assess",
+    "vi": "đánh giá",
+    "topic": "Tuyển dụng",
+    "example": "The interview includes a short task to assess writing skills.",
+    "translation": "Buổi phỏng vấn có một bài tập ngắn để đánh giá kỹ năng viết.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "hire",
+    "vi": "tuyển, thuê làm việc",
+    "topic": "Tuyển dụng",
+    "example": "We plan to hire two bilingual assistants in September.",
+    "translation": "Chúng tôi dự định tuyển hai trợ lý song ngữ vào tháng Chín.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "milestone",
+    "vi": "cột mốc quan trọng",
+    "topic": "Quản lý dự án",
+    "example": "Completing the first prototype was an important milestone.",
+    "translation": "Hoàn thành mẫu thử đầu tiên là một cột mốc quan trọng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "scope",
+    "vi": "phạm vi",
+    "topic": "Quản lý dự án",
+    "example": "Installing new lighting is outside the scope of this project.",
+    "translation": "Việc lắp đèn mới nằm ngoài phạm vi dự án này.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "allocate",
+    "vi": "phân bổ",
+    "topic": "Quản lý dự án",
+    "example": "We will allocate two weeks to testing the new system.",
+    "translation": "Chúng tôi sẽ dành hai tuần để kiểm thử hệ thống mới.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "resource",
+    "vi": "nguồn lực",
+    "topic": "Quản lý dự án",
+    "example": "Staff time is our most limited resource this month.",
+    "translation": "Thời gian của nhân viên là nguồn lực hạn chế nhất của chúng tôi trong tháng này.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "timeline",
+    "vi": "lịch trình thực hiện",
+    "topic": "Quản lý dự án",
+    "example": "The timeline shows when each part of the project should be ready.",
+    "translation": "Lịch trình cho biết khi nào từng phần của dự án cần hoàn tất.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "budget",
+    "vi": "ngân sách",
+    "topic": "Quản lý dự án",
+    "example": "Our budget covers materials but not transport costs.",
+    "translation": "Ngân sách của chúng tôi đủ chi cho vật liệu nhưng không bao gồm phí vận chuyển.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "estimate",
+    "vi": "ước tính",
+    "topic": "Quản lý dự án",
+    "example": "We need to estimate the total cost before ordering materials.",
+    "translation": "Chúng ta cần ước tính tổng chi phí trước khi đặt vật liệu.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "priority",
+    "vi": "việc ưu tiên",
+    "topic": "Quản lý dự án",
+    "example": "Fixing the payment page is our top priority this week.",
+    "translation": "Sửa trang thanh toán là việc ưu tiên hàng đầu của chúng tôi tuần này.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "objective",
+    "vi": "mục tiêu cụ thể",
+    "topic": "Quản lý dự án",
+    "example": "Our main objective is to reduce delivery time by one day.",
+    "translation": "Mục tiêu chính của chúng tôi là rút ngắn thời gian giao hàng một ngày.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "deliverable",
+    "vi": "sản phẩm cần bàn giao",
+    "topic": "Quản lý dự án",
+    "example": "The first deliverable is a working model of the new kiosk.",
+    "translation": "Sản phẩm đầu tiên cần bàn giao là mô hình hoạt động được của ki-ốt mới.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "monitor",
+    "vi": "theo dõi, giám sát",
+    "topic": "Quản lý dự án",
+    "example": "We monitor progress at the end of each week.",
+    "translation": "Chúng tôi theo dõi tiến độ vào cuối mỗi tuần.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "coordinate",
+    "vi": "phối hợp, điều phối",
+    "topic": "Quản lý dự án",
+    "example": "A site manager will coordinate deliveries from three suppliers.",
+    "translation": "Một quản lý tại công trường sẽ điều phối việc giao hàng từ ba nhà cung cấp.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "implement",
+    "vi": "triển khai, thực hiện",
+    "topic": "Quản lý dự án",
+    "example": "We will implement the new filing system in stages.",
+    "translation": "Chúng tôi sẽ triển khai hệ thống lưu hồ sơ mới theo từng giai đoạn.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "feasible",
+    "vi": "khả thi",
+    "topic": "Quản lý dự án",
+    "example": "Is it feasible to move the entire office in one weekend?",
+    "translation": "Việc chuyển cả văn phòng trong một cuối tuần có khả thi không?",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "delay",
+    "vi": "sự chậm trễ",
+    "topic": "Quản lý dự án",
+    "example": "A delay in testing pushed back the launch date.",
+    "translation": "Sự chậm trễ trong khâu kiểm thử khiến ngày ra mắt bị lùi lại.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "on track",
+    "vi": "đúng tiến độ",
+    "topic": "Quản lý dự án",
+    "example": "The renovation is on track to finish before the holidays.",
+    "translation": "Việc cải tạo đang đúng tiến độ để hoàn thành trước kỳ nghỉ.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "ahead of schedule",
+    "vi": "sớm hơn tiến độ",
+    "topic": "Quản lý dự án",
+    "example": "The electricians finished their work two days ahead of schedule.",
+    "translation": "Đội thợ điện đã hoàn thành công việc sớm hơn tiến độ hai ngày.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "behind schedule",
+    "vi": "chậm tiến độ",
+    "topic": "Quản lý dự án",
+    "example": "The team is behind schedule because the parts arrived late.",
+    "translation": "Nhóm đang chậm tiến độ vì linh kiện đến muộn.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "status report",
+    "vi": "báo cáo tình hình thực hiện",
+    "topic": "Quản lý dự án",
+    "example": "Please send a status report before Tuesday's review.",
+    "translation": "Vui lòng gửi báo cáo tình hình thực hiện trước buổi đánh giá thứ Ba.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "stakeholder",
+    "vi": "bên liên quan",
+    "topic": "Quản lý dự án",
+    "example": "Each stakeholder had a chance to comment on the design.",
+    "translation": "Mỗi bên liên quan đều có cơ hội góp ý về thiết kế.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "pilot program",
+    "vi": "chương trình thí điểm",
+    "topic": "Quản lý dự án",
+    "example": "One branch will test the new hours in a pilot program.",
+    "translation": "Một chi nhánh sẽ thử khung giờ mới trong một chương trình thí điểm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "phase",
+    "vi": "giai đoạn",
+    "topic": "Quản lý dự án",
+    "example": "The next phase begins after the team approves the drawings.",
+    "translation": "Giai đoạn tiếp theo bắt đầu sau khi nhóm duyệt bản vẽ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "revise",
+    "vi": "sửa đổi",
+    "topic": "Quản lý dự án",
+    "example": "We must revise the plan to allow more time for inspections.",
+    "translation": "Chúng ta phải sửa đổi kế hoạch để dành thêm thời gian cho việc kiểm tra.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "delegate",
+    "vi": "giao việc, ủy nhiệm",
+    "topic": "Quản lý dự án",
+    "example": "The project leader will delegate routine tasks to the assistants.",
+    "translation": "Trưởng dự án sẽ giao các công việc thường lệ cho trợ lý.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "contingency plan",
+    "vi": "kế hoạch dự phòng",
+    "topic": "Quản lý dự án",
+    "example": "Our contingency plan includes an alternative delivery route.",
+    "translation": "Kế hoạch dự phòng của chúng tôi có một tuyến giao hàng thay thế.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "agreement",
+    "vi": "thỏa thuận",
+    "topic": "Hợp đồng",
+    "example": "Both companies signed an agreement to share warehouse space.",
+    "translation": "Hai công ty đã ký thỏa thuận dùng chung diện tích kho.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "clause",
+    "vi": "điều khoản",
+    "topic": "Hợp đồng",
+    "example": "The final clause explains how either party can end the agreement.",
+    "translation": "Điều khoản cuối giải thích cách mỗi bên có thể chấm dứt thỏa thuận.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "terms and conditions",
+    "vi": "các điều khoản và điều kiện",
+    "topic": "Hợp đồng",
+    "example": "Please read the terms and conditions before signing the order form.",
+    "translation": "Vui lòng đọc các điều khoản và điều kiện trước khi ký đơn đặt hàng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "negotiate",
+    "vi": "thương lượng",
+    "topic": "Hợp đồng",
+    "example": "We hope to negotiate a lower price for bulk orders.",
+    "translation": "Chúng tôi hy vọng thương lượng được giá thấp hơn khi đặt hàng số lượng lớn.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "renew",
+    "vi": "gia hạn",
+    "topic": "Hợp đồng",
+    "example": "The tenant plans to renew the lease for another year.",
+    "translation": "Bên thuê dự định gia hạn hợp đồng thuê thêm một năm.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "expire",
+    "vi": "hết hạn",
+    "topic": "Hợp đồng",
+    "example": "The discount agreement will expire at the end of June.",
+    "translation": "Thỏa thuận chiết khấu sẽ hết hạn vào cuối tháng Sáu.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "terminate",
+    "vi": "chấm dứt",
+    "topic": "Hợp đồng",
+    "example": "Both parties agreed to terminate the service contract in May.",
+    "translation": "Hai bên đã đồng ý chấm dứt hợp đồng dịch vụ vào tháng Năm.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "effective date",
+    "vi": "ngày có hiệu lực",
+    "topic": "Hợp đồng",
+    "example": "The effective date is printed on the first page.",
+    "translation": "Ngày có hiệu lực được in trên trang đầu tiên.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "signature",
+    "vi": "chữ ký",
+    "topic": "Hợp đồng",
+    "example": "The final page requires the director's signature.",
+    "translation": "Trang cuối cần có chữ ký của giám đốc.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "obligation",
+    "vi": "nghĩa vụ",
+    "topic": "Hợp đồng",
+    "example": "Each supplier has an obligation to deliver goods on time.",
+    "translation": "Mỗi nhà cung cấp có nghĩa vụ giao hàng đúng hẹn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "comply with",
+    "vi": "tuân thủ",
+    "topic": "Hợp đồng",
+    "example": "All contractors must comply with the building's safety rules.",
+    "translation": "Mọi nhà thầu đều phải tuân thủ quy định an toàn của tòa nhà.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "binding",
+    "vi": "có tính ràng buộc",
+    "topic": "Hợp đồng",
+    "example": "The contract becomes binding once both parties sign it.",
+    "translation": "Hợp đồng có tính ràng buộc sau khi cả hai bên ký.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "amendment",
+    "vi": "văn bản hoặc nội dung sửa đổi",
+    "topic": "Hợp đồng",
+    "example": "An amendment added a second delivery address to the contract.",
+    "translation": "Một nội dung sửa đổi đã bổ sung địa chỉ giao hàng thứ hai vào hợp đồng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "approval",
+    "vi": "sự phê duyệt",
+    "topic": "Hợp đồng",
+    "example": "We need written approval before changing the payment terms.",
+    "translation": "Chúng ta cần được phê duyệt bằng văn bản trước khi thay đổi điều khoản thanh toán.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "authorized",
+    "vi": "được ủy quyền",
+    "topic": "Hợp đồng",
+    "example": "Only an authorized representative may sign the agreement.",
+    "translation": "Chỉ đại diện được ủy quyền mới có thể ký thỏa thuận.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "party",
+    "vi": "bên tham gia thỏa thuận",
+    "topic": "Hợp đồng",
+    "example": "Either party may request a review after six months.",
+    "translation": "Mỗi bên đều có thể yêu cầu xem xét lại sau sáu tháng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "notice period",
+    "vi": "thời hạn báo trước",
+    "topic": "Hợp đồng",
+    "example": "The agreement specifies a notice period of thirty days.",
+    "translation": "Thỏa thuận quy định thời hạn báo trước là ba mươi ngày.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "dispute",
+    "vi": "tranh chấp",
+    "topic": "Hợp đồng",
+    "example": "The supplier met the client to settle a dispute over late deliveries.",
+    "translation": "Nhà cung cấp gặp khách hàng để giải quyết tranh chấp về việc giao hàng trễ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "liability",
+    "vi": "trách nhiệm pháp lý",
+    "topic": "Hợp đồng",
+    "example": "The policy explains our liability for damage during transport.",
+    "translation": "Chính sách giải thích trách nhiệm pháp lý của chúng tôi đối với thiệt hại trong quá trình vận chuyển.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "deposit",
+    "vi": "tiền đặt cọc",
+    "topic": "Hợp đồng",
+    "example": "A deposit is required to reserve the equipment for your event.",
+    "translation": "Bạn cần đặt cọc để giữ thiết bị cho sự kiện.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "installment",
+    "vi": "khoản thanh toán từng đợt",
+    "topic": "Hợp đồng",
+    "example": "The second installment is due when the equipment arrives.",
+    "translation": "Khoản thanh toán đợt hai đến hạn khi thiết bị được giao đến.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "in writing",
+    "vi": "bằng văn bản",
+    "topic": "Hợp đồng",
+    "example": "The client requested confirmation of the price in writing.",
+    "translation": "Khách hàng yêu cầu xác nhận giá bằng văn bản.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "mutual",
+    "vi": "của cả hai bên, chung",
+    "topic": "Hợp đồng",
+    "example": "Both teams extended the trial period by mutual agreement.",
+    "translation": "Hai nhóm gia hạn thời gian thử nghiệm theo thỏa thuận chung.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "breach",
+    "vi": "sự vi phạm",
+    "topic": "Hợp đồng",
+    "example": "Sharing the files without permission would be a breach of the agreement.",
+    "translation": "Chia sẻ các tệp mà chưa được phép sẽ là hành vi vi phạm thỏa thuận.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "valid",
+    "vi": "còn hiệu lực, hợp lệ",
+    "topic": "Hợp đồng",
+    "example": "This offer is valid for ten business days.",
+    "translation": "Ưu đãi này có hiệu lực trong mười ngày làm việc.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "orientation",
+    "vi": "buổi định hướng",
+    "topic": "Đào tạo",
+    "example": "New employees attend orientation on their first Monday.",
+    "translation": "Nhân viên mới dự buổi định hướng vào thứ Hai đầu tiên đi làm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "workshop",
+    "vi": "buổi học thực hành",
+    "topic": "Đào tạo",
+    "example": "The workshop gives supervisors practice in handling complaints.",
+    "translation": "Buổi học thực hành giúp các giám sát viên tập xử lý khiếu nại.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "seminar",
+    "vi": "buổi hội thảo chuyên đề",
+    "topic": "Đào tạo",
+    "example": "Our accountant led a seminar on preparing travel claims.",
+    "translation": "Kế toán của chúng tôi chủ trì buổi hội thảo chuyên đề về lập đề nghị thanh toán công tác phí.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "instructor",
+    "vi": "người hướng dẫn, giảng viên",
+    "topic": "Đào tạo",
+    "example": "The instructor showed us how to reset the machine safely.",
+    "translation": "Giảng viên chỉ cho chúng tôi cách đặt lại máy một cách an toàn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "trainee",
+    "vi": "học viên, nhân viên tập sự",
+    "topic": "Đào tạo",
+    "example": "Each trainee practiced taking an order over the phone.",
+    "translation": "Mỗi học viên thực hành tiếp nhận đơn hàng qua điện thoại.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "mentor",
+    "vi": "người cố vấn",
+    "topic": "Đào tạo",
+    "example": "My mentor reviewed my first sales report with me.",
+    "translation": "Người cố vấn cùng tôi xem lại báo cáo bán hàng đầu tiên của tôi.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "enroll",
+    "vi": "đăng ký theo học",
+    "topic": "Đào tạo",
+    "example": "You can enroll in the evening course until Friday.",
+    "translation": "Bạn có thể đăng ký khóa học buổi tối đến hết thứ Sáu.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "prerequisite",
+    "vi": "điều kiện tiên quyết",
+    "topic": "Đào tạo",
+    "example": "Basic spreadsheet knowledge is a prerequisite for this course.",
+    "translation": "Kiến thức cơ bản về bảng tính là điều kiện tiên quyết cho khóa học này.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "curriculum",
+    "vi": "chương trình đào tạo",
+    "topic": "Đào tạo",
+    "example": "The new curriculum includes a module on writing customer emails.",
+    "translation": "Chương trình đào tạo mới có một học phần về viết email cho khách hàng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "module",
+    "vi": "học phần",
+    "topic": "Đào tạo",
+    "example": "The first module covers workplace safety and emergency exits.",
+    "translation": "Học phần đầu tiên đề cập đến an toàn nơi làm việc và các lối thoát hiểm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "demonstrate",
+    "vi": "trình diễn, làm mẫu",
+    "topic": "Đào tạo",
+    "example": "The trainer will demonstrate how to use the booking system.",
+    "translation": "Người hướng dẫn sẽ làm mẫu cách dùng hệ thống đặt chỗ.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "hands-on",
+    "vi": "mang tính thực hành",
+    "topic": "Đào tạo",
+    "example": "Students gain hands-on experience at the reception desk.",
+    "translation": "Học viên tích lũy kinh nghiệm thực hành tại quầy lễ tân.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "feedback",
+    "vi": "ý kiến phản hồi",
+    "topic": "Đào tạo",
+    "example": "The trainer gave me specific feedback on my presentation.",
+    "translation": "Người hướng dẫn đã góp ý cụ thể cho bài thuyết trình của tôi.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "evaluation",
+    "vi": "sự đánh giá, bản đánh giá",
+    "topic": "Đào tạo",
+    "example": "Please complete the course evaluation before you leave.",
+    "translation": "Vui lòng hoàn thành bản đánh giá khóa học trước khi ra về.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "certificate",
+    "vi": "giấy chứng nhận",
+    "topic": "Đào tạo",
+    "example": "Participants receive a certificate after completing all three sessions.",
+    "translation": "Người tham gia nhận giấy chứng nhận sau khi hoàn thành cả ba buổi học.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "attendance",
+    "vi": "sự có mặt, việc tham dự",
+    "topic": "Đào tạo",
+    "example": "The instructor records attendance at the start of each class.",
+    "translation": "Giảng viên điểm danh vào đầu mỗi buổi học.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "session",
+    "vi": "buổi học, phiên làm việc",
+    "topic": "Đào tạo",
+    "example": "This afternoon's session focuses on telephone etiquette.",
+    "translation": "Buổi học chiều nay tập trung vào phép lịch sự khi giao tiếp qua điện thoại.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "role-play",
+    "vi": "bài tập đóng vai",
+    "topic": "Đào tạo",
+    "example": "In the role-play, one trainee acted as a dissatisfied customer.",
+    "translation": "Trong bài tập đóng vai, một học viên đóng vai khách hàng chưa hài lòng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "refresh",
+    "vi": "ôn lại, củng cố",
+    "topic": "Đào tạo",
+    "example": "This short course will refresh your knowledge of the booking system.",
+    "translation": "Khóa học ngắn này sẽ giúp bạn ôn lại kiến thức về hệ thống đặt chỗ.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "self-paced",
+    "vi": "theo tốc độ riêng của người học",
+    "topic": "Đào tạo",
+    "example": "The self-paced course lets you repeat any lesson.",
+    "translation": "Khóa học theo tốc độ riêng cho phép bạn học lại bất kỳ bài nào.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "learning materials",
+    "vi": "tài liệu học tập",
+    "topic": "Đào tạo",
+    "example": "You can download the learning materials before the first session.",
+    "translation": "Bạn có thể tải tài liệu học tập trước buổi học đầu tiên.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "participate in",
+    "vi": "tham gia vào",
+    "topic": "Đào tạo",
+    "example": "All new hires will participate in a practice interview.",
+    "translation": "Tất cả nhân viên mới sẽ tham gia một buổi phỏng vấn thử.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "practical",
+    "vi": "thiết thực, mang tính ứng dụng",
+    "topic": "Đào tạo",
+    "example": "The guide offers practical advice for handling busy phone lines.",
+    "translation": "Cẩm nang đưa ra lời khuyên thiết thực để xử lý các đường dây điện thoại bận rộn.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "competence",
+    "vi": "năng lực thực hiện công việc",
+    "topic": "Đào tạo",
+    "example": "The final exercise tests your competence in operating the equipment.",
+    "translation": "Bài tập cuối kiểm tra năng lực vận hành thiết bị của bạn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "enrollment fee",
+    "vi": "phí đăng ký học",
+    "topic": "Đào tạo",
+    "example": "The enrollment fee covers the workbook and two workshops.",
+    "translation": "Phí đăng ký học bao gồm sách bài tập và hai buổi thực hành.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "software",
+    "vi": "phần mềm",
+    "topic": "Công nghệ",
+    "example": "The new software lets customers track orders on their phones.",
+    "translation": "Phần mềm mới cho phép khách hàng theo dõi đơn hàng trên điện thoại.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "hardware",
+    "vi": "phần cứng",
+    "topic": "Công nghệ",
+    "example": "The support team checks the hardware before replacing a computer.",
+    "translation": "Nhóm hỗ trợ kiểm tra phần cứng trước khi thay máy tính.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "database",
+    "vi": "cơ sở dữ liệu",
+    "topic": "Công nghệ",
+    "example": "We update the customer database after each change of address.",
+    "translation": "Chúng tôi cập nhật cơ sở dữ liệu khách hàng sau mỗi lần đổi địa chỉ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "spreadsheet",
+    "vi": "bảng tính",
+    "topic": "Công nghệ",
+    "example": "The spreadsheet compares monthly sales for all three branches.",
+    "translation": "Bảng tính so sánh doanh số hằng tháng của cả ba chi nhánh.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "password",
+    "vi": "mật khẩu",
+    "topic": "Công nghệ",
+    "example": "Choose a different password for your new work account.",
+    "translation": "Hãy chọn một mật khẩu khác cho tài khoản công việc mới.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "account",
+    "vi": "tài khoản",
+    "topic": "Công nghệ",
+    "example": "Your account will be ready before the first training session.",
+    "translation": "Tài khoản của bạn sẽ sẵn sàng trước buổi đào tạo đầu tiên.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "access",
+    "vi": "quyền truy cập",
+    "topic": "Công nghệ",
+    "example": "Only team leaders have access to the payroll folder.",
+    "translation": "Chỉ trưởng nhóm có quyền truy cập thư mục bảng lương.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "log in",
+    "vi": "đăng nhập",
+    "topic": "Công nghệ",
+    "example": "Please log in before opening the staff directory.",
+    "translation": "Vui lòng đăng nhập trước khi mở danh bạ nhân viên.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "upload",
+    "vi": "tải lên",
+    "topic": "Công nghệ",
+    "example": "Please upload the signed form to the staff portal.",
+    "translation": "Vui lòng tải biểu mẫu đã ký lên cổng thông tin nhân viên.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "download",
+    "vi": "tải xuống",
+    "topic": "Công nghệ",
+    "example": "You can download the price list from our website.",
+    "translation": "Bạn có thể tải bảng giá xuống từ trang web của chúng tôi.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "back up",
+    "vi": "sao lưu",
+    "topic": "Công nghệ",
+    "example": "Remember to back up the sales records before replacing the laptop.",
+    "translation": "Nhớ sao lưu hồ sơ bán hàng trước khi thay máy tính xách tay.",
+    "pos": "Cụm từ"
+  },
+  {
+    "word": "install",
+    "vi": "cài đặt",
+    "topic": "Công nghệ",
+    "example": "We will install the new accounting software after business hours.",
+    "translation": "Chúng tôi sẽ cài đặt phần mềm kế toán mới sau giờ làm việc.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "upgrade",
+    "vi": "nâng cấp",
+    "topic": "Công nghệ",
+    "example": "We plan to upgrade the office computers next quarter.",
+    "translation": "Chúng tôi dự định nâng cấp máy tính văn phòng vào quý tới.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "compatible",
+    "vi": "tương thích",
+    "topic": "Công nghệ",
+    "example": "This keyboard is compatible with all our office computers.",
+    "translation": "Bàn phím này tương thích với tất cả máy tính trong văn phòng.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "network",
+    "vi": "mạng máy tính",
+    "topic": "Công nghệ",
+    "example": "The printer must be connected to the office network.",
+    "translation": "Máy in phải được kết nối với mạng văn phòng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "wireless",
+    "vi": "không dây",
+    "topic": "Công nghệ",
+    "example": "Visitors can use the wireless connection in the lobby.",
+    "translation": "Khách có thể dùng kết nối không dây trong sảnh.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "technical support",
+    "vi": "bộ phận hỗ trợ kỹ thuật",
+    "topic": "Công nghệ",
+    "example": "Contact technical support if the screen stays blank.",
+    "translation": "Hãy liên hệ bộ phận hỗ trợ kỹ thuật nếu màn hình vẫn không hiển thị gì.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "troubleshoot",
+    "vi": "tìm nguyên nhân và khắc phục lỗi",
+    "topic": "Công nghệ",
+    "example": "A technician helped us troubleshoot the connection problem.",
+    "translation": "Một kỹ thuật viên đã giúp chúng tôi tìm nguyên nhân và khắc phục lỗi kết nối.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "maintenance",
+    "vi": "việc bảo trì",
+    "topic": "Công nghệ",
+    "example": "The website will close for maintenance at midnight.",
+    "translation": "Trang web sẽ tạm dừng để bảo trì lúc nửa đêm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "outage",
+    "vi": "sự gián đoạn dịch vụ",
+    "topic": "Công nghệ",
+    "example": "A brief network outage delayed the video call.",
+    "translation": "Một sự cố mất mạng ngắn đã khiến cuộc gọi video bị chậm lại.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "device",
+    "vi": "thiết bị",
+    "topic": "Công nghệ",
+    "example": "You can join the meeting from any device with a camera.",
+    "translation": "Bạn có thể tham gia cuộc họp từ bất kỳ thiết bị nào có camera.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "storage",
+    "vi": "dung lượng lưu trữ",
+    "topic": "Công nghệ",
+    "example": "The shared drive has enough storage for the training videos.",
+    "translation": "Ổ đĩa dùng chung có đủ dung lượng lưu trữ cho các video đào tạo.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "configure",
+    "vi": "cấu hình, thiết lập",
+    "topic": "Công nghệ",
+    "example": "The technician will configure the printer for double-sided printing.",
+    "translation": "Kỹ thuật viên sẽ thiết lập máy in để in hai mặt.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "browse",
+    "vi": "duyệt, xem qua",
+    "topic": "Công nghệ",
+    "example": "Customers can browse the catalog without creating an account.",
+    "translation": "Khách hàng có thể duyệt danh mục mà không cần tạo tài khoản.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "user-friendly",
+    "vi": "dễ sử dụng",
+    "topic": "Công nghệ",
+    "example": "The new booking page is more user-friendly on small screens.",
+    "translation": "Trang đặt chỗ mới dễ sử dụng hơn trên màn hình nhỏ.",
+    "pos": "Tính từ"
+  }
+]

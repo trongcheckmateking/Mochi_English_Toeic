@@ -1,0 +1,1602 @@
+[
+  {
+    "word": "boarding pass",
+    "vi": "thẻ lên máy bay",
+    "topic": "Hàng không",
+    "example": "Keep your boarding pass ready at the gate.",
+    "translation": "Hãy chuẩn bị sẵn thẻ lên máy bay tại cửa khởi hành.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "departure gate",
+    "vi": "cửa khởi hành",
+    "topic": "Hàng không",
+    "example": "The departure gate for our flight has changed to B12.",
+    "translation": "Cửa khởi hành của chuyến bay đã đổi sang B12.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "carry-on bag",
+    "vi": "hành lý xách tay",
+    "topic": "Hàng không",
+    "example": "Your carry-on bag must fit under the seat or in the overhead bin.",
+    "translation": "Hành lý xách tay của quý khách phải để vừa dưới ghế hoặc trong ngăn phía trên.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "checked baggage",
+    "vi": "hành lý ký gửi",
+    "topic": "Hàng không",
+    "example": "The basic fare does not include checked baggage.",
+    "translation": "Giá vé cơ bản chưa bao gồm hành lý ký gửi.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "baggage claim",
+    "vi": "khu nhận hành lý",
+    "topic": "Hàng không",
+    "example": "A driver will meet the visitors outside baggage claim.",
+    "translation": "Một tài xế sẽ đón khách bên ngoài khu nhận hành lý.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "connecting flight",
+    "vi": "chuyến bay nối chuyến",
+    "topic": "Hàng không",
+    "example": "We have an hour in Seoul before our connecting flight.",
+    "translation": "Chúng tôi có một giờ ở Seoul trước chuyến bay nối chuyến.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "layover",
+    "vi": "thời gian chờ nối chuyến",
+    "topic": "Hàng không",
+    "example": "I used my three-hour layover to finish the presentation.",
+    "translation": "Tôi tận dụng ba giờ chờ nối chuyến để hoàn thành bài thuyết trình.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "itinerary",
+    "vi": "lịch trình chuyến đi",
+    "topic": "Hàng không",
+    "example": "The travel desk sent a revised itinerary with the new arrival time.",
+    "translation": "Bộ phận phụ trách đi lại đã gửi lịch trình cập nhật có giờ đến mới.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "round trip",
+    "vi": "chuyến đi khứ hồi",
+    "topic": "Hàng không",
+    "example": "The company booked a round trip from Da Nang to Singapore.",
+    "translation": "Công ty đã đặt chuyến đi khứ hồi từ Đà Nẵng đến Singapore.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "one-way ticket",
+    "vi": "vé một chiều",
+    "topic": "Hàng không",
+    "example": "Minh bought a one-way ticket because his return date was uncertain.",
+    "translation": "Minh mua vé một chiều vì chưa xác định được ngày về.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "aisle seat",
+    "vi": "ghế cạnh lối đi",
+    "topic": "Hàng không",
+    "example": "Could I change to an aisle seat near the front?",
+    "translation": "Tôi có thể đổi sang ghế cạnh lối đi gần phía trước được không?",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "window seat",
+    "vi": "ghế cạnh cửa sổ",
+    "topic": "Hàng không",
+    "example": "A window seat is still available in row nine.",
+    "translation": "Hàng ghế số chín vẫn còn một chỗ cạnh cửa sổ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "security checkpoint",
+    "vi": "điểm kiểm tra an ninh",
+    "topic": "Hàng không",
+    "example": "Passengers should allow extra time at the security checkpoint.",
+    "translation": "Hành khách nên dành thêm thời gian cho khâu kiểm tra tại điểm an ninh.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "customs declaration",
+    "vi": "tờ khai hải quan",
+    "topic": "Hàng không",
+    "example": "Please list the samples on your customs declaration.",
+    "translation": "Vui lòng liệt kê các mẫu hàng trên tờ khai hải quan.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "terminal",
+    "vi": "nhà ga sân bay",
+    "topic": "Hàng không",
+    "example": "The airport bus stops at the entrance to each terminal.",
+    "translation": "Xe buýt sân bay dừng ở lối vào của từng nhà ga.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "departure board",
+    "vi": "bảng thông tin chuyến bay đi",
+    "topic": "Hàng không",
+    "example": "Check the departure board for the latest gate information.",
+    "translation": "Hãy xem bảng thông tin chuyến bay đi để biết cửa khởi hành mới nhất.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "overhead bin",
+    "vi": "ngăn hành lý phía trên ghế",
+    "topic": "Hàng không",
+    "example": "Please close the overhead bin after storing your bag.",
+    "translation": "Vui lòng đóng ngăn hành lý phía trên ghế sau khi cất túi.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "board",
+    "vi": "lên máy bay",
+    "topic": "Hàng không",
+    "example": "Passengers in rows twenty to thirty may board now.",
+    "translation": "Hành khách ngồi từ hàng hai mươi đến hàng ba mươi có thể lên máy bay ngay bây giờ.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "take off",
+    "vi": "cất cánh",
+    "topic": "Hàng không",
+    "example": "The plane will take off once the runway is clear.",
+    "translation": "Máy bay sẽ cất cánh khi đường băng đã thông thoáng.",
+    "pos": "Cụm động từ"
+  },
+  {
+    "word": "land",
+    "vi": "hạ cánh",
+    "topic": "Hàng không",
+    "example": "We expect to land twenty minutes ahead of schedule.",
+    "translation": "Chúng tôi dự kiến hạ cánh sớm hai mươi phút so với lịch.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "flight attendant",
+    "vi": "tiếp viên hàng không",
+    "topic": "Hàng không",
+    "example": "Ask a flight attendant where to store your coat.",
+    "translation": "Hãy hỏi tiếp viên hàng không xem bạn có thể cất áo khoác ở đâu.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "baggage allowance",
+    "vi": "hạn mức hành lý",
+    "topic": "Hàng không",
+    "example": "The group fare includes a larger baggage allowance.",
+    "translation": "Giá vé đoàn bao gồm hạn mức hành lý cao hơn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "excess baggage",
+    "vi": "hành lý vượt mức",
+    "topic": "Hàng không",
+    "example": "The airline charges extra for excess baggage.",
+    "translation": "Hãng hàng không thu thêm phí đối với hành lý vượt mức.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "standby list",
+    "vi": "danh sách chờ chỗ",
+    "topic": "Hàng không",
+    "example": "The agent put me on the standby list for an earlier flight.",
+    "translation": "Nhân viên đã đưa tôi vào danh sách chờ chỗ của một chuyến bay sớm hơn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "direct flight",
+    "vi": "chuyến bay trực tiếp",
+    "topic": "Hàng không",
+    "example": "A direct flight will get the team there before noon.",
+    "translation": "Một chuyến bay trực tiếp sẽ giúp cả nhóm đến nơi trước buổi trưa.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "front desk",
+    "vi": "quầy lễ tân",
+    "topic": "Khách sạn",
+    "example": "Please leave your room key at the front desk.",
+    "translation": "Vui lòng để lại chìa khóa phòng tại quầy lễ tân.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "room availability",
+    "vi": "tình trạng phòng trống",
+    "topic": "Khách sạn",
+    "example": "Call the hotel to check room availability during the festival.",
+    "translation": "Hãy gọi cho khách sạn để kiểm tra xem còn phòng trong dịp lễ hội hay không.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "fully booked",
+    "vi": "đã kín chỗ",
+    "topic": "Khách sạn",
+    "example": "The hotel is fully booked during the trade fair.",
+    "translation": "Khách sạn đã kín chỗ trong thời gian diễn ra hội chợ thương mại.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "single room",
+    "vi": "phòng đơn",
+    "topic": "Khách sạn",
+    "example": "The consultant requested a single room for two nights.",
+    "translation": "Chuyên viên tư vấn yêu cầu một phòng đơn trong hai đêm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "double room",
+    "vi": "phòng có một giường đôi",
+    "topic": "Khách sạn",
+    "example": "The couple chose a double room overlooking the river.",
+    "translation": "Cặp đôi chọn một phòng có giường đôi nhìn ra sông.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "suite",
+    "vi": "phòng hạng sang có không gian tiếp khách",
+    "topic": "Khách sạn",
+    "example": "The corner suite has a sitting room for small meetings.",
+    "translation": "Phòng hạng sang ở góc tòa nhà có khu tiếp khách để họp nhóm nhỏ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "room rate",
+    "vi": "giá phòng",
+    "topic": "Khách sạn",
+    "example": "The weekend room rate includes breakfast for two.",
+    "translation": "Giá phòng cuối tuần bao gồm bữa sáng cho hai người.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "complimentary",
+    "vi": "miễn phí, được tặng kèm",
+    "topic": "Khách sạn",
+    "example": "The hotel provides complimentary tea in the lobby.",
+    "translation": "Khách sạn phục vụ trà miễn phí tại sảnh.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "amenities",
+    "vi": "các tiện nghi",
+    "topic": "Khách sạn",
+    "example": "The new hotel's amenities include a gym and a laundry room.",
+    "translation": "Các tiện nghi của khách sạn mới bao gồm phòng tập và phòng giặt.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "housekeeping",
+    "vi": "bộ phận buồng phòng",
+    "topic": "Khách sạn",
+    "example": "Please call housekeeping if you need fresh towels.",
+    "translation": "Vui lòng gọi bộ phận buồng phòng nếu quý khách cần khăn sạch.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "concierge",
+    "vi": "nhân viên hỗ trợ khách tại khách sạn",
+    "topic": "Khách sạn",
+    "example": "The concierge booked a table for our clients.",
+    "translation": "Nhân viên hỗ trợ khách của khách sạn đã đặt bàn cho khách hàng của chúng tôi.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "wake-up call",
+    "vi": "cuộc gọi báo thức",
+    "topic": "Khách sạn",
+    "example": "I'd like a wake-up call at six tomorrow morning.",
+    "translation": "Tôi muốn được gọi báo thức lúc sáu giờ sáng mai.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "room service",
+    "vi": "dịch vụ phục vụ tại phòng",
+    "topic": "Khách sạn",
+    "example": "Room service is available until eleven in the evening.",
+    "translation": "Dịch vụ phục vụ tại phòng hoạt động đến mười một giờ đêm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "check in",
+    "vi": "làm thủ tục nhận phòng",
+    "topic": "Khách sạn",
+    "example": "Guests can check in after two in the afternoon.",
+    "translation": "Khách có thể làm thủ tục nhận phòng sau hai giờ chiều.",
+    "pos": "Cụm động từ"
+  },
+  {
+    "word": "check out",
+    "vi": "làm thủ tục trả phòng",
+    "topic": "Khách sạn",
+    "example": "Please check out before noon on the day you leave.",
+    "translation": "Vui lòng làm thủ tục trả phòng trước buổi trưa vào ngày quý khách rời đi.",
+    "pos": "Cụm động từ"
+  },
+  {
+    "word": "late checkout",
+    "vi": "dịch vụ trả phòng muộn",
+    "topic": "Khách sạn",
+    "example": "The receptionist offered late checkout for an additional fee.",
+    "translation": "Nhân viên lễ tân đề nghị dịch vụ trả phòng muộn với một khoản phụ phí.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "key card",
+    "vi": "thẻ khóa phòng",
+    "topic": "Khách sạn",
+    "example": "Insert your key card to turn on the lights.",
+    "translation": "Hãy cắm thẻ khóa phòng để bật đèn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "porter",
+    "vi": "nhân viên khuân hành lý",
+    "topic": "Khách sạn",
+    "example": "A porter carried the guests' bags to the elevator.",
+    "translation": "Một nhân viên khuân hành lý đã mang túi của khách đến thang máy.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "lobby",
+    "vi": "sảnh đón khách",
+    "topic": "Khách sạn",
+    "example": "Our tour guide will meet us in the lobby at eight.",
+    "translation": "Hướng dẫn viên sẽ gặp chúng ta ở sảnh lúc tám giờ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "overnight stay",
+    "vi": "lần lưu trú qua đêm",
+    "topic": "Khách sạn",
+    "example": "The travel package includes an overnight stay near the airport.",
+    "translation": "Gói du lịch bao gồm một đêm lưu trú gần sân bay.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "length of stay",
+    "vi": "thời gian lưu trú",
+    "topic": "Khách sạn",
+    "example": "The discount depends on your length of stay.",
+    "translation": "Mức giảm giá tùy thuộc vào thời gian lưu trú của quý khách.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "adjoining rooms",
+    "vi": "các phòng liền kề",
+    "topic": "Khách sạn",
+    "example": "The team asked for adjoining rooms on the same floor.",
+    "translation": "Cả nhóm yêu cầu các phòng liền kề trên cùng một tầng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "accessible room",
+    "vi": "phòng phù hợp cho khách khuyết tật",
+    "topic": "Khách sạn",
+    "example": "The accessible room has a wider doorway for a wheelchair.",
+    "translation": "Phòng dành cho khách khuyết tật có cửa rộng hơn để xe lăn đi qua.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "accommodation",
+    "vi": "chỗ lưu trú",
+    "topic": "Khách sạn",
+    "example": "Our host arranged accommodation within walking distance of the office.",
+    "translation": "Phía chủ nhà đã thu xếp chỗ ở đủ gần văn phòng để đi bộ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "no-show",
+    "vi": "khách đã đặt chỗ nhưng không đến",
+    "topic": "Khách sạn",
+    "example": "A no-show may be charged for the first night.",
+    "translation": "Khách đã đặt phòng nhưng không đến có thể bị tính tiền đêm đầu tiên.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "table reservation",
+    "vi": "việc đặt bàn trước",
+    "topic": "Nhà hàng",
+    "example": "Our table reservation is under the name Tran.",
+    "translation": "Bàn của chúng tôi được đặt trước dưới tên Trần.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "menu",
+    "vi": "thực đơn",
+    "topic": "Nhà hàng",
+    "example": "The lunch menu changes every Monday.",
+    "translation": "Thực đơn bữa trưa thay đổi vào mỗi thứ Hai.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "appetizer",
+    "vi": "món khai vị",
+    "topic": "Nhà hàng",
+    "example": "We shared a mushroom appetizer before the main course.",
+    "translation": "Chúng tôi cùng ăn một món khai vị làm từ nấm trước món chính.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "main course",
+    "vi": "món chính",
+    "topic": "Nhà hàng",
+    "example": "Grilled fish is the main course at tonight's dinner.",
+    "translation": "Cá nướng là món chính của bữa tối nay.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "side dish",
+    "vi": "món ăn kèm",
+    "topic": "Nhà hàng",
+    "example": "You may choose rice or salad as a side dish.",
+    "translation": "Quý khách có thể chọn cơm hoặc rau trộn làm món ăn kèm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "dessert",
+    "vi": "món tráng miệng",
+    "topic": "Nhà hàng",
+    "example": "Guests can choose fresh fruit for dessert.",
+    "translation": "Khách có thể chọn trái cây tươi làm món tráng miệng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "beverage",
+    "vi": "đồ uống",
+    "topic": "Nhà hàng",
+    "example": "One hot beverage is included with each breakfast set.",
+    "translation": "Mỗi suất ăn sáng đi kèm một đồ uống nóng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "buffet",
+    "vi": "bữa ăn tự chọn",
+    "topic": "Nhà hàng",
+    "example": "The lunch buffet opens as soon as the morning session ends.",
+    "translation": "Bữa trưa tự chọn bắt đầu ngay khi phiên họp buổi sáng kết thúc.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "set menu",
+    "vi": "thực đơn theo suất",
+    "topic": "Nhà hàng",
+    "example": "The restaurant offers a set menu for groups of ten.",
+    "translation": "Nhà hàng có thực đơn theo suất dành cho nhóm mười người.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "chef's special",
+    "vi": "món đặc biệt của đầu bếp",
+    "topic": "Nhà hàng",
+    "example": "Today's chef's special is a pumpkin soup with herbs.",
+    "translation": "Món đặc biệt của đầu bếp hôm nay là súp bí đỏ nấu với rau thơm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "ingredient",
+    "vi": "nguyên liệu",
+    "topic": "Nhà hàng",
+    "example": "The chef replaced one ingredient to suit the guest's diet.",
+    "translation": "Đầu bếp thay một nguyên liệu để phù hợp với chế độ ăn của khách.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "portion",
+    "vi": "khẩu phần",
+    "topic": "Nhà hàng",
+    "example": "Each lunch box contains one portion of steamed vegetables.",
+    "translation": "Mỗi hộp cơm có một khẩu phần rau hấp.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "vegetarian",
+    "vi": "dành cho người ăn chay",
+    "topic": "Nhà hàng",
+    "example": "Please prepare a vegetarian meal for our speaker.",
+    "translation": "Vui lòng chuẩn bị một suất ăn chay cho diễn giả của chúng tôi.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "dietary requirement",
+    "vi": "yêu cầu về chế độ ăn",
+    "topic": "Nhà hàng",
+    "example": "Please mention any dietary requirement when you book dinner.",
+    "translation": "Vui lòng nêu yêu cầu về chế độ ăn nếu có khi quý khách đặt bữa tối.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "allergen",
+    "vi": "chất gây dị ứng",
+    "topic": "Nhà hàng",
+    "example": "The café lists each allergen beside the dish name.",
+    "translation": "Quán ăn liệt kê từng chất gây dị ứng bên cạnh tên món.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "takeout",
+    "vi": "đồ ăn mua mang về",
+    "topic": "Nhà hàng",
+    "example": "We ordered takeout because the meeting ran late.",
+    "translation": "Chúng tôi đặt đồ ăn mang về vì cuộc họp kéo dài quá giờ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "dine in",
+    "vi": "dùng bữa tại quán",
+    "topic": "Nhà hàng",
+    "example": "Customers who dine in can refill their tea for free.",
+    "translation": "Khách dùng bữa tại quán có thể lấy thêm trà miễn phí.",
+    "pos": "Cụm động từ"
+  },
+  {
+    "word": "refill",
+    "vi": "lần lấy thêm đồ uống",
+    "topic": "Nhà hàng",
+    "example": "May I have a refill of this iced tea?",
+    "translation": "Tôi có thể xin thêm trà đá được không?",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "gratuity",
+    "vi": "tiền boa",
+    "topic": "Nhà hàng",
+    "example": "The group left a gratuity for the attentive server.",
+    "translation": "Cả nhóm để lại tiền boa cho nhân viên phục vụ chu đáo.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "service charge",
+    "vi": "phí phục vụ",
+    "topic": "Nhà hàng",
+    "example": "A service charge is included in the price shown.",
+    "translation": "Giá niêm yết đã bao gồm phí phục vụ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "split the bill",
+    "vi": "chia tiền thanh toán",
+    "topic": "Nhà hàng",
+    "example": "After lunch, the four colleagues decided to split the bill.",
+    "translation": "Sau bữa trưa, bốn đồng nghiệp quyết định chia tiền thanh toán.",
+    "pos": "Cụm động từ"
+  },
+  {
+    "word": "catering",
+    "vi": "dịch vụ cung cấp suất ăn",
+    "topic": "Nhà hàng",
+    "example": "The conference center handles catering for all afternoon workshops.",
+    "translation": "Trung tâm hội nghị phụ trách dịch vụ ăn uống cho tất cả hội thảo buổi chiều.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "place an order",
+    "vi": "gọi món, đặt món",
+    "topic": "Nhà hàng",
+    "example": "Please place an order at the counter before finding a seat.",
+    "translation": "Vui lòng gọi món tại quầy trước khi tìm chỗ ngồi.",
+    "pos": "Cụm động từ"
+  },
+  {
+    "word": "fully cooked",
+    "vi": "đã nấu chín kỹ",
+    "topic": "Nhà hàng",
+    "example": "The cook checked that the chicken was fully cooked before serving it.",
+    "translation": "Đầu bếp kiểm tra xem thịt gà đã chín kỹ trước khi mang ra phục vụ.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "seasonal",
+    "vi": "theo mùa",
+    "topic": "Nhà hàng",
+    "example": "Our café uses seasonal fruit in its breakfast bowls.",
+    "translation": "Quán chúng tôi dùng trái cây theo mùa cho các phần ăn sáng.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "convention center",
+    "vi": "trung tâm hội nghị",
+    "topic": "Sự kiện",
+    "example": "The convention center is a short walk from the main station.",
+    "translation": "Trung tâm hội nghị chỉ cách nhà ga chính một quãng đi bộ ngắn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "banquet",
+    "vi": "tiệc chiêu đãi",
+    "topic": "Sự kiện",
+    "example": "The association is holding a banquet for visiting delegates.",
+    "translation": "Hiệp hội tổ chức tiệc chiêu đãi các đại biểu đến thăm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "keynote speaker",
+    "vi": "diễn giả chính",
+    "topic": "Sự kiện",
+    "example": "The keynote speaker will discuss trends in clean energy.",
+    "translation": "Diễn giả chính sẽ trình bày về các xu hướng năng lượng sạch.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "panel discussion",
+    "vi": "buổi tọa đàm",
+    "topic": "Sự kiện",
+    "example": "A panel discussion on public transport follows the opening speech.",
+    "translation": "Sau bài phát biểu khai mạc là buổi tọa đàm về giao thông công cộng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "exhibition",
+    "vi": "triển lãm",
+    "topic": "Sự kiện",
+    "example": "The photography exhibition opens to the public on Saturday.",
+    "translation": "Triển lãm nhiếp ảnh mở cửa đón công chúng vào thứ Bảy.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "exhibitor",
+    "vi": "đơn vị tham gia trưng bày",
+    "topic": "Sự kiện",
+    "example": "Each exhibitor must remove its displays by six.",
+    "translation": "Mỗi đơn vị tham gia trưng bày phải dọn các vật trưng bày trước sáu giờ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "booth",
+    "vi": "gian trưng bày",
+    "topic": "Sự kiện",
+    "example": "Visit our booth to try the new camera.",
+    "translation": "Hãy ghé gian trưng bày của chúng tôi để dùng thử chiếc máy ảnh mới.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "admission",
+    "vi": "quyền vào cửa, việc vào cửa",
+    "topic": "Sự kiện",
+    "example": "Admission to the gallery is free on Tuesday mornings.",
+    "translation": "Du khách được vào phòng tranh miễn phí vào các sáng thứ Ba.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "early-bird rate",
+    "vi": "mức giá ưu đãi khi đăng ký sớm",
+    "topic": "Sự kiện",
+    "example": "Register before May first to receive the early-bird rate.",
+    "translation": "Hãy đăng ký trước ngày một tháng Năm để nhận mức giá ưu đãi dành cho người đăng ký sớm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "name badge",
+    "vi": "thẻ tên",
+    "topic": "Sự kiện",
+    "example": "Please wear your name badge throughout the conference.",
+    "translation": "Vui lòng đeo thẻ tên trong suốt hội nghị.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "seating capacity",
+    "vi": "sức chứa tính theo chỗ ngồi",
+    "topic": "Sự kiện",
+    "example": "The hall has a seating capacity of two hundred.",
+    "translation": "Hội trường có sức chứa hai trăm chỗ ngồi.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "refreshments",
+    "vi": "đồ ăn nhẹ và thức uống",
+    "topic": "Sự kiện",
+    "example": "Refreshments will be served outside the lecture hall.",
+    "translation": "Đồ ăn nhẹ và thức uống sẽ được phục vụ bên ngoài giảng đường.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "intermission",
+    "vi": "giờ nghỉ giữa buổi biểu diễn",
+    "topic": "Sự kiện",
+    "example": "The audience can buy programs during intermission.",
+    "translation": "Khán giả có thể mua tập chương trình trong giờ nghỉ giữa buổi.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "rehearsal",
+    "vi": "buổi tập dượt",
+    "topic": "Sự kiện",
+    "example": "The musicians need the stage for a rehearsal at noon.",
+    "translation": "Các nhạc công cần sử dụng sân khấu cho buổi tập dượt vào buổi trưa.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "auditorium",
+    "vi": "khán phòng",
+    "topic": "Sự kiện",
+    "example": "The awards ceremony takes place in the main auditorium.",
+    "translation": "Lễ trao giải diễn ra tại khán phòng chính.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "host",
+    "vi": "đứng ra tổ chức",
+    "topic": "Sự kiện",
+    "example": "Our local branch will host the annual awards dinner.",
+    "translation": "Chi nhánh địa phương của chúng tôi sẽ tổ chức bữa tối trao giải thường niên.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "guest list",
+    "vi": "danh sách khách mời",
+    "topic": "Sự kiện",
+    "example": "Please check the guest list before printing the name cards.",
+    "translation": "Vui lòng kiểm tra danh sách khách mời trước khi in thẻ tên.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "invitation",
+    "vi": "thư mời",
+    "topic": "Sự kiện",
+    "example": "The invitation includes directions to the new gallery.",
+    "translation": "Thư mời có hướng dẫn đường đi đến phòng tranh mới.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "opening ceremony",
+    "vi": "lễ khai mạc",
+    "topic": "Sự kiện",
+    "example": "The mayor will give a brief speech at the opening ceremony.",
+    "translation": "Thị trưởng sẽ phát biểu ngắn tại lễ khai mạc.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "closing remarks",
+    "vi": "lời phát biểu bế mạc",
+    "topic": "Sự kiện",
+    "example": "The director thanked the volunteers in her closing remarks.",
+    "translation": "Giám đốc cảm ơn các tình nguyện viên trong lời phát biểu bế mạc.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "waitlist",
+    "vi": "danh sách chờ",
+    "topic": "Sự kiện",
+    "example": "Join the waitlist if your preferred session is full.",
+    "translation": "Hãy đăng ký vào danh sách chờ nếu phiên bạn muốn tham dự đã hết chỗ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "matinee",
+    "vi": "suất diễn ban ngày",
+    "topic": "Sự kiện",
+    "example": "The theater added a Saturday matinee after the evening show sold out.",
+    "translation": "Nhà hát bổ sung một suất diễn ban ngày vào thứ Bảy sau khi suất buổi tối bán hết vé.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "usher",
+    "vi": "nhân viên hướng dẫn chỗ ngồi",
+    "topic": "Sự kiện",
+    "example": "An usher showed us to our seats before the concert.",
+    "translation": "Một nhân viên hướng dẫn đưa chúng tôi đến chỗ ngồi trước buổi hòa nhạc.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "registration desk",
+    "vi": "bàn đăng ký",
+    "topic": "Sự kiện",
+    "example": "Pick up your visitor pass at the registration desk.",
+    "translation": "Hãy nhận thẻ khách tại bàn đăng ký.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "stage crew",
+    "vi": "đội kỹ thuật sân khấu",
+    "topic": "Sự kiện",
+    "example": "The stage crew tested the lights before the doors opened.",
+    "translation": "Đội kỹ thuật sân khấu kiểm tra đèn trước khi mở cửa đón khách.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "commuter",
+    "vi": "người thường xuyên đi làm giữa nhà và nơi làm việc",
+    "topic": "Đi lại",
+    "example": "A regular commuter can save money with a monthly pass.",
+    "translation": "Người thường xuyên đi làm trên tuyến này có thể tiết kiệm tiền khi dùng vé tháng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "fare",
+    "vi": "giá vé",
+    "topic": "Đi lại",
+    "example": "The bus fare is lower outside peak hours.",
+    "translation": "Giá vé xe buýt thấp hơn ngoài giờ cao điểm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "monthly pass",
+    "vi": "vé tháng",
+    "topic": "Đi lại",
+    "example": "My monthly pass covers both buses and trains.",
+    "translation": "Vé tháng của tôi dùng được cho cả xe buýt và tàu.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "platform",
+    "vi": "sân ga",
+    "topic": "Đi lại",
+    "example": "The northbound train leaves from platform three.",
+    "translation": "Tàu đi về hướng bắc khởi hành từ sân ga số ba.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "timetable",
+    "vi": "lịch chạy xe hoặc tàu",
+    "topic": "Đi lại",
+    "example": "The revised timetable lists an extra train after nine.",
+    "translation": "Lịch chạy tàu mới có thêm một chuyến sau chín giờ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "bus lane",
+    "vi": "làn đường dành cho xe buýt",
+    "topic": "Đi lại",
+    "example": "The new bus lane shortens the morning journey to the station.",
+    "translation": "Làn đường mới dành cho xe buýt giúp rút ngắn hành trình đến nhà ga vào buổi sáng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "shuttle bus",
+    "vi": "xe buýt trung chuyển",
+    "topic": "Đi lại",
+    "example": "A free shuttle bus connects the station with the exhibition center.",
+    "translation": "Xe buýt trung chuyển miễn phí nối nhà ga với trung tâm triển lãm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "rush hour",
+    "vi": "giờ cao điểm",
+    "topic": "Đi lại",
+    "example": "The express bus operates every ten minutes during rush hour.",
+    "translation": "Xe buýt nhanh chạy mười phút một chuyến vào giờ cao điểm.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "traffic congestion",
+    "vi": "tình trạng ùn tắc giao thông",
+    "topic": "Đi lại",
+    "example": "The city added a bus lane to reduce traffic congestion.",
+    "translation": "Thành phố bổ sung làn đường cho xe buýt để giảm ùn tắc giao thông.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "detour",
+    "vi": "đường vòng",
+    "topic": "Đi lại",
+    "example": "Drivers must follow a detour while the bridge is closed.",
+    "translation": "Các tài xế phải đi theo đường vòng trong thời gian cầu đóng cửa.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "intersection",
+    "vi": "giao lộ",
+    "topic": "Đi lại",
+    "example": "Turn left at the intersection just past the post office.",
+    "translation": "Hãy rẽ trái tại giao lộ ngay sau bưu điện.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "pedestrian crossing",
+    "vi": "vạch qua đường dành cho người đi bộ",
+    "topic": "Đi lại",
+    "example": "Visitors can reach the bus stop using the pedestrian crossing.",
+    "translation": "Khách có thể qua vạch dành cho người đi bộ để đến trạm xe buýt.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "parking permit",
+    "vi": "giấy phép đỗ xe",
+    "topic": "Đi lại",
+    "example": "Display your parking permit on the dashboard.",
+    "translation": "Hãy đặt giấy phép đỗ xe ở vị trí dễ thấy trên bảng táp lô.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "parking garage",
+    "vi": "nhà để xe",
+    "topic": "Đi lại",
+    "example": "The parking garage closes one hour after the store.",
+    "translation": "Nhà để xe đóng cửa sau giờ đóng cửa của cửa hàng một tiếng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "carpool",
+    "vi": "đi chung xe",
+    "topic": "Đi lại",
+    "example": "Three colleagues carpool to the office each morning.",
+    "translation": "Ba đồng nghiệp đi chung xe đến văn phòng mỗi sáng.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "departure time",
+    "vi": "giờ khởi hành",
+    "topic": "Đi lại",
+    "example": "The ticket shows the departure time in local time.",
+    "translation": "Giờ khởi hành in trên vé là giờ địa phương.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "ticket machine",
+    "vi": "máy bán vé",
+    "topic": "Đi lại",
+    "example": "The ticket machine accepts cards but not cash.",
+    "translation": "Máy bán vé nhận thanh toán bằng thẻ và không nhận tiền mặt.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "express train",
+    "vi": "tàu tốc hành",
+    "topic": "Đi lại",
+    "example": "The express train skips smaller stations along the river.",
+    "translation": "Tàu tốc hành chạy qua các ga nhỏ ven sông mà không dừng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "get off",
+    "vi": "xuống xe, xuống tàu",
+    "topic": "Đi lại",
+    "example": "Get off at the stop opposite the city library.",
+    "translation": "Hãy xuống xe ở trạm đối diện thư viện thành phố.",
+    "pos": "Cụm động từ"
+  },
+  {
+    "word": "rail pass",
+    "vi": "vé đi tàu nhiều lượt",
+    "topic": "Đi lại",
+    "example": "Our regional rail pass is valid for seven days.",
+    "translation": "Vé đi tàu nhiều lượt trong khu vực của chúng tôi có hiệu lực bảy ngày.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "inbound",
+    "vi": "đi vào trung tâm",
+    "topic": "Đi lại",
+    "example": "Inbound buses are delayed by road repairs near the market.",
+    "translation": "Xe buýt hướng vào trung tâm bị chậm do công trình sửa đường gần chợ.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "outbound",
+    "vi": "đi ra ngoài trung tâm",
+    "topic": "Đi lại",
+    "example": "The last outbound train leaves the city at midnight.",
+    "translation": "Chuyến tàu cuối đi ra khỏi trung tâm thành phố khởi hành lúc nửa đêm.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "service disruption",
+    "vi": "sự gián đoạn dịch vụ",
+    "topic": "Đi lại",
+    "example": "An announcement explained the reason for the service disruption.",
+    "translation": "Thông báo đã giải thích lý do dịch vụ bị gián đoạn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "alternative route",
+    "vi": "tuyến đường thay thế",
+    "topic": "Đi lại",
+    "example": "The driver chose an alternative route around the construction site.",
+    "translation": "Tài xế chọn một tuyến đường khác để đi vòng qua công trường.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "within walking distance",
+    "vi": "đủ gần để đi bộ",
+    "topic": "Đi lại",
+    "example": "The training center is within walking distance of the station.",
+    "translation": "Trung tâm đào tạo ở đủ gần nhà ga để có thể đi bộ đến.",
+    "pos": "Cụm trạng từ"
+  },
+  {
+    "word": "preventive maintenance",
+    "vi": "bảo trì phòng ngừa",
+    "topic": "Bảo trì",
+    "example": "The elevators receive preventive maintenance every month.",
+    "translation": "Các thang máy được bảo trì phòng ngừa hằng tháng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "repair",
+    "vi": "sửa chữa",
+    "topic": "Bảo trì",
+    "example": "A technician will repair the broken door this afternoon.",
+    "translation": "Một kỹ thuật viên sẽ sửa chiếc cửa hỏng chiều nay.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "technician",
+    "vi": "kỹ thuật viên",
+    "topic": "Bảo trì",
+    "example": "The technician tested the air conditioner after replacing the filter.",
+    "translation": "Kỹ thuật viên kiểm tra máy lạnh sau khi thay bộ lọc.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "inspection",
+    "vi": "đợt kiểm tra",
+    "topic": "Bảo trì",
+    "example": "The building manager scheduled a safety inspection for Monday.",
+    "translation": "Người quản lý tòa nhà đã lên lịch kiểm tra an toàn vào thứ Hai.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "circuit breaker",
+    "vi": "cầu dao tự động",
+    "topic": "Bảo trì",
+    "example": "The electrician labeled each circuit breaker in the panel.",
+    "translation": "Thợ điện dán nhãn từng cầu dao tự động trong tủ điện.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "malfunction",
+    "vi": "hoạt động trục trặc",
+    "topic": "Bảo trì",
+    "example": "The sensors may malfunction if dust builds up on them.",
+    "translation": "Các cảm biến có thể hoạt động trục trặc nếu bụi tích tụ trên bề mặt.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "replacement part",
+    "vi": "linh kiện thay thế",
+    "topic": "Bảo trì",
+    "example": "The engineer ordered a replacement part for the copier.",
+    "translation": "Kỹ sư đã đặt một linh kiện thay thế cho máy photocopy.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "spare",
+    "vi": "dự phòng",
+    "topic": "Bảo trì",
+    "example": "The caretaker keeps a spare key in the office.",
+    "translation": "Nhân viên trông coi giữ một chìa khóa dự phòng trong văn phòng.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "leak",
+    "vi": "chỗ rò rỉ",
+    "topic": "Bảo trì",
+    "example": "A leak under the sink left a small puddle on the floor.",
+    "translation": "Một chỗ rò rỉ dưới bồn rửa đã làm đọng một vũng nước nhỏ trên sàn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "plumber",
+    "vi": "thợ sửa ống nước",
+    "topic": "Bảo trì",
+    "example": "The plumber fixed the leaking tap before the restaurant opened.",
+    "translation": "Thợ sửa ống nước đã sửa vòi rỉ nước trước khi nhà hàng mở cửa.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "electrician",
+    "vi": "thợ điện",
+    "topic": "Bảo trì",
+    "example": "The electrician installed additional outlets in the meeting room.",
+    "translation": "Thợ điện đã lắp thêm ổ cắm trong phòng họp.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "power outage",
+    "vi": "sự cố mất điện",
+    "topic": "Bảo trì",
+    "example": "A power outage interrupted the afternoon workshop.",
+    "translation": "Sự cố mất điện làm gián đoạn buổi tập huấn chiều nay.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "restore",
+    "vi": "khôi phục",
+    "topic": "Bảo trì",
+    "example": "The crew expects to restore power before the night shift.",
+    "translation": "Đội kỹ thuật dự kiến khôi phục nguồn điện trước ca đêm.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "replace",
+    "vi": "thay thế",
+    "topic": "Bảo trì",
+    "example": "Please replace the filter before switching the machine on.",
+    "translation": "Vui lòng thay bộ lọc trước khi bật máy.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "faulty",
+    "vi": "bị lỗi",
+    "topic": "Bảo trì",
+    "example": "A faulty switch prevented the fan from starting.",
+    "translation": "Một công tắc bị lỗi khiến quạt không khởi động được.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "wear and tear",
+    "vi": "sự hao mòn do sử dụng",
+    "topic": "Bảo trì",
+    "example": "The chairs show normal wear and tear after five years of use.",
+    "translation": "Các ghế có dấu hiệu hao mòn thông thường sau năm năm sử dụng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "service request",
+    "vi": "yêu cầu hỗ trợ kỹ thuật",
+    "topic": "Bảo trì",
+    "example": "Submit a service request if the projector stops working.",
+    "translation": "Hãy gửi yêu cầu hỗ trợ kỹ thuật nếu máy chiếu ngừng hoạt động.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "toolbox",
+    "vi": "hộp dụng cụ",
+    "topic": "Bảo trì",
+    "example": "The mechanic brought a toolbox to the loading area.",
+    "translation": "Thợ máy mang một hộp dụng cụ đến khu vực bốc hàng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "work order",
+    "vi": "phiếu giao việc kỹ thuật",
+    "topic": "Bảo trì",
+    "example": "The office issued a work order to replace the cracked window.",
+    "translation": "Văn phòng đã lập phiếu giao việc để thay cửa sổ bị nứt.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "installation",
+    "vi": "việc lắp đặt",
+    "topic": "Bảo trì",
+    "example": "The installation of the new elevator will take two weeks.",
+    "translation": "Việc lắp đặt thang máy mới sẽ mất hai tuần.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "ventilation",
+    "vi": "sự thông gió",
+    "topic": "Bảo trì",
+    "example": "The renovation improved ventilation in the basement.",
+    "translation": "Đợt cải tạo giúp tầng hầm thông gió tốt hơn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "air filter",
+    "vi": "bộ lọc không khí",
+    "topic": "Bảo trì",
+    "example": "The technician replaced the air filter in the cooling unit.",
+    "translation": "Kỹ thuật viên thay bộ lọc không khí trong thiết bị làm mát.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "shut down",
+    "vi": "tắt máy, ngừng vận hành",
+    "topic": "Bảo trì",
+    "example": "Staff must shut down the machine before the inspection starts.",
+    "translation": "Nhân viên phải tắt máy trước khi đợt kiểm tra bắt đầu.",
+    "pos": "Cụm động từ"
+  },
+  {
+    "word": "service interval",
+    "vi": "khoảng thời gian giữa hai lần bảo dưỡng",
+    "topic": "Bảo trì",
+    "example": "The manual recommends a service interval of six months.",
+    "translation": "Sổ tay khuyến nghị khoảng thời gian giữa hai lần bảo dưỡng là sáu tháng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "under warranty",
+    "vi": "còn bảo hành",
+    "topic": "Bảo trì",
+    "example": "The washing machine is still under warranty.",
+    "translation": "Máy giặt vẫn còn bảo hành.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "lease",
+    "vi": "hợp đồng thuê",
+    "topic": "Nhà ở và cho thuê",
+    "example": "The company signed a lease for a small office downtown.",
+    "translation": "Công ty đã ký hợp đồng thuê một văn phòng nhỏ ở trung tâm thành phố.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "landlord",
+    "vi": "chủ cho thuê nhà",
+    "topic": "Nhà ở và cho thuê",
+    "example": "The landlord agreed to paint the walls before we moved in.",
+    "translation": "Chủ nhà đồng ý sơn tường trước khi chúng tôi dọn vào.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "tenant",
+    "vi": "người thuê nhà",
+    "topic": "Nhà ở và cho thuê",
+    "example": "Each tenant has access to the shared laundry room.",
+    "translation": "Mỗi người thuê nhà đều được sử dụng phòng giặt chung.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "security deposit",
+    "vi": "tiền đặt cọc bảo đảm",
+    "topic": "Nhà ở và cho thuê",
+    "example": "The landlord returned our security deposit after the final inspection.",
+    "translation": "Chủ nhà đã hoàn lại tiền đặt cọc sau lần kiểm tra cuối.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "rent",
+    "vi": "tiền thuê nhà",
+    "topic": "Nhà ở và cho thuê",
+    "example": "The rent is due on the first day of each month.",
+    "translation": "Tiền thuê nhà đến hạn vào ngày đầu tiên của mỗi tháng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "real estate agent",
+    "vi": "người môi giới bất động sản",
+    "topic": "Nhà ở và cho thuê",
+    "example": "The real estate agent showed us three units near the office.",
+    "translation": "Nhân viên môi giới bất động sản dẫn chúng tôi xem ba căn gần văn phòng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "property",
+    "vi": "bất động sản",
+    "topic": "Nhà ở và cho thuê",
+    "example": "The property includes a two-story house and a small garden.",
+    "translation": "Bất động sản này bao gồm một ngôi nhà hai tầng và một khu vườn nhỏ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "floor plan",
+    "vi": "bản vẽ mặt bằng",
+    "topic": "Nhà ở và cho thuê",
+    "example": "The floor plan shows a storage room behind the kitchen.",
+    "translation": "Bản vẽ mặt bằng cho thấy có một kho nhỏ phía sau bếp.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "square meter",
+    "vi": "mét vuông",
+    "topic": "Nhà ở và cho thuê",
+    "example": "The rental price is quoted per square meter.",
+    "translation": "Giá thuê được báo theo mét vuông.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "furnished",
+    "vi": "được trang bị sẵn nội thất",
+    "topic": "Nhà ở và cho thuê",
+    "example": "The furnished apartment comes with a desk and a sofa.",
+    "translation": "Căn hộ có sẵn nội thất gồm một bàn làm việc và một ghế sofa.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "utilities",
+    "vi": "các dịch vụ điện, nước và tiện ích thiết yếu",
+    "topic": "Nhà ở và cho thuê",
+    "example": "Utilities are billed separately from the monthly rent.",
+    "translation": "Các dịch vụ điện, nước và tiện ích thiết yếu được tính riêng với tiền thuê hằng tháng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "move in",
+    "vi": "dọn vào ở",
+    "topic": "Nhà ở và cho thuê",
+    "example": "We can move in as soon as the previous tenant leaves.",
+    "translation": "Chúng tôi có thể dọn vào ngay khi người thuê trước rời đi.",
+    "pos": "Cụm động từ"
+  },
+  {
+    "word": "move out",
+    "vi": "dọn đi",
+    "topic": "Nhà ở và cho thuê",
+    "example": "Tenants should remove their belongings before they move out.",
+    "translation": "Người thuê nên mang hết đồ đạc cá nhân trước khi dọn đi.",
+    "pos": "Cụm động từ"
+  },
+  {
+    "word": "renewal",
+    "vi": "việc gia hạn",
+    "topic": "Nhà ở và cho thuê",
+    "example": "Lease renewal requires a written request from the tenant.",
+    "translation": "Việc gia hạn hợp đồng thuê cần có yêu cầu bằng văn bản của người thuê.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "move-in date",
+    "vi": "ngày dọn vào ở",
+    "topic": "Nhà ở và cho thuê",
+    "example": "The manager confirmed a move-in date of July first.",
+    "translation": "Người quản lý xác nhận ngày dọn vào là mùng một tháng Bảy.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "sublet",
+    "vi": "cho thuê lại",
+    "topic": "Nhà ở và cho thuê",
+    "example": "You need written permission to sublet the apartment.",
+    "translation": "Bạn cần có sự cho phép bằng văn bản để cho thuê lại căn hộ.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "residential",
+    "vi": "thuộc khu dân cư, dùng để ở",
+    "topic": "Nhà ở và cho thuê",
+    "example": "The office is next to a quiet residential neighborhood.",
+    "translation": "Văn phòng nằm cạnh một khu dân cư yên tĩnh.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "premises",
+    "vi": "cơ sở, khu nhà và đất",
+    "topic": "Nhà ở và cho thuê",
+    "example": "Visitors must return their badges before leaving the premises.",
+    "translation": "Khách phải trả lại thẻ trước khi rời khỏi khuôn viên cơ sở.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "occupancy",
+    "vi": "việc đưa vào sử dụng, dọn vào ở",
+    "topic": "Nhà ở và cho thuê",
+    "example": "The apartments will be ready for occupancy in September.",
+    "translation": "Các căn hộ sẽ sẵn sàng để dọn vào ở trong tháng Chín.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "viewing",
+    "vi": "buổi xem nhà",
+    "topic": "Nhà ở và cho thuê",
+    "example": "We arranged a viewing of the apartment during our lunch break.",
+    "translation": "Chúng tôi sắp xếp một buổi xem căn hộ trong giờ nghỉ trưa.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "common area",
+    "vi": "khu vực sử dụng chung",
+    "topic": "Nhà ở và cho thuê",
+    "example": "Please keep bicycles out of the common area near the stairs.",
+    "translation": "Vui lòng không để xe đạp trong khu vực chung gần cầu thang.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "balcony",
+    "vi": "ban công",
+    "topic": "Nhà ở và cho thuê",
+    "example": "The smaller unit has a balcony facing the courtyard.",
+    "translation": "Căn nhỏ hơn có một ban công nhìn ra sân trong.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "storage space",
+    "vi": "không gian cất giữ đồ",
+    "topic": "Nhà ở và cho thuê",
+    "example": "There is extra storage space beneath the stairs.",
+    "translation": "Dưới cầu thang có thêm không gian để cất đồ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "rental agreement",
+    "vi": "thỏa thuận thuê nhà",
+    "topic": "Nhà ở và cho thuê",
+    "example": "Both parties received a signed copy of the rental agreement.",
+    "translation": "Hai bên đều nhận được một bản thỏa thuận thuê nhà đã ký.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "vacate",
+    "vi": "dọn ra khỏi, bàn giao lại",
+    "topic": "Nhà ở và cho thuê",
+    "example": "Tenants must vacate the unit before the lease ends.",
+    "translation": "Người thuê phải dọn ra khỏi căn hộ trước khi hợp đồng thuê kết thúc.",
+    "pos": "Động từ"
+  },
+  {
+    "word": "appointment",
+    "vi": "lịch hẹn",
+    "topic": "Dịch vụ y tế",
+    "example": "I booked an appointment at the clinic near my office.",
+    "translation": "Tôi đã đặt lịch hẹn tại phòng khám gần văn phòng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "clinic",
+    "vi": "phòng khám",
+    "topic": "Dịch vụ y tế",
+    "example": "The clinic opens an hour earlier on Mondays.",
+    "translation": "Phòng khám mở cửa sớm hơn một tiếng vào các ngày thứ Hai.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "physician",
+    "vi": "bác sĩ",
+    "topic": "Dịch vụ y tế",
+    "example": "The physician reviewed the visitor's medical history.",
+    "translation": "Bác sĩ đã xem lại tiền sử bệnh của người đến khám.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "patient",
+    "vi": "bệnh nhân",
+    "topic": "Dịch vụ y tế",
+    "example": "Each patient receives a number at the reception counter.",
+    "translation": "Mỗi bệnh nhân nhận một số thứ tự tại quầy tiếp nhận.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "pharmacy",
+    "vi": "nhà thuốc",
+    "topic": "Dịch vụ y tế",
+    "example": "The pharmacy next to the clinic stays open until ten.",
+    "translation": "Nhà thuốc cạnh phòng khám mở cửa đến mười giờ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "pharmacist",
+    "vi": "dược sĩ",
+    "topic": "Dịch vụ y tế",
+    "example": "The pharmacist explained the instructions printed on the label.",
+    "translation": "Dược sĩ giải thích các hướng dẫn in trên nhãn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "prescription",
+    "vi": "đơn thuốc",
+    "topic": "Dịch vụ y tế",
+    "example": "The patient brought her prescription to the pharmacy.",
+    "translation": "Bệnh nhân mang đơn thuốc của mình đến nhà thuốc.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "checkup",
+    "vi": "buổi khám sức khỏe định kỳ",
+    "topic": "Dịch vụ y tế",
+    "example": "The company schedules a checkup for each employee every year.",
+    "translation": "Công ty sắp xếp một buổi khám sức khỏe định kỳ hằng năm cho mỗi nhân viên.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "medical record",
+    "vi": "hồ sơ bệnh án",
+    "topic": "Dịch vụ y tế",
+    "example": "The nurse updated my medical record after the visit.",
+    "translation": "Y tá cập nhật hồ sơ bệnh án của tôi sau buổi khám.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "health insurance",
+    "vi": "bảo hiểm y tế",
+    "topic": "Dịch vụ y tế",
+    "example": "Bring your health insurance card to your first visit.",
+    "translation": "Hãy mang thẻ bảo hiểm y tế đến lần khám đầu tiên.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "coverage",
+    "vi": "phạm vi bảo hiểm",
+    "topic": "Dịch vụ y tế",
+    "example": "Ask your insurer about coverage for visits to a specialist.",
+    "translation": "Hãy hỏi công ty bảo hiểm về phạm vi chi trả khi khám bác sĩ chuyên khoa.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "specialist",
+    "vi": "bác sĩ chuyên khoa",
+    "topic": "Dịch vụ y tế",
+    "example": "The clinic helped her arrange a visit with a specialist.",
+    "translation": "Phòng khám giúp cô ấy sắp xếp một buổi khám với bác sĩ chuyên khoa.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "referral",
+    "vi": "giấy giới thiệu khám chuyên khoa",
+    "topic": "Dịch vụ y tế",
+    "example": "The specialist's office asked me to bring a referral.",
+    "translation": "Phòng khám chuyên khoa yêu cầu tôi mang theo giấy giới thiệu.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "follow-up visit",
+    "vi": "lần tái khám",
+    "topic": "Dịch vụ y tế",
+    "example": "The receptionist scheduled a follow-up visit for next Tuesday.",
+    "translation": "Nhân viên tiếp nhận đã xếp lịch tái khám vào thứ Ba tuần sau.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "waiting room",
+    "vi": "phòng chờ",
+    "topic": "Dịch vụ y tế",
+    "example": "The nurse called my name from the door of the waiting room.",
+    "translation": "Y tá gọi tên tôi từ cửa phòng chờ.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "walk-in",
+    "vi": "không cần đặt lịch trước",
+    "topic": "Dịch vụ y tế",
+    "example": "The center offers walk-in appointments on Saturday mornings.",
+    "translation": "Trung tâm tiếp nhận người đến khám không cần hẹn trước vào sáng thứ Bảy.",
+    "pos": "Tính từ"
+  },
+  {
+    "word": "consent form",
+    "vi": "phiếu chấp thuận",
+    "topic": "Dịch vụ y tế",
+    "example": "The receptionist gave each patient a consent form to read.",
+    "translation": "Nhân viên tiếp nhận đưa mỗi bệnh nhân một phiếu chấp thuận để đọc.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "emergency contact",
+    "vi": "người liên hệ khi khẩn cấp",
+    "topic": "Dịch vụ y tế",
+    "example": "Please write the name of an emergency contact on the form.",
+    "translation": "Vui lòng ghi tên người liên hệ khi khẩn cấp vào biểu mẫu.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "symptom",
+    "vi": "triệu chứng",
+    "topic": "Dịch vụ y tế",
+    "example": "The nurse asked when the first symptom appeared.",
+    "translation": "Y tá hỏi triệu chứng đầu tiên xuất hiện khi nào.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "laboratory",
+    "vi": "phòng xét nghiệm",
+    "topic": "Dịch vụ y tế",
+    "example": "The clinic sends samples to a nearby laboratory.",
+    "translation": "Phòng khám gửi các mẫu đến một phòng xét nghiệm gần đó.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "test results",
+    "vi": "kết quả xét nghiệm",
+    "topic": "Dịch vụ y tế",
+    "example": "The clinic will send a message when your test results are ready.",
+    "translation": "Phòng khám sẽ nhắn tin khi có kết quả xét nghiệm của bạn.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "medical leave",
+    "vi": "nghỉ phép vì lý do sức khỏe",
+    "topic": "Dịch vụ y tế",
+    "example": "The employee requested medical leave for the week of his treatment.",
+    "translation": "Nhân viên xin nghỉ phép vì lý do sức khỏe trong tuần điều trị.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "wellness program",
+    "vi": "chương trình chăm sóc sức khỏe",
+    "topic": "Dịch vụ y tế",
+    "example": "The office wellness program includes lunchtime exercise classes.",
+    "translation": "Chương trình chăm sóc sức khỏe của văn phòng có các lớp thể dục buổi trưa.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "dental care",
+    "vi": "chăm sóc răng miệng",
+    "topic": "Dịch vụ y tế",
+    "example": "The new employee benefits include dental care.",
+    "translation": "Chế độ phúc lợi mới cho nhân viên bao gồm chăm sóc răng miệng.",
+    "pos": "Danh từ"
+  },
+  {
+    "word": "medical certificate",
+    "vi": "giấy chứng nhận y tế",
+    "topic": "Dịch vụ y tế",
+    "example": "The clinic issued a medical certificate after the examination.",
+    "translation": "Phòng khám cấp giấy chứng nhận y tế sau buổi khám.",
+    "pos": "Danh từ"
+  }
+]
